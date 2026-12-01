@@ -6,11 +6,28 @@ import { coverSvg, findCoverPhoto } from "../../lib/cover-art.js";
 
 export async function getStaticPaths() {
   const articles = await liveArticles();
-  return articles.map((article: any) => ({ params: { slug: article.slug }, props: { article } }));
+  return [
+    // /og/default.png: share image for every page that has no guide cover of its own.
+    { params: { slug: "default" }, props: { article: null } },
+    ...articles.map((article: any) => ({ params: { slug: article.slug }, props: { article } })),
+  ];
 }
 
 export async function GET({ props }: { props: { article: any } }) {
   const { article } = props;
+
+  if (!article) {
+    const fallback = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#091410"/>
+  <circle cx="96" cy="250" r="10" fill="#38bdf8"/>
+  <text x="80" y="345" font-family="'Inter', Arial, sans-serif" font-weight="700" font-size="76" fill="#ffffff">The Wage Report</text>
+  <text x="80" y="410" font-family="'Inter', Arial, sans-serif" font-size="32" fill="#718a7e">Pay calculators and wage guides</text>
+  <text x="80" y="560" font-family="'JetBrains Mono', Consolas, monospace" font-size="22" font-weight="700" fill="#e5a952">thewagereport.com</text>
+</svg>`;
+    const image = await sharp(Buffer.from(fallback)).png().toBuffer();
+    return new Response(image, { headers: { "Content-Type": "image/png" } });
+  }
+
   const kind = articleKind(article.slug);
 
   const localPhoto = findCoverPhoto(article.slug);
