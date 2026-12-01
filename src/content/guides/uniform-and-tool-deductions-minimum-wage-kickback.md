@@ -7,7 +7,6 @@ status: "published"
 structure: "audit-checklist"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-12-11
 ---
 
 ## Statutory Foundations of the 'Free and Clear' Wage Principle

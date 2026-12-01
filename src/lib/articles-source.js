@@ -34,10 +34,18 @@ export function localRows() {
     .map((f) => guideRow(f, readFileSync(join(dir, f), "utf8")));
 }
 
+// An "updated" date in the future is a mistake in the source data: showing it would claim a revision that
+// has not happened (on the page, in JSON-LD and in the sitemap), so it is ignored.
+const dropFutureUpdate = (r) =>
+  r.content_updated_at && new Date(r.content_updated_at).toISOString().slice(0, 10) > new Date().toISOString().slice(0, 10)
+    ? { ...r, content_updated_at: undefined }
+    : r;
+
 export function localLiveArticles() {
   const nowIso = new Date().toISOString();
   return localRows()
     .filter((r) => r.status === "published" && r.published_at <= nowIso)
+    .map(dropFutureUpdate)
     .sort((a, b) => b.published_at.localeCompare(a.published_at));
 }
 
@@ -66,7 +74,7 @@ async function loadLiveArticles() {
     const floor = Math.floor(local.length * 0.8);
     if (fire.length > 0 && fire.length >= floor) {
       console.log(`[articles] ${fire.length} live guides from Firestore (local files: ${local.length}).`);
-      return fire.sort((a, b) => b.published_at.localeCompare(a.published_at));
+      return fire.map(dropFutureUpdate).sort((a, b) => b.published_at.localeCompare(a.published_at));
     }
     console.warn(`[articles] Firestore returned ${fire.length} guides (local files: ${local.length}); falling back to the local files.`);
   }
@@ -97,5 +105,5 @@ async function loadLiveArticles() {
     extra.push(...fire.filter((r) => !known.has(r.slug) && !seen.has(r.slug)));
   }
 
-  return [...local, ...extra].sort((a, b) => b.published_at.localeCompare(a.published_at));
+  return [...local, ...extra.map(dropFutureUpdate)].sort((a, b) => b.published_at.localeCompare(a.published_at));
 }

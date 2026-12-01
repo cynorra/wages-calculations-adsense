@@ -5,7 +5,7 @@ tool: "hourly-pay-stub-calculator"
 status: "published"
 published: "2026-11-05"
 author_slug: "eren-simsir"
-updated: 2026-12-09
+updated: 2026-11-18
 ---
 
 ## Statutory Pay Stub Requirements: Federal and State Recordkeeping Mandates

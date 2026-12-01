@@ -7,7 +7,6 @@ status: "published"
 structure: "troubleshooting-guide"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-12-06
 ---
 
 ## Statutory Framework of 29 U.S.C. § 255 and the Willfulness Standard

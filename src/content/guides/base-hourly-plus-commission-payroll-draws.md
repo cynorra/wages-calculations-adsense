@@ -5,7 +5,7 @@ tool: "base-hourly-plus-commission-calculator"
 status: "published"
 published: "2026-10-28"
 author_slug: "eren-simsir"
-updated: 2026-12-04
+updated: 2026-11-18
 ---
 
 ## Modeling Base Hourly Plus Commission Structures

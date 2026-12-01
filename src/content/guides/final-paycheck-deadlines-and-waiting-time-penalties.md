@@ -7,7 +7,6 @@ status: "published"
 structure: "multi-jurisdiction-matrix"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-12-09
 ---
 
 ## Statutory Mandates for Final Wage Remittance

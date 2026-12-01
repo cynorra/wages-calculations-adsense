@@ -4,7 +4,7 @@ description: "How to audit overtime eligibility using federal salary level tests
 tool: "salary-exempt-vs-non-exempt-calculator"
 status: "published"
 published: "2026-10-24"
-updated: 2026-12-05
+updated: 2026-11-18
 author_slug: "eren-simsir"
 ---
 

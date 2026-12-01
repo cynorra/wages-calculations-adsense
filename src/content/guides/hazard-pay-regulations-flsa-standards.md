@@ -6,7 +6,7 @@ tool: "hour-and-wage-calculator"
 status: "published"
 published: "2026-11-02"
 author_slug: "eren-simsir"
-updated: 2026-12-12
+updated: 2026-11-18
 ---
 
 "Hazard pay" gets used for several different things, and the confusion costs workers and employers money. Some people think the law guarantees extra pay for dangerous work. Some employers think a hazard premium sits outside overtime math. Both are wrong in the same direction. This guide separates what is required, what is voluntary, and what happens to the numbers once a premium exists.

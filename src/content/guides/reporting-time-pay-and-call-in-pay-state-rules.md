@@ -7,7 +7,6 @@ status: "published"
 structure: "statutory-deconstruction"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-12-02
 ---
 
 ## Statutory Framework of Reporting Time Pay vs. FLSA Preemption
