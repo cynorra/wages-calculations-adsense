@@ -55,13 +55,21 @@ const siteSchema = [
 ];
 
 const allSchema = [...siteSchema, ...schema];
+// Search titles: keep "Page | Site" only while it fits ~60 chars; otherwise drop the site suffix, then fall back to the part before the first colon when that is still a meaningful title.
+const seoTitle = (t: string, site: string) => {
+  const full = `${t} | ${site}`;
+  if (full.length <= 60 || t.length <= 60) return full.length <= 60 ? full : t;
+  const head = t.split(/:\s/)[0];
+  return head.length >= 25 && head.length <= 60 ? head : t;
+};
+const fullTitle = seoTitle(title, SITE.name);
 ---
 <!doctype html>
 <html lang="en" dir="ltr" class="scroll-smooth">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title} | {SITE.name}</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"} />
@@ -74,14 +82,14 @@ const allSchema = [...siteSchema, ...schema];
     <!-- OpenGraph & Twitter Cards -->
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:type" content={ogType} />
-    <meta property="og:title" content={`${title} | ${SITE.name}`} />
+    <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImageUrl} />
     {published && <meta property="article:published_time" content={published.toISOString()} />}
     {(updated || published) && <meta property="article:modified_time" content={(updated ?? published).toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={`${title} | ${SITE.name}`} />
+    <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
 
     <!-- Google Fonts: Newsreader for editorial headlines, Inter for crisp UI -->
