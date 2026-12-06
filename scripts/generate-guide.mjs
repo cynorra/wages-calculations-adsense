@@ -10,6 +10,7 @@ import {
   jaccardSimilarity,
 } from "./lib/article-quality.js";
 import { renderSources, SOURCES_HEADING } from "./lib/sources.js";
+import { gateGuide } from "./lib/content-quality.mjs";
 
 /**
  * High-Quality Automated Guide Generator & Publisher for The Wage Report.
@@ -283,6 +284,8 @@ function checkDraft(body, topic, structure, archive, banned) {
     minMath: structure.needs.math,
   });
   errors.push(...quality.errors);
+  // AdSense content-quality gate (shared with tools/content-audit.mjs): thin, stuffed or near-duplicate guides are rejected and regenerated.
+  errors.push(...gateGuide({ slug: topic.slug || "", title: topic.title, description: topic.description, body }, path.join(ROOT, "src", "content", "guides")).errors.map((e) => `CONTENT_QUALITY: ${e}`));
 
   // Check complete sentence ending
   if (!/[.!?]["']?\s*$/.test(body.trim())) {
