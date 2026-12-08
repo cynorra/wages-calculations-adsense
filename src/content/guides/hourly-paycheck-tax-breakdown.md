@@ -4,6 +4,7 @@ description: "Penny-accurate hourly paycheck deductions for Federal withholding,
 tool: "hourly-paycheck-tax-calculator"
 status: "published"
 published: "2026-11-06"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
@@ -22,7 +23,7 @@ Mandatory federal payroll taxes are governed by Chapter 21 of the Internal Reven
 ### A. Old-Age, Survivors, and Disability Insurance (OASDI / Social Security)
 - **Statutory Employee Tax Rate:** **6.20%**
 - **Employer Matching Contribution:** An identical **6.20%** paid directly by the employer (not deducted from employee wages).
-- **Annual Wage Base Ceiling:** Social Security tax is capped annually by the Social Security Administration (SSA). For 2025, the taxable maximum wage base was **$176,100**; the SSA raises it every year, so check the current figure. Any earnings beyond this cumulative threshold in a calendar year are taxed at 0.00% for OASDI.
+- **Annual Wage Base Ceiling:** Social Security tax is capped annually by the Social Security Administration (SSA). For 2026 the taxable maximum is **$184,500**; the SSA usually raises it every year. Any earnings beyond this cumulative threshold in a calendar year are taxed at 0.00% for OASDI.
 - **Biweekly Deduction on $2,800:** $\$2,800.00 \times 0.062 = \mathbf{\$173.60}$
 
 ### B. Hospital Insurance (HI / Medicare)
@@ -51,14 +52,14 @@ Unlike FICA's flat percentages, Federal Income Tax (FIT) withholding is determin
 For an employee paid biweekly (26 pay periods per year) earning $2,800.00 gross per paycheck ($72,800 annualized):
 
 1. **Annualized Gross Pay:** $\$2,800.00 \times 26 = \$72,800.00$
-2. **Annual Withholding Allowance (Standard Deduction):** -$15,000.00
-3. **Annualized Adjusted Wage Base:** **$57,800.00**
+2. **Annual Withholding Allowance (Standard Deduction):** -$16,100.00
+3. **Annualized Adjusted Wage Base:** **$56,700.00**
 4. **Publication 15-T Progressive Slices:**
-   - Tax on first $11,925 at 10%: $1,192.50
-   - Tax on $11,925 to $48,475 ($36,550 at 12%): $4,386.00
-   - Tax on $48,475 to $57,800 ($9,325 at 22%): $2,051.50
-   - *Total Annualized Projected Federal Tax:* **$7,630.00**
-5. **Biweekly Federal Withholding:** $\frac{\$7,630.00}{26 \text{ pay periods}} = \mathbf{\$293.46 \text{ per paycheck}}$
+   - Tax on first $12,400 at 10%: $1,240.00
+   - Tax on $12,400 to $50,400 ($38,000 at 12%): $4,560.00
+   - Tax on $50,400 to $56,700 ($6,300 at 22%): $1,386.00
+   - *Total Annualized Projected Federal Tax:* **$7,186.00**
+5. **Biweekly Federal Withholding:** $\frac{\$7,186.00}{26 \text{ pay periods}} = \mathbf{\$276.38 \text{ per paycheck}}$
 
 ---
 
@@ -68,10 +69,10 @@ State income tax withholdings vary widely across the 50 states and over 4,000 lo
 
 | Jurisdiction Profile | Representative States / Cities | State Tax Rate Formula | Biweekly Deduction on $2,800 | Net Biweekly Paycheck |
 | :--- | :--- | :--- | :--- | :--- |
-| **Zero Income Tax** | Texas, Florida, Washington, Tennessee | 0.00% | **$0.00** | **$2,292.34** |
-| **Flat-Rate State** | North Carolina (4.5%), Arizona (2.5%), Illinois (4.95%)| Flat % on taxable base | **~$95.00 – $130.00** | **$2,162.34 – $2,197.34** |
-| **Progressive State** | California (1% to 12.3% + 1.1% SDI)| Progressive brackets | **~$125.00 + $30.80 SDI**| **$2,136.54** |
-| **State + Local City**| New York City (NYS progressive + NYC resident tax)| State + 3.876% city tax| **~$145.00 NYS + $95.00 NYC**| **$2,052.34** |
+| **Zero Income Tax** | Texas, Florida, Washington, Tennessee | 0.00% | **$0.00** | **$2,309.42** |
+| **Flat-Rate State** | North Carolina (4.5%), Arizona (2.5%), Illinois (4.95%)| Flat % on taxable base | **~$95.00 – $130.00** | **$2,179.42 – $2,214.42** |
+| **Progressive State** | California (1% to 12.3% + 1.1% SDI)| Progressive brackets | **~$125.00 + $30.80 SDI**| **$2,153.62** |
+| **State + Local City**| New York City (NYS progressive + NYC resident tax)| State + 3.876% city tax| **~$145.00 NYS + $95.00 NYC**| **$2,069.42** |
 
 An hourly worker in New York City forfeits approximately **$240 more per biweekly paycheck** in state and municipal taxes than an identical coworker performing remote work from Texas or Florida.
 
@@ -90,12 +91,12 @@ The complete itemization of an 80-hour biweekly paycheck for a single worker ear
 | **Taxable Wage Base (FICA)**| Gross minus Section 125 Health (401k is FICA taxable)| $\$2,800 - \$120$ | **$2,680.00** |
 | **FICA: Social Security**| 6.20% on FICA wage base | $\$2,680.00 \times 0.062$ | -$166.16 |
 | **FICA: Medicare** | 1.45% on FICA wage base | $\$2,680.00 \times 0.0145$ | -$38.86 |
-| **Federal Income Tax** | IRS Pub 15-T Percentage Method on $2,540 | Progressive algorithm | -$242.15 |
+| **Federal Income Tax** | IRS Pub 15-T Percentage Method on $2,540 | Progressive algorithm | -$220.95 |
 | **State Income Tax** | State Department of Revenue algorithm | ~$2,540 \times 0.045$ | -$114.30 |
-| **NET TAKE-HOME PAY** | Direct Deposit Amount to Employee Checking | Line-by-line total | **$1,978.53** |
+| **NET TAKE-HOME PAY** | Direct Deposit Amount to Employee Checking | Line-by-line total | **$1,999.73** |
 
 ### The Power of Pre-Tax Deductions
-Notice that by contributing **$140.00 to a 401(k)** and **$120.00 to health insurance**, the employee sheltered $260.00 from federal and state income taxes. This reduced federal and state withholding by approximately **$69.00**, meaning the $260.00 in retirement and healthcare benefits only reduced take-home pay by **$191.00**.
+Notice that by contributing **$140.00 to a 401(k)** and **$120.00 to health insurance**, the employee sheltered $260.00 from federal and state income taxes. This reduced federal and state withholding by approximately **$67.00**, meaning the $260.00 in retirement and healthcare benefits only reduced take-home pay by **$193.00**.
 
 ---
 
@@ -105,7 +106,7 @@ At the conclusion of the tax year, the cumulative results of these hourly deduct
 - **Box 1 (Wages, tips, other compensation):** Gross wages minus pre-tax retirement, HSA, and Section 125 healthcare deductions. This is the figure transferred to Form 1040 Line 1z.
 - **Box 2 (Federal income tax withheld):** Total cumulative FIT withheld across all paychecks.
 - **Box 3 (Social Security wages):** Total earnings subject to OASDI (typically higher than Box 1 because 401(k) contributions are not exempt from FICA).
-- **Box 4 (Social Security tax withheld):** Exactly 6.2% of Box 3 (capped at $10,918.20 for 2025).
+- **Box 4 (Social Security tax withheld):** Exactly 6.2% of Box 3 (capped at $11,439.00 for 2026).
 - **Box 5 (Medicare wages and tips):** Total earnings subject to Medicare (no annual cap).
 - **Box 6 (Medicare tax withheld):** 1.45% of Box 5 plus any 0.9% Additional Medicare Tax.
 

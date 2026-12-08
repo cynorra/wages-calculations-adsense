@@ -4,6 +4,7 @@ description: "Why living in a zero-income-tax state (Texas, Florida) does not al
 tool: "no-state-income-tax-paycheck-comparison"
 status: "published"
 published: "2026-11-18"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
@@ -31,21 +32,21 @@ However, public finance economists caution that evaluating state affordability s
 
 ## The Paycheck Comparison: $100,000 Gross Salary Across 4 States
 
-To evaluate direct paycheck take-home cash flow, examine a single filer earning $100,000 annually ($48.08/hr, 2,080 hours) claiming a standard deduction of roughly $15,000:
+To evaluate direct paycheck take-home cash flow, examine a single filer earning $100,000 annually ($48.08/hr, 2,080 hours) claiming a standard deduction of $16,100 for 2026:
 
 | Tax & Deduction Component | Zero-Tax State (Texas / Florida) | Flat-Tax State (North Carolina - 4.5%) | High-Tax State (California) | High-Tax State (New York City) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Gross Annual Salary** | $100,000.00 | $100,000.00 | $100,000.00 | $100,000.00 |
-| **Federal Income Tax (FIT)**| $13,614.00 | $13,614.00 | $13,614.00 | $13,614.00 |
+| **Federal Income Tax (FIT)**| $13,170.00 | $13,170.00 | $13,170.00 | $13,170.00 |
 | **FICA (Social Security 6.2%)**| $6,200.00 | $6,200.00 | $6,200.00 | $6,200.00 |
 | **FICA (Medicare 1.45%)** | $1,450.00 | $1,450.00 | $1,450.00 | $1,450.00 |
 | **State Income Tax (SIT)**| **$0.00** | **$3,825.00** | **$5,650.00** | **$5,420.00** |
 | **Local / Municipal Tax** | **$0.00** | **$0.00** | **$0.00** | **$3,650.00 (NYC)** |
 | **State Disability / Family Leave**| **$0.00** | **$0.00** | **$1,100.00 (CA SDI)**| **$260.00 (NY PFL)** |
-| **Total Annual Taxes Withheld**| **$21,264.00** | **$25,089.00** | **$28,014.00** | **$30,394.00** |
-| **Net Annual Take-Home** | **$78,736.00** | **$74,911.00** | **$71,986.00** | **$69,606.00** |
-| **Net Monthly Cash Flow** | **$6,561.33** | **$6,242.58** | **$5,998.83** | **$5,800.50** |
-| **Net Biweekly Paycheck** | **$3,028.31** | **$2,881.19** | **$2,768.69** | **$2,677.15** |
+| **Total Annual Taxes Withheld**| **$20,820.00** | **$24,645.00** | **$27,570.00** | **$29,950.00** |
+| **Net Annual Take-Home** | **$79,180.00** | **$75,355.00** | **$72,430.00** | **$70,050.00** |
+| **Net Monthly Cash Flow** | **$6,598.33** | **$6,279.58** | **$6,035.83** | **$5,837.50** |
+| **Net Biweekly Paycheck** | **$3,045.38** | **$2,898.27** | **$2,785.77** | **$2,694.23** |
 
 ### Paycheck Cash Flow Arbitrage:
 - An employee living in Texas or Florida retains **$6,750 more per year ($563/month)** than an identical colleague in California.

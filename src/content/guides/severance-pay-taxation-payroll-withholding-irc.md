@@ -5,6 +5,7 @@ key_takeaway: "Severance is taxable wages for federal income tax and for Social 
 tool: "hourly-paycheck-tax-calculator"
 status: "published"
 published: "2026-11-18"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 updated: 2026-11-18
 ---
@@ -21,7 +22,7 @@ Severance pay is money an employer pays when employment ends. No federal law req
 | State income tax | Generally taxed; state supplemental rates may apply |
 | Unemployment tax (FUTA/SUTA) | Generally applies to severance in the year paid |
 
-The Social Security portion stops once the employee's wages for the year reach the annual wage base ($176,100 in 2025, and indexed upward each year). An executive who has already earned the base in the year will see only Medicare withheld on severance.
+The Social Security portion stops once the employee's wages for the year reach the annual wage base ($184,500 in 2026, and usually raised each year). An executive who has already earned the base in the year will see only Medicare withheld on severance.
 
 ## Lump sum vs. salary continuation
 

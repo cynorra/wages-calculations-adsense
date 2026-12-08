@@ -69,6 +69,22 @@ jobs:
             git push origin main
           fi
 
+      # Corrected guides reach the live site one a day (never in bulk). Runs even if generation failed.
+      - name: Release one queued rewrite
+        if: always()
+        run: |
+          node scripts/push-rewrites.mjs
+          if git diff --quiet -- scripts/data/rewrite-queue.json; then exit 0; fi
+          git config user.name "The Wage Report Bot"
+          git config user.email "bot@thewagereport.com"
+          git commit -qm "content: release one queued rewrite [skip ci]" -- scripts/data/rewrite-queue.json
+          git pull --rebase --autostash origin main
+          git push origin main
+          gh workflow run deploy.yml --ref main
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Trigger deploy workflow
         run: |
           echo "Triggering site deployment to Cloudflare Pages..."

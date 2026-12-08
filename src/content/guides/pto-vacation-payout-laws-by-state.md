@@ -4,6 +4,7 @@ description: "How to convert unused vacation hours into cash value upon job sepa
 tool: "pto-payout-calculator"
 status: "published"
 published: "2026-11-17"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
@@ -66,7 +67,7 @@ The Internal Revenue Service (IRS) classifies lump-sum payouts of accrued leave 
 When supplemental wages are paid concurrently or separately from regular wages, employers typically utilize the flat **Percentage Method for Supplemental Wages**:
 
 1. **Federal Income Tax (FIT) Withholding:** Flat statutory rate of **22.00%** on supplemental wages up to $1 million (37% on amounts over $1 million).
-2. **FICA Social Security Tax:** Standard statutory rate of **6.20%** (unless YTD earnings exceed $176,100).
+2. **FICA Social Security Tax:** Standard statutory rate of **6.20%** (unless YTD earnings exceed $184,500, the 2026 wage base).
 3. **FICA Medicare Tax:** Standard statutory rate of **1.45%**.
 4. **State Income Tax (SIT) Supplemental Rate:** Flat supplemental state rate (e.g., California withholds 10.23% for supplemental wages or bonuses; New York withholds up to 11.70% combined).
 

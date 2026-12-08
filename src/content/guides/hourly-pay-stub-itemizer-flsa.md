@@ -4,6 +4,7 @@ description: "Understanding payroll stub acronyms (YTD Gross, Fed Withholding, F
 tool: "hourly-pay-stub-calculator"
 status: "published"
 published: "2026-11-05"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 updated: 2026-11-18
 ---
@@ -54,7 +55,7 @@ This section itemizes mandatory taxes subtracted by government authority:
 | Tax Code / Acronym | Full Program Title | Federal / State Authority | Standard Tax Rate Formula |
 | :--- | :--- | :--- | :--- |
 | **FED W/H / FIT** | Federal Income Tax Withholding | Internal Revenue Code § 3402 | Calculated using IRS Pub 15-T and employee Form W-4 elections. |
-| **FICA SS / OASDI**| Social Security (Old-Age, Survivors & Disability)| Internal Revenue Code § 3101(a)| Flat 6.20% on gross wages up to the annual wage cap ($176,100). |
+| **FICA SS / OASDI**| Social Security (Old-Age, Survivors & Disability)| Internal Revenue Code § 3101(a)| Flat 6.20% on gross wages up to the annual wage cap ($184,500 in 2026). |
 | **FICA MED / HI** | Medicare Hospital Insurance | Internal Revenue Code § 3101(b)| Flat 1.45% on all gross compensation with zero ceiling. |
 | **ADD MED / MED2**| Additional Medicare Surtax | IRC § 3101(b)(2) | 0.90% levied on wages exceeding $200,000. |
 | **ST W/H / SIT** | State Income Tax Withholding | State Department of Revenue | Varies from 0.00% (TX, FL, WA) to progressive state rates. |
@@ -94,7 +95,7 @@ Perform a quick mathematical check:
 - If the numbers diverge significantly, your payroll department has misconfigured your pre-tax deduction exemptions.
 
 ### Step 3: Monitor the Social Security Wage Cap
-If your YTD Gross approaches or exceeds the annual Social Security cap ($176,100 for 2025; indexed each year), verify that the 6.2% FICA SS deduction ceases completely for all remaining paychecks in that calendar year.
+If your YTD Gross approaches or exceeds the annual Social Security cap ($184,500 for 2026; indexed each year), verify that the 6.2% FICA SS deduction ceases completely for all remaining paychecks in that calendar year.
 
 ### Step 4: Reconcile PTO Accruals and Balances
 Many states require pay stubs to display current available Paid Time Off (PTO), sick leave balances, and accrued hours earned during the pay period. Verify that PTO hours deducted reflect actual time taken off.
