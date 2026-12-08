@@ -7,7 +7,6 @@ status: "published"
 published: "2026-11-18"
 updated: "2026-12-09"
 author_slug: "eren-simsir"
-updated: 2026-11-18
 ---
 
 Severance pay is money an employer pays when employment ends. No federal law requires it for most employees, so it exists by contract, policy, or negotiation. But once it is paid, the tax rules are firm: it is **wages**, and it is taxed more like a final paycheck than like a gift or a settlement.
