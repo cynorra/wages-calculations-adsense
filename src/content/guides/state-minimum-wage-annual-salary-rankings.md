@@ -1,128 +1,112 @@
 ---
 title: "50-State Minimum Wage to Annual Salary Rankings & Cost of Living"
-description: "Comprehensive 2026 rankings of all 50 US state statutory minimum wages converted into 2,080-hour annual base salaries from $15,080 to $36,400+."
+description: "2026 minimum wage for every state and DC from the Department of Labor, converted to full-time weekly, monthly and annual pay."
 tool: "state-minimum-wage-to-annual-salary-calculator"
 status: "published"
 published: "2026-11-18"
+updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
-## The Great Minimum Wage Divergence: Federal Stagnation vs. State Action
+A full-time job at the federal minimum wage of $7.25 pays $15,080.00 a year. At the highest basic state rate, District of Columbia's $18.40, the same 2,080 hours pay $38,272.00: a difference of $23,192.00. The figures below are the basic rates listed by the U.S. Department of Labor, as updated on November 5, 2026.
 
-In American labor economics, the geographic location where an employee works has become the single most decisive factor governing entry-level earning power. 
+## How to read the tables
 
-Under Section 6(a)(1) of the Fair Labor Standards Act (**29 U.S.C. § 206(a)(1)**), the federal statutory minimum wage was last increased on July 24, 2009, when it was set at **$7.25 per hour**. Over a standard full-time corporate labor year consisting of **2,080 working hours** (40 hours per week across 52 weeks), the federal minimum wage delivers:
+Weekly pay is the hourly rate times 40. Annual pay is the rate times 2,080 hours, which assumes a paid week every week of the year. The monthly column is the annual figure divided by twelve. All amounts are before tax. Part-time schedules, unpaid holidays and weeks without work reduce them in proportion.
 
-$$\text{Federal Annual Minimum Gross} = \$7.25 \times 2,080 \text{ hours} = \mathbf{\$15,080.00 \text{ per year}}$$
+## $15.00 an hour and above (19 places)
 
-$$\text{Federal Biweekly Paycheck} = \frac{\$15,080.00}{26 \text{ periods}} = \mathbf{\$580.00 \text{ gross}}$$
+| State | Hourly minimum | Week (40h) | Month (avg) | Year (2,080h) |
+| :--- | ---: | ---: | ---: | ---: |
+| District of Columbia | $18.40 | $736.00 | $3,189.33 | $38,272.00 |
+| Washington | $17.13 | $685.20 | $2,969.20 | $35,630.40 |
+| Connecticut | $16.94 | $677.60 | $2,936.27 | $35,235.20 |
+| California | $16.90 | $676.00 | $2,929.33 | $35,152.00 |
+| Hawaii | $16.00 | $640.00 | $2,773.33 | $33,280.00 |
+| New York | $16.00 | $640.00 | $2,773.33 | $33,280.00 |
+| Rhode Island | $16.00 | $640.00 | $2,773.33 | $33,280.00 |
+| New Jersey | $15.92 | $636.80 | $2,759.47 | $33,113.60 |
+| Oregon | $15.55 | $622.00 | $2,695.33 | $32,344.00 |
+| Colorado | $15.16 | $606.40 | $2,627.73 | $31,532.80 |
+| Arizona | $15.15 | $606.00 | $2,626.00 | $31,512.00 |
+| Maine | $15.10 | $604.00 | $2,617.33 | $31,408.00 |
+| Delaware | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Florida | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Illinois | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Maryland | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Massachusetts | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Missouri | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
+| Nebraska | $15.00 | $600.00 | $2,600.00 | $31,200.00 |
 
-Because the federal statutory wage floor has remained unchanged for over 17 years—eroded by more than 45% cumulative Consumer Price Index (CPI) inflation—a dramatic jurisdictional divide has opened. Under FLSA Section 18(a) (**29 U.S.C. § 218(a)**), states and municipalities retain the constitutional authority to establish higher minimum wage standards, with employers required to obey whichever standard provides greater protection to workers.
+## Between the federal rate and $15.00 (12 states)
 
-Today, **30 states and the District of Columbia enforce minimum wage rates substantially higher than the federal baseline**, while **20 states remain locked at the $7.25 federal floor**.
+| State | Hourly minimum | Week (40h) | Month (avg) | Year (2,080h) |
+| :--- | ---: | ---: | ---: | ---: |
+| Vermont | $14.42 | $576.80 | $2,499.47 | $29,993.60 |
+| Alaska | $14.00 | $560.00 | $2,426.67 | $29,120.00 |
+| Michigan | $13.73 | $549.20 | $2,379.87 | $28,558.40 |
+| Virginia | $12.77 | $510.80 | $2,213.47 | $26,561.60 |
+| Nevada | $12.00 | $480.00 | $2,080.00 | $24,960.00 |
+| New Mexico | $12.00 | $480.00 | $2,080.00 | $24,960.00 |
+| South Dakota | $11.85 | $474.00 | $2,054.00 | $24,648.00 |
+| Minnesota | $11.41 | $456.40 | $1,977.73 | $23,732.80 |
+| Arkansas | $11.00 | $440.00 | $1,906.67 | $22,880.00 |
+| Ohio | $11.00 | $440.00 | $1,906.67 | $22,880.00 |
+| Montana | $10.85 | $434.00 | $1,880.67 | $22,568.00 |
+| West Virginia | $8.75 | $350.00 | $1,516.67 | $18,200.00 |
 
----
+## States where $7.25 applies (20 states)
 
-## 2026 State Minimum Wage to Annual Salary Rankings
+Alabama, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Mississippi, New Hampshire, North Carolina, North Dakota, Oklahoma, Pennsylvania, South Carolina, Tennessee, Texas, Utah, Wisconsin, Wyoming.
 
-Converting statutory hourly minimum wages into full-time annualized gross earnings (assuming an unadjusted 2,080-hour work year) establishes clear economic tiers across the nation:
+In these states a covered worker is owed the federal rate, $290.00 for a 40-hour week and $15,080.00 for a full year. Some of them have no state minimum wage law at all, and in Georgia and Wyoming the state figure is $5.15, which matters only for the few jobs that federal law does not cover.
 
-### Tier 1: High Statutory Tiers ($15.00/hr to $17.50+/hr | $31,200 to $36,400+ Gross)
+## Exceptions inside a state
 
-| Jurisdiction | Statutory Hourly Minimum | Weekly Gross (40h) | Biweekly Gross (80h) | Annualized Gross Salary (2,080h) | Indexing Mechanism |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **District of Columbia** | **$17.50 / hr** | $700.00 | $1,400.00 | **$36,400.00** | Annual CPI Inflation Adjust |
-| **Washington State** | **$16.66 / hr** | $666.40 | $1,332.80 | **$34,652.80** | Annual CPI-W Indexing |
-| **California** | **$16.50 / hr\*** | $660.00 | $1,320.00 | **$34,320.00** | Annual CPI Indexing (Max 3.5%) |
-| **Connecticut** | **$16.35 / hr** | $654.00 | $1,308.00 | **$34,008.00** | Indexed to Employment Cost Index |
-| **New York (NYC / Suburbs)**| **$16.00 / hr** | $640.00 | $1,280.00 | **$33,280.00** | Statutory stepped increases |
-| **New Jersey** | **$15.49 / hr** | $619.60 | $1,239.20 | **$32,219.20** | Annual CPI Inflation Adjust |
-| **Massachusetts** | **$15.00 / hr** | $600.00 | $1,200.00 | **$31,200.00** | Legislative statutory baseline |
-| **Maryland** | **$15.00 / hr** | $600.00 | $1,200.00 | **$31,200.00** | Statutory baseline across all sizes |
+A single state figure can hide several rates. These are the main ones noted for states above the federal level:
 
-*\*Industry-Specific Outliers in California:* Under California AB 1228, fast-food restaurant employees at chains with 60+ national locations earn a mandatory statutory minimum of **$20.00 per hour ($41,600 annualized)**. Under SB 525, healthcare workers receive escalating statutory minimums ranging from **$18.00 to $23.00 per hour**.
+- **Washington:** Some cities are higher.
+- **California:** Some industries and cities are higher.
+- **New York:** $17.00 in New York City, Long Island and Westchester.
+- **New Jersey:** $15.23 for small and seasonal employers.
+- **Oregon:** $16.80 Portland metro, $14.55 non-urban counties.
+- **Colorado:** Some cities are higher.
+- **Illinois:** Employers with 4 or more employees.
+- **Nebraska:** Employers with 4 or more employees.
+- **Michigan:** Rises to $15.00 on January 1, 2027.
+- **New Mexico:** Some cities are higher.
+- **Arkansas:** Employers with 4 or more employees.
+- **Ohio:** $7.25 for businesses under $405,000 in gross receipts.
+- **Montana:** Lower rate for some very small non-FLSA businesses.
+- **West Virginia:** Employers with 6 or more at one location.
 
----
+Cities and counties may set their own minimums above the state rate, and some industries have their own floors. Those local and industry rates are not in the tables, so check your city and your state labor department as well.
 
-### Tier 2: Progressive Mid-Tier States ($12.00/hr to $14.99/hr | $24,960 to $31,180 Gross)
+## Which rate applies to you
 
-| Jurisdiction | Statutory Hourly Minimum | Weekly Gross (40h) | Biweekly Gross (80h) | Annualized Gross Salary (2,080h) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Colorado** | **$14.81 / hr** | $592.40 | $1,184.80 | **$30,804.80** |
-| **Arizona** | **$14.70 / hr** | $588.00 | $1,176.00 | **$30,576.00** |
-| **Maine** | **$14.65 / hr** | $586.00 | $1,172.00 | **$30,472.00** |
-| **Illinois** | **$14.00 / hr** | $560.00 | $1,120.00 | **$29,120.00** |
-| **Florida** | **$14.00 / hr** | $560.00 | $1,120.00 | **$29,120.00** (Constitutional step to $15 in Sep 2026) |
-| **Virginia** | **$12.41 / hr** | $496.40 | $992.80 | **$25,812.80** |
-| **Missouri** | **$12.30 / hr** | $492.00 | $984.00 | **$25,584.00** |
-| **New Mexico** | **$12.00 / hr** | $480.00 | $960.00 | **$24,960.00** |
+Where federal, state and local law differ, an employer has to follow the one that is most favourable to the worker, which in practice means the highest rate that covers the job. The rate depends on where the work is performed, not where the company has its headquarters.
 
----
+Three groups follow different rules. Tipped employees may be paid a lower cash wage where the law allows a tip credit, provided tips bring them up to the full minimum; several states allow no credit at all. Federal law also permits a youth wage of $4.25 for employees under 20 during their first 90 days with an employer, and some states restrict it. Certain students and trainees can be paid less only under specific certificates.
 
-### Tier 3: The Federal Floor States ($7.25/hr | $15,080 Gross)
-Twenty US states enforce no state-level minimum wage statute or match the federal standard directly:
-- **Southern States:** Texas, Georgia (state statute is $5.15, but $7.25 federal applies), Alabama (no state law), Mississippi (no state law), Tennessee (no state law), Louisiana (no state law), North Carolina ($7.25), South Carolina (no state law).
-- **Midwest & Mountain:** Pennsylvania ($7.25), Indiana ($7.25), Wisconsin ($7.25), Iowa ($7.25), Kansas ($7.25), Oklahoma ($7.25), Idaho ($7.25), Utah ($7.25), Wyoming ($7.25), North Dakota ($7.25).
+## Overtime at the minimum wage
 
----
+Non-exempt workers earn at least one and a half times their regular rate for hours over 40 in a workweek. At $7.25 the overtime rate is at least $10.88; at $15.00 it is at least $22.50. Four overtime hours a week for 50 weeks add $2,175.00 a year at the federal rate and $4,500.00 at $15.00.
 
-## The $21,320 Geographic Wage Gap: Washington vs. Texas
+## If you are paid less than the minimum
 
-Comparing entry-level earnings between a high-tier state and a federal floor state illustrates the magnitude of regional divergence:
+Keep your own record of hours and pay, and keep the pay stubs. You can file a complaint with the Wage and Hour Division of the Department of Labor or with your state labor department; federal law prohibits retaliation for doing so. Back pay claims under the federal law are generally limited to two years, or three for willful violations, so do not wait.
 
-$$\text{Washington State Full-Time Gross} = \$34,652.80$$
+## When rates change
 
-$$\text{Texas / Georgia Full-Time Gross} = \$15,080.00$$
+Many states adjust on January 1, some on July 1 or another date, often by an inflation formula. Michigan's rate, for example, is scheduled to rise to $15.00 on January 1, 2027. Confirm the current figure before you rely on it.
 
-$$\mathbf{\text{Annual Gross Earnings Difference} = \$34,652.80 - \$15,080.00 = \mathbf{\$19,572.80 \text{ per year}}}$$
+## Related guides
 
-If comparing against Washington, D.C. ($36,400.00), the gap expands to **$21,320.00 per year**—meaning an entry-level worker in the capital earns **2.41 times more gross income** for the exact same 2,080 hours of labor than an identical worker in Houston, Atlanta, or Philadelphia.
+- [Overtime: time and a half rules](/guides/flsa-overtime-time-and-a-half-rules/)
+- [Tipped minimum wage and the tip credit](/guides/tipped-minimum-wage-tip-credit-audit/)
 
----
-
-## Regional Price Parities (RPP): Real Purchasing Power Analysis
-
-A higher nominal wage does not automatically translate into a higher standard of living. To measure real purchasing power, the US Bureau of Economic Analysis (BEA) calculates **Regional Price Parities (RPPs)**, which index the cost of goods, services, and housing relative to the national average (set at 100.0):
-
-| Metro / State | Nominal Min. Wage (2,080h) | State / Metro RPP Index | Cost-Adjusted "Real" Annual Salary |
-| :--- | :--- | :--- | :--- |
-| **Washington State (Seattle Metro)**| $34,652.80 ($16.66/hr) | **114.2** (14.2% more expensive) | **$30,344.00** |
-| **California (Bay Area / LA)** | $34,320.00 ($16.50/hr) | **112.5** (12.5% more expensive) | **$30,506.00** |
-| **Illinois (Chicago Metro)** | $29,120.00 ($14.00/hr) | **101.4** (1.4% more expensive) | **$28,718.00** |
-| **Ohio (Cleveland / Columbus)** | $22,464.00 ($10.80/hr) | **91.8** (8.2% cheaper) | **$24,470.00** |
-| **Texas (Interior Metros)** | $15,080.00 ($7.25/hr) | **96.5** (3.5% cheaper) | **$15,627.00** |
-| **Mississippi (Rural)** | $15,080.00 ($7.25/hr) | **85.3** (14.7% cheaper) | **$17,678.00** |
-
-### The Critical Economic Finding:
-While low-wage states enjoy lower grocery and rental costs, **the cost-of-living advantage is completely insufficient to bridge the federal wage deficit**. Even after adjusting for Mississippi's lowest-in-the-nation living costs (RPP of 85.3), a minimum wage worker's purchasing power equates to only **$17,678**, compared to over **$30,300 in real purchasing power** in Washington State or California.
-
----
-
-## Municipal Super-Minimums: Cities Leading State Baselines
-
-Beyond state boundaries, major metropolitan city councils have established municipal wage ordinances that outpace their surrounding states:
-- **Tukwila, WA:** $20.29 / hour ($42,203.20 annualized)
-- **Seattle, WA:** $19.97 / hour ($41,537.60 annualized)
-- **West Hollywood, CA:** $19.60 / hour ($40,768.00 annualized)
-- **San Francisco, CA:** $18.67 / hour ($38,833.60 annualized)
-- **Denver, CO:** $18.29 / hour ($38,043.20 annualized)
-
-In these cities, municipal ordinances require employers to audit physical work locations. Under the "2-Hour Rule" enforced in jurisdictions like San Francisco and Seattle, an employee who normally works outside the city but performs **more than two hours of work within municipal boundaries** during a workweek must be compensated at the higher city minimum rate for those specific hours.
-
----
-
-## Related Statutory & Payroll Guides
-
-For additional context on FLSA regulations and take-home calculations, review our related guides:
-
-- [Biweekly Paycheck Schedules: Navigating 26-Pay-Period Years and Magic Months](/guides/biweekly-paycheck-calculation-26-periods/)
-- [Reverse Paycheck Audit: Biweekly to Hourly Rate Deconstruction](/guides/reverse-biweekly-to-hourly-rate-audit/)
-- [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
-
-## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+## Sources
 
 - [DOL: state minimum wage laws](https://www.dol.gov/agencies/whd/minimum-wage/state)
-- [29 U.S.C. § 206, minimum wage (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/206)
-- [New York State Department of Labor: minimum wage](https://dol.ny.gov/minimum-wage-0)
+- [DOL: minimum wage](https://www.dol.gov/agencies/whd/minimum-wage)
+- [DOL: how to file a complaint](https://www.dol.gov/agencies/whd/contact/complaints)
