@@ -499,8 +499,10 @@ ${renderSources(topic.sources)}`;
       published_at: `${publishDate}T12:00:00Z`,
       author_slug: "eren-simsir",
     };
-    await pushToSupabase(row);
-    await pushToFirestore(row, env.FIREBASE_SERVICE_ACCOUNT, env.FIRESTORE_COLLECTION);
+    // Firestore is the source of truth for the build; Supabase is an optional mirror and must not stop the run.
+    await pushToSupabase(row).catch((e) => console.warn(`[Supabase] Unreachable, skipped: ${e.cause?.code || e.message}`));
+    const saved = await pushToFirestore(row, env.FIREBASE_SERVICE_ACCOUNT, env.FIRESTORE_COLLECTION);
+    if (!saved) throw new Error(`Firestore push failed for '${row.slug}'; the guide would not appear on the site.`);
   }
 
   console.log(`\n[Generator] COMPLETED: "${topic.title}" is ready for deployment.`);
