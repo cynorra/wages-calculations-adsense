@@ -58,24 +58,28 @@ const schema = [breadcrumbSchema(crumbs)];
         Pursuant to Title 26 of the United States Code (Internal Revenue Code):
       </p>
       <ul>
-        <li><strong>Old-Age, Survivors, and Disability Insurance (OASDI - Social Security):</strong> 6.2% withheld from employee wages up to the statutory wage base limit of <strong>$176,100 for 2026</strong>. Employer contributes a matching 6.2%.</li>
+        <li><strong>Old-Age, Survivors, and Disability Insurance (OASDI - Social Security):</strong> 6.2% withheld from employee wages up to the statutory wage base limit of <strong>$184,500 for 2026</strong>. Employer contributes a matching 6.2%.</li>
         <li><strong>Hospital Insurance (HI - Medicare):</strong> 1.45% withheld on all wages without cap. Employer matches 1.45%.</li>
-        <li><strong>Additional Medicare Tax:</strong> 0.9% withheld on employee wages exceeding $200,000 (single) or $250,000 (married filing jointly), with no employer match.</li>
+        <li><strong>Additional Medicare Tax:</strong> 0.9% on wages above $200,000, which employers withhold regardless of filing status (the liability threshold is $250,000 for joint filers). No employer match.</li>
       </ul>
 
-      <h2>4. Federal Income Tax Withholding (IRS Pub 15-T)</h2>
+      <h2>4. Federal Income Tax Estimate (tax year 2026)</h2>
       <p>
-        Federal income tax withholding is calculated using the percentage method tables of <strong>IRS Publication 15-T</strong>:
+        The take-home and pay raise calculators estimate annual income tax; they do not reproduce an employer's per-paycheck withholding from Form W-4 and Publication 15-T.
       </p>
       <ol>
-        <li>Gross wage is reduced by pre-tax contributions (Section 401(k), Section 125 cafeteria plans, and HSA/FSA deferrals).</li>
-        <li>Annual standard deduction is applied ($15,000 for single filers; $30,000 for married joint filers in 2026).</li>
-        <li>Progressive marginal tax brackets (10%, 12%, 22%, 24%, 32%, 35%, 37%) are applied strictly to the taxable excess within each bracket.</li>
+        <li>Gross wages are reduced by any traditional 401(k) amount you enter. That amount still counts for Social Security and Medicare.</li>
+        <li>The standard deduction is subtracted: $16,100 single, $32,200 married filing jointly, $24,150 head of household.</li>
+        <li>The 10%, 12%, 22%, 24%, 32%, 35% and 37% rates apply only to the income inside each bracket.</li>
+        <li>Credits, dependents, other income and the temporary deductions for tips and overtime premium are not modelled.</li>
       </ol>
-
-      <h2>5. State Income Tax Modeling</h2>
       <p>
-        Nine states impose no personal wage income tax: <strong>Alaska, Florida, Nevada, New Hampshire (dividends/interest only), South Dakota, Tennessee, Texas, Washington (capital gains only), and Wyoming</strong>. For all other states, statutory flat tax rates or progressive bracket distributions are applied to adjusted gross income.
+        Sources: <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill">IRS 2026 inflation adjustments</a> and the <a href="https://www.ssa.gov/oact/cola/cbb.html">SSA contribution and benefit base</a>.
+      </p>
+
+      <h2>5. State Income Tax</h2>
+      <p>
+        State rules differ too much to model reliably in one formula, so the calculators ask for your own effective state rate. Enter 0 for states that do not tax wages: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming. Local income taxes are not included.
       </p>
     </div>
   </div>
