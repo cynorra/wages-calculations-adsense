@@ -110,3 +110,9 @@ Many states adjust on January 1, some on July 1 or another date, often by an inf
 - [DOL: state minimum wage laws](https://www.dol.gov/agencies/whd/minimum-wage/state)
 - [DOL: minimum wage](https://www.dol.gov/agencies/whd/minimum-wage)
 - [DOL: how to file a complaint](https://www.dol.gov/agencies/whd/contact/complaints)
+
+## Related Statutory & Payroll Guides
+
+For additional context on FLSA regulations and compensation compliance, review our related guides:
+
+- [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
