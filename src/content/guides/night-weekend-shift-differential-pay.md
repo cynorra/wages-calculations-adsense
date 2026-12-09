@@ -5,7 +5,7 @@ tool: "shift-differential-pay-calculator"
 status: "published"
 published: "2026-11-10"
 author_slug: "eren-simsir"
-updated: 2026-11-24
+updated: 2026-12-09
 ---
 
 ## What is Shift Differential Pay?
@@ -39,7 +39,7 @@ In hospital intensive care units (ICUs) and high-volume logistics networks, empl
 
 ---
 
-## The Overtime Mandate: FLSA Section 7(e) Regular Rate Integration
+## Overtime and the Regular Rate: FLSA Section 7(e)
 
 The single most common wage violation associated with shift differentials is the **failure to incorporate the differential into the regular rate of pay for overtime purposes**.
 

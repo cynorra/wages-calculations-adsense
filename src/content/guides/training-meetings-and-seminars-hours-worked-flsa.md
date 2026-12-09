@@ -7,7 +7,7 @@ status: "published"
 structure: "question-answer"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-11-21
+updated: 2026-12-09
 ---
 
 ## Under what conditions does the FLSA permit excluding training time from compensable hours?
@@ -22,7 +22,7 @@ The determination of whether training is "directly related" to an employee's job
 
 Any meeting required by an employer is compensable time under 29 C.F.R. § 785.27. If an employer requires staff to attend a morning briefing or an evening safety lecture, the time spent in attendance qualifies as hours worked. This remains true even if the meeting takes place before the start of the scheduled shift or after the employee has clocked out. Because the meeting is mandatory, it fails the "voluntary" test mandated by the regulation, thereby nullifying the possibility of excluding it from the payroll. Controllers must ensure these hours are captured in the timekeeping system to avoid violations of the FLSA. If the meeting time pushes the employee’s total hours beyond 40 in a workweek, the employer must pay the overtime premium of at least 1.5 times the regular rate, as defined in 29 C.F.R. § 778.107. Failure to record these minutes often leads to significant back-pay liabilities during [salary exempt vs non-exempt FLSA test](/guides/salary-exempt-vs-non-exempt-flsa-test/) audits, as the Department of Labor views these sessions as essential operational components.
 
-## Does the performance of productive work during a training session mandate compensation?
+## Does the performance of productive work during a training session require compensation?
 
 The performance of any productive work during a training session automatically disqualifies that time from the exclusion criteria set forth in 29 C.F.R. § 785.27. If an employee is attending a seminar but is simultaneously tasked with answering customer emails, processing payroll data, or monitoring production lines, the training session is converted into hours worked. The Department of Labor’s position is that the presence of productive work indicates the employee is serving the employer’s interest, regardless of the educational setting. Payroll controllers should exercise caution when employees participate in webinars or virtual training while logged into internal systems. If an employee is expected to "multitask" during a training video, the entire duration of that video must be recorded as compensable time. This regulation prevents employers from masking productive labor as non-compensable "educational time." When performing a [reverse biweekly to hourly rate audit](/guides/reverse-biweekly-to-hourly-rate-audit/), all such "dual-purpose" time must be included in the denominator to ensure the calculated hourly rate does not fall below the [state minimum wage annual salary rankings](/guides/state-minimum-wage-annual-salary-rankings/).
 

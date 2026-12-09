@@ -98,7 +98,7 @@ Implement telematics or mobile geofenced timekeeping systems that automatically 
 
 ---
 
-## Operational Failure Mode 3: Mandatory Digital Training and Off-Hours Compliance Seminars
+## Operational Failure Mode 3: Digital Training and Off-Hours Compliance Seminars
 
 ### Symptom
 Hourly workforce members complete mandatory online compliance, safety, or skills training modules at home outside regular shift hours without recording time, under managerial directives to keep training off company hours.

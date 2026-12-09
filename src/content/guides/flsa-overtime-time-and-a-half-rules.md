@@ -4,11 +4,11 @@ description: "Federal FLSA Section 7(a) overtime requirements, California daily 
 tool: "overtime-pay-calculator"
 status: "published"
 published: "2026-10-22"
-updated: "2026-10-27"
+updated: 2026-12-09
 author_slug: "eren-simsir"
 ---
 
-## Federal Overtime Mandate: FLSA Section 7(a) Statutory Authority
+## Federal Overtime Rule: FLSA Section 7(a)
 
 In United States employment law, the cornerstone of worker compensation is the overtime mandate established under Section 7(a) of the **Fair Labor Standards Act of 1938 (codified at 29 U.S.C. § 207)**. The statute dictates:
 

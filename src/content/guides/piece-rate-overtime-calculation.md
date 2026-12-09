@@ -9,7 +9,7 @@ published: "2026-11-18"
 author_slug: "eren-simsir"
 ---
 
-## Statutory Framework of 29 C.F.R. § 778.111 and the FLSA Regular Rate Mandate
+## Statutory Framework of 29 C.F.R. § 778.111 and the FLSA Regular Rate Requirement
 
 Under 29 U.S.C. § 207(a)(1) of the Fair Labor Standards Act (FLSA), employers must compensate non-exempt employees who work more than 40 hours per workweek at a rate not less than one and one-half times their regular rate of pay. Payment on a piece-rate, incentive, or production basis does not relieve an employer of this statutory obligation; piece-rate workers remain non-exempt unless they satisfy specific managerial or administrative duties tests governed by [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/). The mechanism for establishing the regular rate for pieceworkers is codified at 29 C.F.R. § 778.111.
 

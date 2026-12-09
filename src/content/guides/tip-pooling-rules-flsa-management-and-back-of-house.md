@@ -197,7 +197,7 @@ Furthermore, state standards vary regarding credit card fee deductions. For inst
 
 ---
 
-## Mandatory Employer Compliance Framework
+## Employer Compliance Framework
 
 To ensure operational compliance with 29 U.S.C. § 203(m)(2)(B) and 29 C.F.R. Part 531, corporate payroll controllers and compensation analysts must enforce the following formal administrative protocols:
 

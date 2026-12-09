@@ -9,7 +9,7 @@ published: "2026-11-18"
 author_slug: "eren-simsir"
 ---
 
-## Statutory Mandate for Nondiscretionary Bonus Overtime Recalculation
+## Why Nondiscretionary Bonuses Require an Overtime Recalculation
 
 Under Section 7(e) of the Fair Labor Standards Act (FLSA), codified at 29 U.S.C. § 207(e), all remuneration paid to, or on behalf of, an employee must be included in the employee's "regular rate" of pay for purposes of calculating overtime compensation, unless specifically exempted under one of eight statutory exclusions. 
 

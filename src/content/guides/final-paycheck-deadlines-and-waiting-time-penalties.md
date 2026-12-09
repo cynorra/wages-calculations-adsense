@@ -9,7 +9,7 @@ published: "2026-11-18"
 author_slug: "eren-simsir"
 ---
 
-## Statutory Mandates for Final Wage Remittance
+## Legal Requirements for Final Wage Payment
 
 Compliance with final wage payment statutes requires a rigorous reconciliation of state-specific timelines. While the Fair Labor Standards Act (FLSA) remains silent on the timing of final paychecks, state legislatures have enacted stringent, non-preempted mandates. Employers failing to remit final compensation within these statutory windows face significant fiscal exposure through liquidated damages, waiting time penalties, and potential litigation under the [statute of limitations for FLSA wage claims](/guides/statute-of-limitations-flsa-wage-claims-willful-violations/).
 

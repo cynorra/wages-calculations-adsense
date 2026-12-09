@@ -4,7 +4,7 @@ description: "How the FLSA tip credit functions under 29 U.S.C. § 203(m), 50-st
 tool: "tipped-minimum-wage-calculator"
 status: "published"
 published: "2026-10-26"
-updated: 2026-12-01
+updated: 2026-12-09
 author_slug: "eren-simsir"
 ---
 
@@ -22,7 +22,7 @@ Under this statutory framework, an employer can pay a bartender, server, or buss
 
 ---
 
-## The Mandatory Employer "Make-Up Pay" Obligation
+## The Employer "Make-Up Pay" Obligation
 
 A critical statutory rule codified in **29 C.F.R. § 531.59(b)** is that an employer's tip credit is **strictly contingent on actual customer tips received**:
 
@@ -84,7 +84,7 @@ Paying $3.20/hr instead of $5.76/hr cheats the employee out of **$2.56 for every
 
 ---
 
-## Tip Pooling and Tip Sharing: Strict Federal Boundaries
+## Tip Pooling and Tip Sharing: Federal Boundaries
 
 Under amendments to the FLSA and 2021 Department of Labor regulations codified at **29 C.F.R. Part 531 Subpart D**:
 

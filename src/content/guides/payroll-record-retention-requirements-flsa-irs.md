@@ -9,7 +9,7 @@ published: "2026-11-18"
 author_slug: "eren-simsir"
 ---
 
-## Dual-Agency Payroll Record Retention Mandates Under FLSA and Internal Revenue Code
+## Dual-Agency Payroll Record Retention Requirements Under FLSA and Internal Revenue Code
 
 Employers subject to federal wage-and-hour laws must navigate a dual-agency regulatory framework governed by the Fair Labor Standards Act (FLSA) and the Internal Revenue Code (IRC). Under 29 C.F.R. § 516.5, primary payroll records containing employee identifying information, hourly pay rates, daily and weekly hours worked, total earnings, and itemized deductions must be retained for a minimum of three years. Supplementary records—including original daily time cards, piece-rate tickets, work schedules, wage-rate tables, and records of additions to or deductions from wages—fall under 29 C.F.R. § 516.6 and require a minimum two-year retention period. Concurrently, Internal Revenue Service (IRS) regulations under 26 C.F.R. § 31.6001-1 and IRS Publication 15 require employers to preserve all employment tax records for at least four years after the date the tax becomes due or is paid, whichever is later. Because regulatory authority is split between the U.S. Department of Labor (DOL) and the IRS, maintaining records solely to satisfy the shortest federal retention threshold exposes an enterprise to severe legal liability during statutory audits or private enforcement litigation.
 
@@ -39,7 +39,7 @@ $$ \text{Estimated Unpaid Overtime Liability} = \sum_{w=1}^{156} \left( \text{Cl
 
 If the employer misclassified employees under the [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/) criteria, the absence of time cards covering the full three-year statutory window leaves the enterprise defenceless against double damages (liquidated damages equal to 100% of back pay) under 29 U.S.C. § 216(b).
 
-## Reconciling the Two-Year FLSA Time Card Rule with the Four-Year IRS Employment Tax Mandate
+## Reconciling the Two-Year FLSA Time Card Rule with the Four-Year IRS Employment Tax Rule
 
 A tension exists between FLSA rules governing supplementary payroll records and IRS regulations governing employment taxes. Under 26 C.F.R. § 31.6001-1, employers must maintain all records pertaining to employment taxes for a minimum of four years after the tax becomes due or is paid. This rule applies not merely to summary tax filings like IRS Form 941, but to all underlying documentation used to determine the taxable wage base.
 

@@ -4,11 +4,11 @@ description: "Understanding payroll stub acronyms (YTD Gross, Fed Withholding, F
 tool: "hourly-pay-stub-calculator"
 status: "published"
 published: "2026-11-05"
-updated: "2026-12-09"
+updated: 2026-12-09
 author_slug: "eren-simsir"
 ---
 
-## Statutory Pay Stub Requirements: Federal and State Recordkeeping Mandates
+## Statutory Pay Stub Requirements: Federal and State Recordkeeping Requirements
 
 Every pay period, millions of American workers receive an earnings statement—commonly known as a **pay stub**—accompanying their physical paycheck or electronic direct deposit notification. While many glance only at the final "Net Pay" figure, a pay stub is a legally binding disclosure document governed by federal and state labor standards.
 

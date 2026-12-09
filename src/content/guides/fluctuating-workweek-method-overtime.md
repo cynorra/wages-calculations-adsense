@@ -43,7 +43,7 @@ Total gross earnings ($Gross$) for the workweek equal the fixed salary plus tota
 
 $$Gross = S + OT_{Pay}$$
 
-### Mandatory Calculation Examples
+### Calculation Examples
 
 To demonstrate the application of 29 C.F.R. § 778.114, consider a salaried non-exempt employee with a fixed weekly salary of $900.00.
 

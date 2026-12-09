@@ -6,7 +6,7 @@ tool: "hour-and-wage-calculator"
 status: "published"
 published: "2026-11-18"
 author_slug: "eren-simsir"
-updated: 2026-11-19
+updated: 2026-12-09
 ---
 
 California is one of the few states where a missed break is a **wage** violation with a price tag set by statute. Labor Code § 226.7 and the IWC wage orders require employers to provide meal and rest periods, and when they do not, the employee earns a premium payment. Because the premium is owed automatically, it is also one of the most common sources of class actions.
@@ -86,7 +86,7 @@ This is before waiting time and wage statement penalties and attorney fees, whic
 
 This guide covers California's rules only; other states, such as New York and Illinois, require meal periods but do not impose a premium. For related state-law premiums see [split-shift pay](/guides/split-shift-differential-premiums-california-ny/).
 
-## Federal FLSA Break Rules Under 29 C.F.R. § 785.18 vs. California Mandates
+## Federal FLSA Break Rules Under 29 C.F.R. § 785.18 vs. California Requirements
 
 Unlike California, the federal Fair Labor Standards Act does not mandate employers to provide meal periods or rest breaks. However, federal regulations establish strict compensability rules when employers choose to offer breaks:
 

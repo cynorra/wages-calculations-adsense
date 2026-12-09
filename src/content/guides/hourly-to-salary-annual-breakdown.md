@@ -110,7 +110,7 @@ In this example, consistent 5-hour weekly overtime boosts annualized earnings by
 
 A gross annualized salary of $62,400 does not reflect an employee's actual spendable take-home liquidity. Statutory federal and state withholdings diminish gross paycheck amounts:
 
-### Mandatory Statutory Withholdings (Single Filer Illustration)
+### Required Statutory Withholdings (Single Filer Illustration)
 1. **FICA Social Security Tax:** Fixed statutory rate of 6.20% on gross wages up to the annual wage cap ($62,400 \times 0.062 = \mathbf{\$3,868.80}$).
 2. **FICA Medicare Tax:** Fixed statutory rate of 1.45% on all earnings with no ceiling ($62,400 \times 0.0145 = \mathbf{\$904.80}$).
 3. **Federal Income Tax (FIT):** Calculated after the IRS Standard Deduction (approx. $15,000 for single filers). The remaining taxable wage ($47,400) is taxed progressively across the 10% and 12% federal brackets, resulting in approximately **$5,450.00** in federal liability.

@@ -4,7 +4,7 @@ description: "Penny-accurate hourly paycheck deductions for Federal withholding,
 tool: "hourly-paycheck-tax-calculator"
 status: "published"
 published: "2026-11-06"
-updated: "2026-12-09"
+updated: 2026-12-09
 author_slug: "eren-simsir"
 ---
 
@@ -16,7 +16,7 @@ Payroll processors (e.g., ADP, Gusto, Paychex) do not calculate withholdings hap
 
 ---
 
-## 1. Federal Insurance Contributions Act (FICA): Mandatory Payroll Taxes
+## 1. Federal Insurance Contributions Act (FICA): Required Payroll Taxes
 
 Mandatory federal payroll taxes are governed by Chapter 21 of the Internal Revenue Code (IRC §§ 3101–3128) under the Federal Insurance Contributions Act (FICA). FICA is split into two distinct programs:
 
