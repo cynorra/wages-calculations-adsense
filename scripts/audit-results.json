@@ -204,6 +204,23 @@
     "published": "2026-10-30"
   },
   {
+    "file": "comp-time-in-public-schools-and-municipalities.md",
+    "title": "Public Sector Comp Time: Statutory Accrual Caps and Cash-Out Formulas",
+    "titleLen": 69,
+    "descLen": 140,
+    "words": 1444,
+    "h2Count": 8,
+    "h3Count": 0,
+    "tables": 4,
+    "internalLinks": 5,
+    "mathEquations": 2,
+    "mentions2026": 1,
+    "mentionsFLSA": 8,
+    "mentionsIRS": 0,
+    "tool": "overtime-pay-calculator",
+    "published": "2026-12-10"
+  },
+  {
     "file": "final-paycheck-deadlines-and-waiting-time-penalties.md",
     "title": "Final Paycheck Deadlines: Termination Timelines and Waiting Time Penalties",
     "titleLen": 74,
