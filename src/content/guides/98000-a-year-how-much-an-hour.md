@@ -72,6 +72,13 @@ Accurate salary-to-hourly conversion is the prerequisite for all subsequent payr
 
 Controllers must maintain documentation clearly stating the number of hours the salary is intended to compensate. Under 29 C.F.R. § 778.113, the regular rate is the salary divided by the hours it is intended to cover, so the documented hours decide the overtime rate. When a salary increases, the regular rate and the overtime premium for non-exempt employees must increase with it.
 
+## Related Statutory & Payroll Guides
+
+For additional context on FLSA regulations and compensation compliance, review our related guides:
+
+- [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
+- [True Hourly Rate: Deconstructing Exempt Salaries and Working Hours](/guides/salary-to-hourly-rate-converter/)
+
 ## Sources and further reading
 
 The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
