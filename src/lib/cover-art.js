@@ -106,7 +106,7 @@ function classifyTopic(slug) {
   }
   return {
     category: "LABOR STATUTE & COMPLIANCE",
-    badge: "STATUTORY FORENSICS",
+    badge: "WAGE & HOUR RULES",
     accent: "#f59e0b", // Amber
     accentSoft: "rgba(245, 158, 11, 0.15)",
     visual: "compliance",
@@ -321,7 +321,7 @@ export function coverSvg(slug, kind, { className = "", label = "", title: passed
     <g transform="translate(56, 58)">
       <rect x="0" y="0" width="${badgeWidth}" height="26" rx="6" fill="${topic.accentSoft}" stroke="${topic.accent}" stroke-opacity="0.35"/>
       <text x="12" y="17" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="800" fill="${topic.accent}" letter-spacing="1.5">${esc(topic.category)}</text>
-      <text x="12" y="44" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#718a7e" letter-spacing="2">AUTHORITY: ${esc(topic.badge)}</text>
+      <text x="12" y="44" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#718a7e" letter-spacing="2">SOURCE: ${esc(topic.badge)}</text>
     </g>
 
     <!-- Main Editorial Headline (Georgia Serif) -->

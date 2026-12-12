@@ -1,6 +1,6 @@
 ---
 title: "Real Hourly Pay Rate After Tax: Demystifying Progressive Tax Brackets"
-description: "Why entering a higher tax bracket never lowers your net hourly earnings. Mathematical proof of progressive marginal brackets, the bucket model, and true take-home rates."
+description: "Why entering a higher tax bracket never lowers your net hourly earnings. Worked examples of progressive marginal brackets, the bucket model, and true take-home rates."
 tool: "pay-rate-after-tax-calculator"
 status: "published"
 published: "2026-11-18"
@@ -44,7 +44,7 @@ Gross Income Inflow
 
 ---
 
-## The Mathematical Proof: Crossing from 12% into the 22% Bracket
+## Worked Example: Crossing from 12% into the 22% Bracket
 
 To empirically disprove the myth, let us model an employee whose hourly raise causes them to cross directly over the threshold dividing the 12% and 22% federal brackets.
 

@@ -17,11 +17,11 @@ export const SITE = {
 export const AUTHOR = {
   name: "Eren Şimşir",
   slug: "eren-simsir",
-  role: "Founder, Lead Engineer & Industrial Systems Researcher",
+  role: "Founder & Editor · Computer Engineer and Compensation Analyst",
   photo: "/images/eren-simsir.jpg",
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
-  shortBio: "Computer engineer (M.Sc. student at Kocaeli University, B.Sc. Düzce University) with a dual degree in industrial engineering. Specializes in time-and-motion wage algorithms, FLSA statutory compensation structures, and open-formula payroll mathematics.",
+  shortBio: "Computer engineer (M.Sc. Kocaeli University, B.Sc. Düzce University with a double major in industrial engineering) and compensation analyst. Builds the calculators on this site and checks each formula against Department of Labor and IRS sources.",
 };
 
 export const NAV = [

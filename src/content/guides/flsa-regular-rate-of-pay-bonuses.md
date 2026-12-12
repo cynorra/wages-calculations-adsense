@@ -34,7 +34,7 @@ If an employer announces to staff: *"Anyone who maintains 100% on-time attendanc
 
 ---
 
-## The Mathematical Proof: Illegal Calculation vs. The Lawful FLSA Method
+## Worked Example: Illegal Calculation vs. The Lawful FLSA Method
 
 To understand how employers shortchange workers and create immense audit liabilities, examine a representative manufacturing scenario:
 
