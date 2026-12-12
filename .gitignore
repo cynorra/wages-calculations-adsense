@@ -24,3 +24,7 @@ pnpm-debug.log*
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Gemini cover drop folder: only the prompt list is tracked
+covers-incoming/*
+!covers-incoming/PROMPTS.md
