@@ -287,6 +287,11 @@ function checkDraft(body, topic, structure, archive, banned) {
   // AdSense content-quality gate (shared with tools/content-audit.mjs): thin, stuffed or near-duplicate guides are rejected and regenerated.
   errors.push(...gateGuide({ slug: topic.slug || "", title: topic.title, description: topic.description, body }, path.join(ROOT, "src", "content", "guides")).errors.map((e) => `CONTENT_QUALITY: ${e}`));
 
+  // Internal links must read as titles, not raw slugs ("[reverse-biweekly-to-hourly-rate-audit](/guides/...)" looked broken on the live site).
+  for (const m of body.matchAll(/\[([a-z0-9]+(?:-[a-z0-9]+){2,})\]\(\/guides\//g)) {
+    errors.push(`SLUG_AS_LINK_TEXT: link text "${m[1]}" is a slug; write the guide's title or a plain phrase instead`);
+  }
+
   // Check complete sentence ending
   if (!/[.!?]["']?\s*$/.test(body.trim())) {
     errors.push("TRUNCATED_BODY: Article body does not terminate on a finished sentence.");

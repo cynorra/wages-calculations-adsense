@@ -6,6 +6,7 @@ tool: "hour-and-wage-calculator"
 status: "published"
 structure: "worked-case"
 published: "2026-12-08"
+updated: "2026-12-12"
 author_slug: "eren-simsir"
 ---
 
@@ -32,9 +33,9 @@ Under 29 C.F.R. § 785.19(a), an employer may exclude a meal period from an empl
 +-------------------------------------------------------------------------------+
 ```
 
-The statutory test for complete relief from duty is strict and objective. An employee is not relieved from duty if required to perform any duties, whether active or inactive, during the meal break. An office worker who eats lunch at a desk while monitoring incoming email, answering telephone calls, or remaining available to greet clients has not been completely relieved from duty. The Department of Labor (DOL) enforces this standard strictly: if an employee remains subject to job duties, the entire 30-minute interval transforms into compensable hours worked under the Fair Labor Standards Act (FLSA).
+The statutory test for complete relief from duty is strict and objective. An employee is not relieved from duty if required to perform any duties, whether active or inactive, during the meal break. An office worker who eats lunch at a desk while monitoring incoming email, answering telephone calls, or remaining available to greet clients has not been completely relieved from duty. Under the DOL's reading, if an employee remains subject to job duties, the whole 30-minute period counts as hours worked under the Fair Labor Standards Act (FLSA).
 
-Federal circuit courts divide on the precise evidentiary threshold applied to meal break claims. The Eighth and Ninth Circuits adhere closely to the DOL regulations, enforcing the "completely relieved from duty" standard literally. Conversely, the Second, Third, Fourth, Fifth, Sixth, Tenth, and Eleventh Circuits apply the judicial "predominant benefit" test. Under the predominant benefit framework, courts evaluate whether the meal period was spent predominantly for the benefit of the employer or the employee. Even under the broader predominant benefit test, forcing a non-exempt hourly worker to perform core job functions—such as answering customer inquiries or maintaining physical control of a workstation—causes the meal period to accrue primarily to the employer's benefit, converting the full break into paid working time.
+Courts do not all read the regulation the same way. Many federal appeals courts apply a "predominant benefit" test: they ask whether the meal period was spent mainly for the employer's benefit or the employee's. Under that test, a worker who has to answer customers or stay in control of a workstation during lunch is usually found to be working, so the full break counts as paid time.
 
 ## Desk Lunches and Passive Duty: Triggering Regular Rate and Overtime Liability
 
