@@ -5,6 +5,7 @@ key_takeaway: "California, Illinois, and several states mandate reasonable reimb
 tool: "hourly-pay-stub-calculator"
 status: "published"
 structure: "comparison"
+updated: "2026-12-12"
 published: "2026-12-09"
 author_slug: "eren-simsir"
 ---
@@ -43,7 +44,7 @@ Where:
 * $P$ = Percentage of usage attributable to business duties
 * $E$ = Direct out-of-pocket expenses for equipment or upgrades
 
-In a concrete scenario, consider a California-based employee earning $25.00 per hour. The employee maintains a $100 monthly home internet and cellular plan. The employee’s role requires them to be reachable via cell phone 40% of the time and to utilize home broadband for 60% of their duties.
+In a concrete scenario, consider a California-based employee earning $25.00 per hour. The employee pays $100 a month for a cell phone plan and another $100 a month for home internet. The employee’s role requires them to be reachable via cell phone 40% of the time and to utilize home broadband for 60% of their duties.
 
 1. **Cellular:** $100 plan $\times$ 40% business use = $40.00
 2. **Internet:** $100 plan $\times$ 60% business use = $60.00

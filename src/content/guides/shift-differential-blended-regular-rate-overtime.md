@@ -5,6 +5,7 @@ key_takeaway: "Shift differential premiums cannot be paid as straight hourly add
 tool: "shift-differential-pay-calculator"
 status: "published"
 structure: "scenario-table"
+updated: "2026-12-12"
 published: "2026-12-11"
 author_slug: "eren-simsir"
 ---
@@ -96,7 +97,7 @@ Section 7(g)(2) of the FLSA, codified at 29 U.S.C. § 207(g)(2) and detailed in 
 2. The agreement to pay overtime based on the rate in effect during overtime hours is established in advance of performing the work.
 3. The underlying hourly rates are bona fide rates that meet or exceed statutory minimum wage requirements.
 
-Crucially, shift differentials generally fail to qualify for Section 7(g)(2) treatment if the differential represents an altered compensation rate for performing the exact same job duties during off-peak hours. As clarified in 29 C.F.R. § 778.419(b), performing the same operational tasks at night does not constitute a different "type of work." Consequently, shift differential adjustments for identical job roles must be processed via the weighted average regular rate method. Multi-jurisdictional employers operating under complex regional pay mandates should consult state-specific guides, such as the [Split Shift Differential Premiums in California and New York](/guides/split-shift-differential-premiums-california-ny/), to verify where local requirements diverge from federal baseline rules.
+In practice, a shift differential rarely fits this exception. Section 7(g)(2) speaks of "two or more kinds of work," and a nurse or machine operator doing the same duties at 2 a.m. that they do at 2 p.m. is doing one kind of work at two prices. Unless the night hours involve genuinely different duties under a pre-agreed rate, use the weighted average method shown above; a payroll team that relies on 7(g)(2) for a plain night premium is taking a position the statute does not clearly support. Multi-jurisdictional employers operating under complex regional pay mandates should consult state-specific guides, such as the [Split Shift Differential Premiums in California and New York](/guides/split-shift-differential-premiums-california-ny/), to verify where local requirements diverge from federal baseline rules.
 
 ## Statutory Liability and Enforcement Exposure
 
