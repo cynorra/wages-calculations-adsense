@@ -27,6 +27,8 @@ const info = hasInfographic(article.slug);
 // Some older guides use the bare path as link text ("[/guides/x/](/guides/x/)"); show the guide's title instead.
 const titleBySlug = new Map((await liveArticles()).map((g: any) => [g.slug, g.title]));
 const bodyMd = article.body_md.replace(/\n## Related Statutory & Payroll Guides[\s\S]*?(?=\n## |$)/, "").replace(/\n*For related coverage, see our guide on [^\n]*/g, "")
+  // Same two-sentence intro was stamped above every sources list; the review box below already says it once.
+  .replace(/\n*The figures and rules in this article come from the primary sources below\. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it\.[ \t]*/g, "")
   .replace(/\[\/guides\/([a-z0-9-]+)\/?\]\((\/guides\/[a-z0-9-]+\/?)\)/g, (m: string, slug: string, href: string) => (titleBySlug.has(slug) ? `[${titleBySlug.get(slug)}](${href})` : m))
   .trim();
 const minutes = readingMinutes(bodyMd);

@@ -8,7 +8,7 @@ updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
-**$80,000 a year is $38.46 an hour** on a 40-hour week paid all 52 weeks. For a single filer in 2026 with no state income tax, that is about $2,504.23 per biweekly paycheck after federal taxes.
+At 40 paid hours a week, **$80,000 is $38.46 an hour**. The biweekly check is $3,076.92 gross; a single filer in a state without income tax sees about $2,504.23 of it in 2026.
 
 | Pay period | Gross pay |
 | :--- | ---: |
@@ -22,7 +22,7 @@ This is a good salary for seeing the difference between a **marginal** rate, the
 
 ## Federal tax on $80,000 in 2026, bracket by bracket
 
-These are annual estimates for 2026 for a single filer with no other income, no credits and no pre-tax deductions unless stated. Your paycheck follows your Form W-4 and your employer's withholding tables, so it can differ.
+Every line below uses single filing status, the 2026 standard deduction and no pre-tax deductions. Withholding on a real stub can run a little above or below because it is set by your W-4, not by this annual calculation.
 
 1. Gross salary: $80,000
 2. Minus the 2026 single standard deduction of $16,100: taxable income $63,900

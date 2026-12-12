@@ -67,6 +67,6 @@ export function renderSources(keys) {
     if (!L[k]) throw new Error(`unknown source key: ${k}`);
     return `- [${L[k][0]}](${L[k][1]})`;
   });
-  const intro = "The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.";
-  return [SOURCES_HEADING, "", intro, "", ...links, ""].join("\n");
+  // No stock intro: an identical sentence on every guide reads as templated. The page's review box covers it.
+  return [SOURCES_HEADING, "", ...links, ""].join("\n");
 }

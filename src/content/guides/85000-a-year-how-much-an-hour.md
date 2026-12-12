@@ -8,7 +8,7 @@ updated: "2026-12-09"
 author_slug: "eren-simsir"
 ---
 
-**$85,000 a year is $40.87 an hour** on a 40-hour week paid all 52 weeks. For a single filer in 2026 with no state income tax, that is about $2,639.52 per biweekly paycheck after federal taxes.
+**$85,000 a year is $40.87 an hour** for a standard 2,080-hour year. If you file single and your state has no income tax, expect roughly $2,639.52 in each biweekly deposit in 2026; married filers keep noticeably more, as the filing-status section shows.
 
 | Pay period | Gross pay |
 | :--- | ---: |
@@ -22,7 +22,7 @@ Filing status changes the answer on this salary by thousands of dollars, so the 
 
 ## Federal tax on $85,000 as a single filer
 
-These are annual estimates for 2026 for a single filer with no other income, no credits and no pre-tax deductions unless stated. Your paycheck follows your Form W-4 and your employer's withholding tables, so it can differ.
+This first calculation is for a single filer with no other income, credits or pre-tax deductions; the next section reruns it for the other statuses. A W-4 with extra withholding or a second job will move your real paycheck away from these numbers.
 
 1. Gross salary: $85,000
 2. Minus the 2026 single standard deduction of $16,100: taxable income $68,900
