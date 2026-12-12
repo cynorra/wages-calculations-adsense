@@ -72,9 +72,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [California Labor Code § 510, daily overtime](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=510)
 - [New York State Department of Labor: minimum wage](https://dol.ny.gov/minimum-wage-0)
 - [29 C.F.R. Part 778, overtime compensation (eCFR)](https://www.ecfr.gov/current/title-29/part-778)
-
-For related coverage, see our guide on [Fluctuating Workweek Method: Overtime Rules for Salaried Non-Exempt Staff](/guides/fluctuating-workweek-method-overtime/).
-
-For related coverage, see our guide on [Piece-Rate Pay and Overtime: Calculating the Regular Rate for Production Workers](/guides/piece-rate-overtime-calculation/).
-
-For related coverage, see our guide on [Payroll Record Retention: Mandatory Time Card and Tax Record Timelines](/guides/payroll-record-retention-requirements-flsa-irs/).

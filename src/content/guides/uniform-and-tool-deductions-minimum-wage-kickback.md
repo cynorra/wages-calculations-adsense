@@ -84,7 +84,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)
 - [29 U.S.C. § 206, minimum wage (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/206)
 - [DOL Fact Sheet #23, overtime pay requirements](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)
-
-For related coverage, see our guide on [Hourly Pay Stub Itemization & Employer Wage Statement Standards](/guides/hourly-pay-stub-itemizer-flsa/).
-
-For related coverage, see our guide on [Final Paycheck Deadlines: Termination Timelines and Waiting Time Penalties](/guides/final-paycheck-deadlines-and-waiting-time-penalties/).

@@ -94,5 +94,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [26 C.F.R. § 1.61-21, fringe benefit valuation (eCFR)](https://www.ecfr.gov/current/title-26/section-1.61-21)
 - [26 U.S.C. § 61, gross income (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/61)
 - [26 U.S.C. § 127, educational assistance programs (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/127)
-
-For related coverage, see our guide on [Severance Pay Taxation: IRC Supplemental Wage Withholding & FICA Impact](/guides/severance-pay-taxation-payroll-withholding-irc/).

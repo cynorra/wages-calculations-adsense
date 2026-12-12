@@ -74,9 +74,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [California Labor Code § 203, waiting time penalty](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=203)
 - [29 U.S.C. § 216, penalties (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/216)
 - [DOL: state minimum wage laws](https://www.dol.gov/agencies/whd/minimum-wage/state)
-
-For related coverage, see our guide on [Hourly Pay Stub Itemization & Employer Wage Statement Standards](/guides/hourly-pay-stub-itemizer-flsa/).
-
-For related coverage, see our guide on [Improper Salary Deductions: Salary Basis Test and FLSA Safe Harbor Rules](/guides/improper-salary-deductions-flsa-safe-harbor/).
-
-For related coverage, see our guide on [Uniform and Tool Deductions: The FLSA 'Free and Clear' Wage Principle](/guides/uniform-and-tool-deductions-minimum-wage-kickback/).

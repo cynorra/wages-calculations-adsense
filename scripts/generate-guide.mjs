@@ -11,6 +11,7 @@ import {
 } from "./lib/article-quality.js";
 import { renderSources, SOURCES_HEADING } from "./lib/sources.js";
 import { gateGuide } from "./lib/content-quality.mjs";
+import { styleProblems } from "./lib/style-checks.mjs";
 
 /**
  * High-Quality Automated Guide Generator & Publisher for The Wage Report.
@@ -204,6 +205,7 @@ MANDATORY RULES:
 ${siblings}
    Do not link to any non-existing paths or outside websites in the body.
 5. Headings: make headings specific, descriptive, and technical. Do NOT reuse generic headings such as: ${[...banned].slice(0, 25).join(" | ")}.
+5b. STYLE: Write like a careful human editor. Do not use stock AI vocabulary (delve, tapestry, seamless, iconic, groundbreaking, pivotal, "it's important to note", "in today's", "whether you're"). Do not open sentences with Additionally/Moreover/Furthermore. Headings are full phrases in title case, never bare lowercase search phrases. Never add "For related coverage, see our guide on" lines; put links inside real sentences. The meta description is one complete sentence about what the page covers and does not start with Master/Unlock/Discover.
 6. Formatting: tables must be clean GitHub markdown tables. Formulas must be on their own lines between $$ and $$.
 7. Length: 1,100 to 1,500 words. Include 5 to 8 H2 headings ('## '). Start immediately with the first H2; do NOT include frontmatter or H1 title.
 8. Complete finish: End with a complete, definitive closing sentence. Never leave an open clause.`;
@@ -284,6 +286,8 @@ function checkDraft(body, topic, structure, archive, banned) {
     minMath: structure.needs.math,
   });
   errors.push(...quality.errors);
+  // Shared style gate: stock AI phrasing, keyword-stuffed headings/meta and link-engine filler read as mass-produced.
+  errors.push(...styleProblems({ title: topic.title, description: topic.description, body }).map((e) => `STYLE: ${e}`));
   // AdSense content-quality gate (shared with tools/content-audit.mjs): thin, stuffed or near-duplicate guides are rejected and regenerated.
   errors.push(...gateGuide({ slug: topic.slug || "", title: topic.title, description: topic.description, body }, path.join(ROOT, "src", "content", "guides")).errors.map((e) => `CONTENT_QUALITY: ${e}`));
 

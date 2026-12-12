@@ -23,7 +23,8 @@ const kind = articleKind(article.slug);
 const kindLabel = KIND_LABEL[kind];
 const info = hasInfographic(article.slug);
 // The auto-injected link list duplicates the related cards below, so it is not rendered in the body.
-const bodyMd = article.body_md.replace(/\n## Related Statutory & Payroll Guides[\s\S]*?(?=\n## |$)/, "").trim();
+// Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
+const bodyMd = article.body_md.replace(/\n## Related Statutory & Payroll Guides[\s\S]*?(?=\n## |$)/, "").replace(/\n*For related coverage, see our guide on [^\n]*/g, "").trim();
 const minutes = readingMinutes(bodyMd);
 const updated = updatedDay(article);
 const cover = coverSvg(article.slug, kind, { label: `Illustration for ${article.title}`, className: "w-full h-full" });

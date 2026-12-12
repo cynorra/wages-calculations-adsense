@@ -109,7 +109,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [California Labor Code § 226.7, meal and rest periods](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=226.7)
 - [California Labor Code § 512, meal periods](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=512)
 - [California Labor Code § 510, daily overtime](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=510)
-
-For related coverage, see our guide on [Per Diem Travel Stipends: GSA Rates, Accountable Plans & Tax Exemption](/guides/per-diem-travel-stipends-irs-gsa-substantiation/).
-
-For related coverage, see our guide on [$98,000 a Year Is How Much an Hour? Salary to Hourly Conversion](/guides/98000-a-year-how-much-an-hour/).

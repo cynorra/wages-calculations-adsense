@@ -101,5 +101,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [26 U.S.C. § 3121, FICA definitions (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/3121)
 - [26 U.S.C. § 409A, deferred compensation (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/409A)
 - [EEOC: waivers in severance agreements (OWBPA)](https://www.eeoc.gov/laws/guidance/qa-understanding-waivers-discrimination-claims-employee-severance-agreements)
-
-For related coverage, see our guide on [DOL Economic Reality Test: Independent Contractor vs. W-2 Employee Classification](/guides/independent-contractor-economic-reality-test-dol/).

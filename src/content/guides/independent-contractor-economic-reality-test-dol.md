@@ -91,5 +91,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [IRS: independent contractor, self-employed, or employee](https://www.irs.gov/businesses/small-businesses-self-employed/independent-contractor-self-employed-or-employee)
 - [IRS Form SS-8, worker status determination](https://www.irs.gov/forms-pubs/about-form-ss-8)
 - [IRS Voluntary Classification Settlement Program](https://www.irs.gov/businesses/small-businesses-self-employed/voluntary-classification-settlement-program)
-
-For related coverage, see our guide on [Imputed Income on Fringe Benefits: Company Car Valuation & Payroll Taxation](/guides/fringe-benefit-taxation-imputed-income-company-vehicle/).

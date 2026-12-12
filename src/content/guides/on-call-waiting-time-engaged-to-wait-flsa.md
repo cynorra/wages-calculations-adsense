@@ -90,7 +90,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [29 C.F.R. Part 785, hours worked (eCFR)](https://www.ecfr.gov/current/title-29/part-785)
 - [DOL Fact Sheet #22, hours worked](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
-
-For related coverage, see our guide on [Hourly Pay Raise Calculator: Inflation Adjustment and Disposable Income](/guides/hourly-pay-raise-impact-inflation-taxes/).
-
-For related coverage, see our guide on [Comp Time Rules: Public Sector Standards vs. Private Sector FLSA Violations](/guides/comp-time-in-lieu-of-overtime-public-vs-private/).

@@ -100,5 +100,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [26 C.F.R. § 1.62-2, reimbursement arrangements (eCFR)](https://www.ecfr.gov/current/title-26/section-1.62-2)
 - [26 U.S.C. § 62, adjusted gross income (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/62)
 - [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
-
-For related coverage, see our guide on [Hourly Pay Raise Calculator: Inflation Adjustment and Disposable Income](/guides/hourly-pay-raise-impact-inflation-taxes/).

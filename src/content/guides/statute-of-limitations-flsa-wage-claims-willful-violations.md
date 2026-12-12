@@ -68,7 +68,7 @@ $$Liquidated\ Damages\ (100\%) = \$58,500.00$$
 
 $$Total\ Exposure\ Per\ Employee = \$58,500.00 + \$58,500.00 = \$117,000.00$$
 
-### Prescribed Permanent Payroll Fix
+### The Fix
 Reconfigure Enterprise Resource Planning (ERP) job codes to enforce automated annual duties audits. Convert non-qualifying salaried staff to hourly pay structures within payroll engines, disabling fixed-salary flags for positions that lack direct operational management authority over two or more full-time equivalent employees.
 
 ---
@@ -93,7 +93,7 @@ $$3\text{-}Year\ Base\ Liability = \$225.00 \times 156 = \$35,100.00$$
 
 $$Total\ Claim\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$35,100.00 \times 2 = \$70,200.00$$
 
-### Prescribed Permanent Payroll Fix
+### The Fix
 Implement telematics or mobile geofenced timekeeping systems that automatically log transit time between secondary dispatch locations as active hours worked. Configure payroll rules to reject manual meal/break edits that overlap with mobile GPS velocity markers.
 
 ---
@@ -122,7 +122,7 @@ $$Class\ Base\ Back\ Pay = \$2,376.00 \times 50 = \$118,800.00$$
 
 $$Total\ Class\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$118,800.00 \times 2 = \$237,600.00$$
 
-### Prescribed Permanent Payroll Fix
+### The Fix
 Implement Learning Management System (LMS) single-sign-on (SSO) controls that lock educational modules outside approved shift windows unless an active shift clock-in token is verified by the timekeeping system.
 
 ---
@@ -165,7 +165,7 @@ $$Total\ Exposure\ Per\ Employee\ (with\ 100\%\ Damages) = \$3,120.00 \times 2 =
                             [ Underpayment: $20.00 / week ]
 ```
 
-### Prescribed Permanent Payroll Fix
+### The Fix
 Update payroll parameters to automatically route all non-discretionary pay components into the regular rate calculation algorithm. Execute automated retro-overtime calculations for all supplemental payments processed outside the standard biweekly pay period.
 
 ---
@@ -190,7 +190,7 @@ $$3\text{-}Year\ Base\ Liability = \$93.75 \times 156 = \$14,625.00$$
 
 $$Total\ Claim\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$14,625.00 \times 2 = \$29,250.00$$
 
-### Prescribed Permanent Payroll Fix
+### The Fix
 Disable automatic meal period deduction parameters in time and attendance software. Require hourly employees to actively punch out and punch back in for meal periods, backed by mandatory digital punch-prompt attestations confirming whether the break was uninterrupted.
 
 ---
@@ -227,5 +227,3 @@ The figures and rules in this article come from the primary sources below. Thres
 - [29 U.S.C. § 255, statute of limitations (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/255)
 - [29 U.S.C. § 216, penalties (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/216)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
-
-For related coverage, see our guide on [Reporting Time Pay: State Show-Up Wage Mandates and Overtime Impact](/guides/reporting-time-pay-and-call-in-pay-state-rules/).
