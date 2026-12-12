@@ -48,7 +48,7 @@ Statutory damages escalate under 29 U.S.C. § 216(b), which mandates that any em
 An enterprise pays non-exempt operational supervisors a fixed weekly salary exceeding the federal threshold of $684 per week ($35,568 annualized as enforced under 29 C.F.R. § 541.600), but improperly relies on administrative job titles to deny overtime pay when actual duties fail the executive or administrative primary duty tests.
 
 ### Statutory Violation
-Failure to pay time-and-one-half overtime for hours worked in excess of 40 per workweek pursuant to 29 U.S.C. § 207(a)(1). Evaluating employee exemption status solely by job description rather than actual daily job responsibilities constitutes reckless disregard under federal case law. For detailed operational classification protocols, review the [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/) technical audit framework.
+Failure to pay time-and-one-half overtime for hours worked in excess of 40 per workweek pursuant to 29 U.S.C. § 207(a)(1). Evaluating employee exemption status solely by job description rather than actual daily job responsibilities constitutes reckless disregard under federal case law. For detailed operational classification protocols, review the [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/) technical audit framework.
 
 ### Governing Citations
 29 U.S.C. § 207(a)(1); 29 C.F.R. § 541.100; 29 C.F.R. § 541.200; 29 C.F.R. § 541.600.
@@ -79,7 +79,7 @@ Reconfigure Enterprise Resource Planning (ERP) job codes to enforce automated an
 An organization fails to record or pay field technicians for travel time between job sites during the workday, treating middle-of-the-day transit as unpaid personal break periods.
 
 ### Statutory Violation
-Direct infringement of the Portal-to-Portal Act regulations governing continuous workdays. Travel performed as part of an employee's principal activity—such as traveling from one job site to another during the workday—must be counted as hours worked. Failure to track intra-day field logistics creates systematic overtime underpayment. Review statutory travel rules within [/guides/travel-time-pay-portal-to-portal-act/](/guides/travel-time-pay-portal-to-portal-act/).
+Direct infringement of the Portal-to-Portal Act regulations governing continuous workdays. Travel performed as part of an employee's principal activity—such as traveling from one job site to another during the workday—must be counted as hours worked. Failure to track intra-day field logistics creates systematic overtime underpayment. Review statutory travel rules within [Travel Time Compensation: The Portal-to-Portal Act & Compensable Drive Hours](/guides/travel-time-pay-portal-to-portal-act/).
 
 ### Governing Citations
 29 U.S.C. § 254; 29 C.F.R. § 785.38; 29 C.F.R. § 785.11.
@@ -104,7 +104,7 @@ Implement telematics or mobile geofenced timekeeping systems that automatically 
 Hourly workforce members complete mandatory online compliance, safety, or skills training modules at home outside regular shift hours without recording time, under managerial directives to keep training off company hours.
 
 ### Statutory Violation
-Violation of FLSA requirements mandating that attendance at lectures, training programs, and similar activities be counted as working time unless four strict statutory criteria are met: (1) attendance is outside regular working hours; (2) attendance is voluntary; (3) the course is not directly related to the job; and (4) the employee performs no productive work. Unrecorded mandatory training creates liability under 29 U.S.C. § 207. Consult statutory training standards detailed at [/guides/training-meetings-and-seminars-hours-worked-flsa/](/guides/training-meetings-and-seminars-hours-worked-flsa/).
+Violation of FLSA requirements mandating that attendance at lectures, training programs, and similar activities be counted as working time unless four strict statutory criteria are met: (1) attendance is outside regular working hours; (2) attendance is voluntary; (3) the course is not directly related to the job; and (4) the employee performs no productive work. Unrecorded mandatory training creates liability under 29 U.S.C. § 207. Consult statutory training standards detailed at [Are Training Sessions and Meetings Paid Time? The 29 CFR 785.27 Test](/guides/training-meetings-and-seminars-hours-worked-flsa/).
 
 ### Governing Citations
 29 C.F.R. § 785.27; 29 C.F.R. § 785.28; 29 C.F.R. § 785.29.

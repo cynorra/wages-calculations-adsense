@@ -11,7 +11,7 @@ author_slug: "eren-simsir"
 
 ## Statutory Framework of 29 C.F.R. § 778.111 and the FLSA Regular Rate Requirement
 
-Under 29 U.S.C. § 207(a)(1) of the Fair Labor Standards Act (FLSA), employers must compensate non-exempt employees who work more than 40 hours per workweek at a rate not less than one and one-half times their regular rate of pay. Payment on a piece-rate, incentive, or production basis does not relieve an employer of this statutory obligation; piece-rate workers remain non-exempt unless they satisfy specific managerial or administrative duties tests governed by [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/). The mechanism for establishing the regular rate for pieceworkers is codified at 29 C.F.R. § 778.111.
+Under 29 U.S.C. § 207(a)(1) of the Fair Labor Standards Act (FLSA), employers must compensate non-exempt employees who work more than 40 hours per workweek at a rate not less than one and one-half times their regular rate of pay. Payment on a piece-rate, incentive, or production basis does not relieve an employer of this statutory obligation; piece-rate workers remain non-exempt unless they satisfy specific managerial or administrative duties tests governed by [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/). The mechanism for establishing the regular rate for pieceworkers is codified at 29 C.F.R. § 778.111.
 
 Pursuant to 29 C.F.R. § 778.111(a), the regular hourly rate of pay for an employee employed on a piece-rate basis is determined by dividing total weekly earnings by the total number of hours worked in that workweek. Total weekly earnings must encompass all remuneration paid for production, hourly pay for nonproductive hours, and any nondiscretionary bonuses or shift differentials earned during the seven-day period. Because piece-rate compensation already provides straight-time coverage for every hour worked—including overtime hours—the additional statutory overtime requirement is satisfied by paying an extra half-time (0.5x) premium for all hours worked in excess of 40.
 
@@ -73,7 +73,7 @@ Under this method, if the baseline rate is $1.10 per piece, pieces produced duri
 
 ## Nonproductive Time Allocation and Portal-to-Portal Standards
 
-Production environments frequently involve periods where an employee is present at the worksite but cannot produce units due to machine downtime, material shortages, mandatory safety briefings, or employer-mandated travel. Under the Portal-to-Portal Act (29 U.S.C. § 254), all time during which an employee is required to be on duty or on the employer's premises must be logged as hours worked. Detailed rules governing compensable travel hours during the workday are addressed in [/guides/travel-time-pay-portal-to-portal-act/](/guides/travel-time-pay-portal-to-portal-act/).
+Production environments frequently involve periods where an employee is present at the worksite but cannot produce units due to machine downtime, material shortages, mandatory safety briefings, or employer-mandated travel. Under the Portal-to-Portal Act (29 U.S.C. § 254), all time during which an employee is required to be on duty or on the employer's premises must be logged as hours worked. Detailed rules governing compensable travel hours during the workday are addressed in [Travel Time Compensation: The Portal-to-Portal Act & Compensable Drive Hours](/guides/travel-time-pay-portal-to-portal-act/).
 
 Under federal FLSA rules, if an employer pays an hourly rate for nonproductive time (e.g., $18.00 per hour for 4 hours of machine maintenance downtime), those earnings must be added into the total compensation numerator, and those nonproductive hours must be added into the total hours denominator:
 
@@ -90,7 +90,7 @@ Under California Labor Code § 226.2, piece-rate employees must be compensated s
 * **Rest and Recovery Periods:** Paid at an hourly rate equal to the higher of the statutory minimum wage or the employee's average hourly rate derived by dividing total non-rest-period earnings by total non-rest-period hours worked during the pay period.
 * **Other Nonproductive Time:** Paid at an hourly rate not less than the applicable minimum wage.
 
-California employers cannot rely solely on 29 C.F.R. § 778.111 to cover rest breaks within baseline piece rates. Rest period penalty obligations and statutory requirements governing California rest breaks are documented under [/guides/rest-break-and-meal-period-penalty-pay-california/](/guides/rest-break-and-meal-period-penalty-pay-california/).
+California employers cannot rely solely on 29 C.F.R. § 778.111 to cover rest breaks within baseline piece rates. Rest period penalty obligations and statutory requirements governing California rest breaks are documented under [California Meal and Rest Break Premiums: Labor Code 226.7 Penalty Calculations](/guides/rest-break-and-meal-period-penalty-pay-california/).
 
 Under California law, daily overtime pay (1.5x regular rate for hours over 8 in a work day) applies alongside weekly overtime (hours over 40). When calculating the daily regular rate for a pieceworker in California, total earnings for the day must be divided by total hours worked that day, and a half-time premium applied to daily overtime hours.
 

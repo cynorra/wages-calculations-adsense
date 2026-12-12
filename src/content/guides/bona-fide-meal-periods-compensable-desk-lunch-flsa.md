@@ -51,7 +51,7 @@ Actual Hours:      |========== 40.0 Straight-Time Hours ==========|== 2.5h Desk 
 Statutory Result:  |---------- 40.0 Hours Regular Pay -----------|-- 2.5h Overtime Pay -|
 ```
 
-The FLSA regular rate calculation rules under 29 C.F.R. § 778.107 require that all hours worked within a single workweek be aggregated before applying overtime multipliers. Employers that fail to correct automated meal deductions risk systematic underpayment across entire classifications of hourly workers. Misclassifying workers as exempt to avoid tracking meal break interruptions compounds this exposure, as examined in the breakdown of [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/).
+The FLSA regular rate calculation rules under 29 C.F.R. § 778.107 require that all hours worked within a single workweek be aggregated before applying overtime multipliers. Employers that fail to correct automated meal deductions risk systematic underpayment across entire classifications of hourly workers. Misclassifying workers as exempt to avoid tracking meal break interruptions compounds this exposure, as examined in the breakdown of [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/).
 
 ## Worked Case Study: Computing Back Pay and Overtime for Unpaid Desk Lunches
 
@@ -118,7 +118,7 @@ When an employer systematically applies automatic meal deductions across an ente
 
 $$ 100 \text{ employees} \times \$27,000.00 = \$2,700,000.00 $$
 
-Establishing legal defenses against claims of willful non-compliance requires rigorous documentation and proactive payroll audits, as discussed in the context of [/guides/statute-of-limitations-flsa-wage-claims-willful-violations/](/guides/statute-of-limitations-flsa-wage-claims-willful-violations/).
+Establishing legal defenses against claims of willful non-compliance requires rigorous documentation and proactive payroll audits, as discussed in the context of [FLSA Statute of Limitations: Two-Year Standard vs Three-Year Willful Penalties](/guides/statute-of-limitations-flsa-wage-claims-willful-violations/).
 
 ## State Law Intersections: Premium Pay Penalties Beyond Federal Minimums
 
@@ -146,7 +146,7 @@ If a California employee earning $24.00 per hour works 40 straight hours and is 
 1.  **FLSA Overtime Pay:** 2.5 hours at the overtime rate of $36.00/hour = $90.00.
 2.  **California Meal Period Premium:** 5 meal violations at 1 hour of regular pay ($24.00/hour) = $120.00.
 
-The combined weekly gross liability equals $210.00 per worker, more than double the federal requirement standing alone. Detailed operational requirements for managing state break compliance appear in [/guides/rest-break-and-meal-period-penalty-pay-california/](/guides/rest-break-and-meal-period-penalty-pay-california/).
+The combined weekly gross liability equals $210.00 per worker, more than double the federal requirement standing alone. Detailed operational requirements for managing state break compliance appear in [California Meal and Rest Break Premiums: Labor Code 226.7 Penalty Calculations](/guides/rest-break-and-meal-period-penalty-pay-california/).
 
 ## Technical Compliance Controls for Payroll Systems and Timekeeping Infrastructure
 

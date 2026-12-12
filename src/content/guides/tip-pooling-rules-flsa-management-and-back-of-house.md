@@ -27,7 +27,7 @@ Employers claiming an FLSA tip credit may mandate that front-of-house tipped emp
 ### Fact
 An employer claiming a statutory tip credit under 29 U.S.C. § 203(m)(2)(A) is legally restricted to operating mandatory tip pools composed exclusively of employees who "customarily and regularly receive tips." Back-of-house personnel—including line cooks, prep cooks, dishwashers, and utility staff—are statutorily excluded from tip pools when the employer pays a reduced direct cash wage (e.g., $2.13 per hour) and claims the tip credit. 
 
-Under 29 C.F.R. § 531.54(c)(1), inclusion of non-customarily tipped positions in a mandatory tip pool is permitted **only** if the employer pays all participating employees the full direct statutory minimum wage in cash without claiming any tip credit. Employers seeking to structure fully inclusive tip pools must consult detailed compliance frameworks regarding the [/guides/tipped-minimum-wage-tip-credit-audit/](/guides/tipped-minimum-wage-tip-credit-audit/) to ensure direct wages meet statutory standards prior to including back-of-house staff.
+Under 29 C.F.R. § 531.54(c)(1), inclusion of non-customarily tipped positions in a mandatory tip pool is permitted **only** if the employer pays all participating employees the full direct statutory minimum wage in cash without claiming any tip credit. Employers seeking to structure fully inclusive tip pools must consult detailed compliance frameworks regarding the [Tipped Minimum Wage & Tip Credit: Federal $2.13 Audit and Tip Pooling](/guides/tipped-minimum-wage-tip-credit-audit/) to ensure direct wages meet statutory standards prior to including back-of-house staff.
 
 **Primary Legal Authority:** 29 U.S.C. § 203(m)(2)(A); 29 C.F.R. § 531.54(c)(1).
 
@@ -92,7 +92,7 @@ An employee who satisfies the duties test—specifically:
 2. Customarily and regularly directing the work of two or more full-time employees (or the equivalent in part-time employees); and
 3. Possessing the authority to hire or fire, or whose suggestions regarding hiring, firing, advancement, or promotion are given particular weight;
 
-is statutorily classified as a manager or supervisor. Such employees are barred from participating in tip pools regardless of their hourly pay structure. Employers must systematically evaluate position responsibilities using the criteria outlined in the [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/) to prevent improper pool inclusion.
+is statutorily classified as a manager or supervisor. Such employees are barred from participating in tip pools regardless of their hourly pay structure. Employers must systematically evaluate position responsibilities using the criteria outlined in the [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/) to prevent improper pool inclusion.
 
 ```
 +--------------------------------------------------------------------------------------------------+
@@ -193,7 +193,7 @@ State labor laws frequently impose strict limits on tip credits and tip pooling 
 
 In states such as California (Cal. Lab. Code § 351), Minnesota (M.S. § 177.24), Oregon, Washington, Nevada, Montana, and Alaska, employers are prohibited from taking any tip credit. In these jurisdictions, employers must pay the full state direct minimum wage before tips. While these states allow back-of-house tip pooling under the 2018 FLSA amendments (because no tip credit is taken), state-specific statutes may impose additional restrictions on mandatory pooling allocations. 
 
-Furthermore, state standards vary regarding credit card fee deductions. For instance, California Labor Code § 351 explicitly prohibits employers from making any deduction for credit card processing fees from employee tips, requiring the employee to receive 100% of the customer's intended tip. Employers operating across multiple jurisdictions must audit their compensation frameworks against the specific state metrics outlined in the [/guides/state-minimum-wage-annual-salary-rankings/](/guides/state-minimum-wage-annual-salary-rankings/) to establish local compliance.
+Furthermore, state standards vary regarding credit card fee deductions. For instance, California Labor Code § 351 explicitly prohibits employers from making any deduction for credit card processing fees from employee tips, requiring the employee to receive 100% of the customer's intended tip. Employers operating across multiple jurisdictions must audit their compensation frameworks against the specific state metrics outlined in the [50-State Minimum Wage to Annual Salary Rankings & Cost of Living](/guides/state-minimum-wage-annual-salary-rankings/) to establish local compliance.
 
 ---
 

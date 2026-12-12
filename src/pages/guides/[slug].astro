@@ -24,7 +24,11 @@ const kindLabel = KIND_LABEL[kind];
 const info = hasInfographic(article.slug);
 // The auto-injected link list duplicates the related cards below, so it is not rendered in the body.
 // Old link-engine filler ("For related coverage, see our guide on ..."): the page already lists related guides.
-const bodyMd = article.body_md.replace(/\n## Related Statutory & Payroll Guides[\s\S]*?(?=\n## |$)/, "").replace(/\n*For related coverage, see our guide on [^\n]*/g, "").trim();
+// Some older guides use the bare path as link text ("[/guides/x/](/guides/x/)"); show the guide's title instead.
+const titleBySlug = new Map((await liveArticles()).map((g: any) => [g.slug, g.title]));
+const bodyMd = article.body_md.replace(/\n## Related Statutory & Payroll Guides[\s\S]*?(?=\n## |$)/, "").replace(/\n*For related coverage, see our guide on [^\n]*/g, "")
+  .replace(/\[\/guides\/([a-z0-9-]+)\/?\]\((\/guides\/[a-z0-9-]+\/?)\)/g, (m: string, slug: string, href: string) => (titleBySlug.has(slug) ? `[${titleBySlug.get(slug)}](${href})` : m))
+  .trim();
 const minutes = readingMinutes(bodyMd);
 const updated = updatedDay(article);
 const cover = coverSvg(article.slug, kind, { label: `Illustration for ${article.title}`, className: "w-full h-full" });

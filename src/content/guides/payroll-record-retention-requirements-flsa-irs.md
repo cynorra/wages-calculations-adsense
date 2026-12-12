@@ -37,7 +37,7 @@ Once the employee establishes this prima facie case, the burden shifts entirely 
 
 $$ \text{Estimated Unpaid Overtime Liability} = \sum_{w=1}^{156} \left( \text{Claimed Weekly Off-the-Clock Hours}_w \times 1.5 \times \text{Regular Rate}_w \right) $$
 
-If the employer misclassified employees under the [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/) criteria, the absence of time cards covering the full three-year statutory window leaves the enterprise defenceless against double damages (liquidated damages equal to 100% of back pay) under 29 U.S.C. § 216(b).
+If the employer misclassified employees under the [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/) criteria, the absence of time cards covering the full three-year statutory window leaves the enterprise defenceless against double damages (liquidated damages equal to 100% of back pay) under 29 U.S.C. § 216(b).
 
 ## Reconciling the Two-Year FLSA Time Card Rule with the Four-Year IRS Employment Tax Rule
 
@@ -64,7 +64,7 @@ When wage additions or deductions are made—such as lodging credits under FLSA 
 
 If an employer purges raw time cards or meal-period deduction logs after two years, and the IRS subsequently conducts an employment tax audit in year four for tax periods occurring in 2022 or 2023, the employer cannot substantiate wage exclusions or non-taxable meal deductions. The IRS auditor may reclassify non-taxable wage additions as taxable compensation under IRC § 3121(a), assessing unpaid Federal Insurance Contributions Act (FICA) taxes, Federal Unemployment Tax Act (FUTA) liabilities, and mandatory interest penalties. 
 
-Similarly, when managing [/guides/supplemental-wage-withholding-bonus-taxation-rules/](/guides/supplemental-wage-withholding-bonus-taxation-rules/), employers must maintain the underlying supplemental pay authorization records, commission tables, and allocation formulas for at least four years to verify proper flat-rate withholding tiers (22% standard, 37% for supplemental wages exceeding $1 million) against IRS payroll tax audits.
+Similarly, when managing [Bonus Tax Rates: IRS 22% Supplemental Withholding vs. Aggregate Method](/guides/supplemental-wage-withholding-bonus-taxation-rules/), employers must maintain the underlying supplemental pay authorization records, commission tables, and allocation formulas for at least four years to verify proper flat-rate withholding tiers (22% standard, 37% for supplemental wages exceeding $1 million) against IRS payroll tax audits.
 
 ## Multi-State Compliance Conflicts and Extended Statutory Retention Horizons
 
@@ -87,7 +87,7 @@ Under New York Labor Law (NYLL) § 195(4), every employer must establish, mainta
 California Labor Code § 1174 requires employers to retain itemized payroll records showing daily hours worked and wage rates for at least three years. However, claims for unpaid overtime or missed meal/rest break premiums are regularly brought under the California Unfair Competition Law (UCL), California Business and Professions Code § 17208, which carries a **four-year statute of limitations**. Employers that discard time cards prior to the four-year mark are left without documentary defenses against employee claims for wage penalties.
 
 ### Federal Public Works and Prevailing Wage Rules
-Under the Davis-Bacon Act and related acts (29 C.F.R. § 5.5(a)(3)), contracts subject to prevailing wage determinations mandate that certified payroll records (Form WH-347 or equivalent) and basic payroll records be retained for three years after project completion. For detailed mechanics regarding certified payroll submissions, see [/guides/prevailing-wage-davis-bacon-act-compliance/](/guides/prevailing-wage-davis-bacon-act-compliance/).
+Under the Davis-Bacon Act and related acts (29 C.F.R. § 5.5(a)(3)), contracts subject to prevailing wage determinations mandate that certified payroll records (Form WH-347 or equivalent) and basic payroll records be retained for three years after project completion. For detailed mechanics regarding certified payroll submissions, see [Davis-Bacon Act Prevailing Wage: Certified Payroll & Fringe Benefit Calculations](/guides/prevailing-wage-davis-bacon-act-compliance/).
 
 ## Employer Statutory Audit Compliance Protocols
 
