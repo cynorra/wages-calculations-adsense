@@ -578,6 +578,23 @@
     "published": "2026-11-14"
   },
   {
+    "file": "paid-sick-leave-statutory-regular-rate-formulas.md",
+    "title": "Paid Sick Leave Pay Rates: Regular Rate vs Base Wage Calculations",
+    "titleLen": 65,
+    "descLen": 173,
+    "words": 2011,
+    "h2Count": 8,
+    "h3Count": 0,
+    "tables": 5,
+    "internalLinks": 3,
+    "mathEquations": 7,
+    "mentions2026": 2,
+    "mentionsFLSA": 7,
+    "mentionsIRS": 0,
+    "tool": "hour-and-wage-calculator",
+    "published": "2026-12-13"
+  },
+  {
     "file": "payroll-record-retention-requirements-flsa-irs.md",
     "title": "Payroll Record Retention: Mandatory Time Card and Tax Record Timelines",
     "titleLen": 70,
