@@ -113,6 +113,4 @@ Many states adjust on January 1, some on July 1 or another date, often by an inf
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)

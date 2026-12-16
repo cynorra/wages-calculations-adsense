@@ -74,13 +74,9 @@ In California, failure to disburse the required split-shift differential on the 
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [12 NYCRR § 142-2.4, spread of hours (Cornell LII)](https://www.law.cornell.edu/regulations/new-york/12-NYCRR-142-2.4)
 - [New York State Department of Labor: minimum wage](https://dol.ny.gov/minimum-wage-0)

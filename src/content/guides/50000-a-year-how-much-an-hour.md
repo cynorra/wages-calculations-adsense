@@ -74,6 +74,4 @@ Three inputs shift the result most. First, pre-tax deductions: health premiums t
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)

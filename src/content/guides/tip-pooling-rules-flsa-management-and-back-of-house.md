@@ -210,8 +210,6 @@ Adherence to these statutory requirements protects business operations against a
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [29 U.S.C. § 203, definitions including tipped employees (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/203)
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)
 - [DOL: state minimum wage laws](https://www.dol.gov/agencies/whd/minimum-wage/state)

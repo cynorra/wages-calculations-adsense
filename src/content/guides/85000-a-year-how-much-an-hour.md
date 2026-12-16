@@ -77,6 +77,4 @@ Filing status is not a free choice. Head of household requires that you are unma
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)

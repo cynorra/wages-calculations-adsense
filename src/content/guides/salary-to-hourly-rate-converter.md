@@ -119,15 +119,11 @@ $$\text{Hourly Rate} = \frac{\text{Annual Salary}}{52 \text{ weeks} \times 40 \t
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and take-home calculations, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 - [Part-Time vs Full-Time Hourly Wage Conversion: ACA 30-Hour Rules](/guides/hourly-to-salary-conversion-matrix/)
 - [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [DOL Fact Sheet #23, overtime pay requirements](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)

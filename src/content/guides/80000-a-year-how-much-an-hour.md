@@ -73,6 +73,4 @@ Divide the annual numbers by your pay frequency and compare line by line. Social
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)

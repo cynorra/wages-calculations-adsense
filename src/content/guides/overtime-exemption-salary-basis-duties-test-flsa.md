@@ -84,13 +84,9 @@ When an employer maintains a clear policy and acts in good faith, isolated or in
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Calculating Overtime with Bonuses: The FLSA Regular Rate of Pay Formula](/guides/flsa-regular-rate-of-pay-bonuses/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [DOL Fact Sheet #17A, white-collar exemptions](https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime)
 - [29 C.F.R. Part 541, white-collar exemptions (eCFR)](https://www.ecfr.gov/current/title-29/part-541)

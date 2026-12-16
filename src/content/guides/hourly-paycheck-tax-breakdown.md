@@ -133,15 +133,11 @@ Hourly workers frequently evaluate job offers and budget realities by calculatin
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and take-home calculations, review our related guides:
-
 - [Real Hourly Pay Rate After Tax: Demystifying Progressive Tax Brackets](/guides/real-hourly-pay-rate-after-tax/)
 - [Gross Pay vs Net Pay: How Pre-Tax Reductions Preserve Take-Home Value](/guides/gross-vs-net-pay-payroll-deductions/)
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS Publication 15-T, federal income tax withholding methods](https://www.irs.gov/publications/p15t)

@@ -69,8 +69,6 @@ The rigorous application of 29 U.S.C. § 207(o) and its accompanying regulations
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [29 U.S.C. § 207, maximum hours (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/207)
 - [29 C.F.R. Part 553, public agency employees (eCFR)](https://www.ecfr.gov/current/title-29/part-553)
 - [DOL Fact Sheet #23, overtime pay requirements](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)

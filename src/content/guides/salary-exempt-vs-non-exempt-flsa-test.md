@@ -137,15 +137,11 @@ Under 29 C.F.R. § 778.113, salaried non-exempt workers are **100% legally entit
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and take-home calculations, review our related guides:
-
 - [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
 - [Calculating Overtime with Bonuses: The FLSA Regular Rate of Pay Formula](/guides/flsa-regular-rate-of-pay-bonuses/)
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [DOL Fact Sheet #17A, white-collar exemptions](https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime)
 - [29 C.F.R. Part 541, white-collar exemptions (eCFR)](https://www.ecfr.gov/current/title-29/part-541)

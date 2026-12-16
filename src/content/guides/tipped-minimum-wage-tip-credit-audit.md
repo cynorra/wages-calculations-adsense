@@ -112,15 +112,11 @@ Under Department of Labor dual-jobs regulations (**29 C.F.R. § 531.56(f)**), se
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and take-home calculations, review our related guides:
-
 - [Biweekly Paycheck Schedules: Navigating 26-Pay-Period Years and Magic Months](/guides/biweekly-paycheck-calculation-26-periods/)
 - [Reverse Paycheck Audit: Biweekly to Hourly Rate Deconstruction](/guides/reverse-biweekly-to-hourly-rate-audit/)
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [29 U.S.C. § 203, definitions including tipped employees (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/203)
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)

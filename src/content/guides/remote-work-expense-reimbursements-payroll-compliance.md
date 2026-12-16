@@ -86,8 +86,6 @@ When an employer discovers a systemic failure to reimburse, the remediation proc
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [California Labor Code § 2802, business expense reimbursement](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=LAB&sectionNum=2802)
 - [26 C.F.R. § 1.62-2, reimbursement arrangements (eCFR)](https://www.ecfr.gov/current/title-26/section-1.62-2)
 - [29 U.S.C. § 206, minimum wage (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/206)

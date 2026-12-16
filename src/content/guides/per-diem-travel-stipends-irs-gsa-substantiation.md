@@ -87,13 +87,9 @@ Failure to satisfy any condition converts the entire per diem allowance into tax
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly Paycheck Tax Withholding: Federal, FICA & State Deductions](/guides/hourly-paycheck-tax-breakdown/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [IRS Publication 463, travel, gift, and car expenses](https://www.irs.gov/publications/p463)
 - [GSA per diem rates](https://www.gsa.gov/travel/plan-book/per-diem-rates)

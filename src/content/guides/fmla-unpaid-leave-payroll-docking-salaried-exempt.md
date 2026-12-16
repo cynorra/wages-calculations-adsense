@@ -88,8 +88,6 @@ Proper statutory compliance ensures that employers can manage intermittent parti
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [29 C.F.R. Part 825, Family and Medical Leave Act (eCFR)](https://www.ecfr.gov/current/title-29/part-825)
 - [29 C.F.R. Part 541, white-collar exemptions (eCFR)](https://www.ecfr.gov/current/title-29/part-541)
 - [DOL Fact Sheet #17A, white-collar exemptions](https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime)

@@ -113,8 +113,6 @@ To maintain regulatory compliance across federal, state, and tax jurisdictions, 
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [29 C.F.R. Part 516, recordkeeping (eCFR)](https://www.ecfr.gov/current/title-29/part-516)
 - [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [29 U.S.C. § 216, penalties (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/216)

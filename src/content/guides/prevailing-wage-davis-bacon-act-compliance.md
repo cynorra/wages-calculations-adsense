@@ -93,14 +93,10 @@ Falsification of certified payroll records carries severe criminal penalties und
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 - [True Hourly Rate: Deconstructing Exempt Salaries and Working Hours](/guides/salary-to-hourly-rate-converter/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [DOL: Davis-Bacon and Related Acts](https://www.dol.gov/agencies/whd/government-contracts/construction)
 - [29 C.F.R. Part 5, labor standards on federal contracts (eCFR)](https://www.ecfr.gov/current/title-29/part-5)

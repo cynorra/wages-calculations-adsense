@@ -76,14 +76,10 @@ When an independent contractor relationship is successfully challenged, hiring f
 
 ## Related Statutory & Payroll Guides
 
-For additional context on FLSA regulations and compensation compliance, review our related guides:
-
 - [Biweekly Paycheck Schedules: Navigating 26-Pay-Period Years and Magic Months](/guides/biweekly-paycheck-calculation-26-periods/)
 - [Reverse Paycheck Audit: Biweekly to Hourly Rate Deconstruction](/guides/reverse-biweekly-to-hourly-rate-audit/)
 
 ## Sources and further reading
-
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [DOL Fact Sheet #13, employment relationship](https://www.dol.gov/agencies/whd/fact-sheets/13-flsa-employment-relationship)
 - [DOL: misclassification as independent contractors](https://www.dol.gov/agencies/whd/flsa/misclassification)

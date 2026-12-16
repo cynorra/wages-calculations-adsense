@@ -222,8 +222,6 @@ Contemporaneous written records—including legal opinion letters, payroll softw
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [29 U.S.C. § 255, statute of limitations (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/255)
 - [29 U.S.C. § 216, penalties (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/216)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)

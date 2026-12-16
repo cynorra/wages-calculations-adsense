@@ -82,8 +82,6 @@ Under IRS Treasury Regulation § 31.3402(g)-1, employers disbursing bonuses, com
 
 ## Sources and further reading
 
-The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
-
 - [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS Publication 15-T, federal income tax withholding methods](https://www.irs.gov/publications/p15t)
 - [26 U.S.C. § 3402, income tax withholding (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/3402)
