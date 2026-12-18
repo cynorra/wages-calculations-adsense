@@ -119,6 +119,23 @@
     "published": "2026-11-18"
   },
   {
+    "file": "annual-lease-value-table-company-car-taxation.md",
+    "title": "IRS Annual Lease Value Table: Company Vehicle Imputed Income Audits",
+    "titleLen": 67,
+    "descLen": 159,
+    "words": 1282,
+    "h2Count": 8,
+    "h3Count": 0,
+    "tables": 3,
+    "internalLinks": 3,
+    "mathEquations": 1,
+    "mentions2026": 3,
+    "mentionsFLSA": 1,
+    "mentionsIRS": 12,
+    "tool": "hourly-pay-stub-calculator",
+    "published": "2026-12-18"
+  },
+  {
     "file": "base-hourly-plus-commission-payroll-draws.md",
     "title": "Base Hourly Plus Commission: Total Compensation & Draw Accounting",
     "titleLen": 65,
