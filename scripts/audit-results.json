@@ -1054,6 +1054,23 @@
     "published": "2026-11-18"
   },
   {
+    "file": "vacation-pay-and-pto-accrual-calculations-flsa.md",
+    "title": "Vacation Pay and PTO Accrual: Hourly Rate Formulas and Overtime Exclusions",
+    "titleLen": 74,
+    "descLen": 157,
+    "words": 2271,
+    "h2Count": 7,
+    "h3Count": 12,
+    "tables": 3,
+    "internalLinks": 3,
+    "mathEquations": 7,
+    "mentions2026": 2,
+    "mentionsFLSA": 10,
+    "mentionsIRS": 0,
+    "tool": "pto-payout-calculator",
+    "published": "2026-12-19"
+  },
+  {
     "file": "zero-state-income-tax-vs-california-new-york.md",
     "title": "Zero State Income Tax vs California & New York: Total Tax Burden Reality",
     "titleLen": 72,
