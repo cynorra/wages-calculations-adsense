@@ -204,6 +204,23 @@
     "published": "2026-11-18"
   },
   {
+    "file": "commission-pay-draw-against-commission-flsa.md",
+    "title": "Commission Pay and Draws: Recoverable vs Non-Recoverable Draw Math",
+    "titleLen": 66,
+    "descLen": 141,
+    "words": 1450,
+    "h2Count": 9,
+    "h3Count": 0,
+    "tables": 3,
+    "internalLinks": 4,
+    "mathEquations": 2,
+    "mentions2026": 1,
+    "mentionsFLSA": 6,
+    "mentionsIRS": 0,
+    "tool": "base-hourly-plus-commission-calculator",
+    "published": "2026-12-21"
+  },
+  {
     "file": "comp-time-in-lieu-of-overtime-public-vs-private.md",
     "title": "Comp Time Rules: Public Sector Standards vs. Private Sector FLSA Violations",
     "titleLen": 75,
