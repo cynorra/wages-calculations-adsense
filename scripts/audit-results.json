@@ -646,6 +646,23 @@
     "published": "2026-12-13"
   },
   {
+    "file": "part-time-vs-full-time-hours-aca-30-hour-threshold.md",
+    "title": "Full-Time vs Part-Time Hours: The ACA 30-Hour Threshold & 37.5-Hour Schedules",
+    "titleLen": 77,
+    "descLen": 146,
+    "words": 1518,
+    "h2Count": 8,
+    "h3Count": 0,
+    "tables": 3,
+    "internalLinks": 4,
+    "mathEquations": 2,
+    "mentions2026": 2,
+    "mentionsFLSA": 16,
+    "mentionsIRS": 2,
+    "tool": "hour-and-wage-calculator",
+    "published": "2026-12-22"
+  },
+  {
     "file": "payroll-record-retention-requirements-flsa-irs.md",
     "title": "Payroll Record Retention: Mandatory Time Card and Tax Record Timelines",
     "titleLen": 70,
