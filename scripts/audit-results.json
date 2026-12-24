@@ -663,6 +663,23 @@
     "published": "2026-12-22"
   },
   {
+    "file": "payroll-conversion-tables-hourly-to-annual-salary.md",
+    "title": "Payroll Conversion Tables: The 2,080-Hour Chart from $7.25 to $100/Hour",
+    "titleLen": 71,
+    "descLen": 164,
+    "words": 1258,
+    "h2Count": 10,
+    "h3Count": 0,
+    "tables": 5,
+    "internalLinks": 3,
+    "mathEquations": 5,
+    "mentions2026": 1,
+    "mentionsFLSA": 9,
+    "mentionsIRS": 1,
+    "tool": "hourly-to-salary-conversion-chart",
+    "published": "2026-12-23"
+  },
+  {
     "file": "payroll-record-retention-requirements-flsa-irs.md",
     "title": "Payroll Record Retention: Mandatory Time Card and Tax Record Timelines",
     "titleLen": 70,
