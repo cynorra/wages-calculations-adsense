@@ -680,6 +680,23 @@
     "published": "2026-12-23"
   },
   {
+    "file": "payroll-leap-year-27-pay-periods-salary-dilemma.md",
+    "title": "Payroll Leap Year: Managing the 27 Biweekly Pay Periods Phenomenon",
+    "titleLen": 66,
+    "descLen": 152,
+    "words": 1520,
+    "h2Count": 9,
+    "h3Count": 0,
+    "tables": 3,
+    "internalLinks": 4,
+    "mathEquations": 3,
+    "mentions2026": 1,
+    "mentionsFLSA": 3,
+    "mentionsIRS": 3,
+    "tool": "biweekly-paycheck-calculator",
+    "published": "2026-12-25"
+  },
+  {
     "file": "payroll-record-retention-requirements-flsa-irs.md",
     "title": "Payroll Record Retention: Mandatory Time Card and Tax Record Timelines",
     "titleLen": 70,
