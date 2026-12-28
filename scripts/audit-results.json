@@ -1190,6 +1190,23 @@
     "published": "2026-12-19"
   },
   {
+    "file": "workweek-definition-fixed-recurring-778-105.md",
+    "title": "Defining the FLSA Workweek: Fixed 168-Hour Periods and Why Averaging Fails",
+    "titleLen": 74,
+    "descLen": 149,
+    "words": 1269,
+    "h2Count": 8,
+    "h3Count": 2,
+    "tables": 4,
+    "internalLinks": 3,
+    "mathEquations": 1,
+    "mentions2026": 1,
+    "mentionsFLSA": 7,
+    "mentionsIRS": 0,
+    "tool": "hour-and-wage-calculator",
+    "published": "2026-12-27"
+  },
+  {
     "file": "zero-state-income-tax-vs-california-new-york.md",
     "title": "Zero State Income Tax vs California & New York: Total Tax Burden Reality",
     "titleLen": 72,
