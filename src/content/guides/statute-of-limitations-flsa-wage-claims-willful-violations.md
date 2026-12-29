@@ -1,17 +1,16 @@
 ---
 title: "FLSA Statute of Limitations: Two-Year Standard vs Three-Year Willful Penalties"
 description: "Statutory recovery periods for unpaid minimum wage and overtime under 29 U.S.C. § 255, proving employer recklessness, and liquidated damages under Section 216."
-key_takeaway: "Wage claims carry a standard two-year statute of limitations under 29 U.S.C. § 255, but extend to three years with 100% liquidated damages if the employer acted willfully."
+key_takeaway: "The usual two-year window extends to three years for a willful violation. The question of liquidated damages is separate."
 tool: "hour-and-wage-calculator"
-status: "published"
-structure: "troubleshooting-guide"
-published: "2026-11-18"
+published_at: "2026-11-18T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Framework of 29 U.S.C. § 255 and the Willfulness Standard
 
-Under Section 6 of the Portal-to-Portal Act (codified at 29 U.S.C. § 255(a)), any cause of action for unpaid minimum wages, unpaid overtime compensation, or liquidated damages under the Fair Labor Standards Act (FLSA) must be commenced within two years after the cause of action accrues. However, if a cause of action arises out of a "willful violation," the statutory recovery window expands to three years. This one-year extension increases total prospective wage liability by 50% prior to assessing mandatory statutory penalties.
+Under Section 6 of the Portal-to-Portal Act (codified at 29 U.S.C. § 255(a)), any cause of action for unpaid minimum wages, unpaid overtime compensation, or liquidated damages under the Fair Labor Standards Act (FLSA) must be commenced within two years after the cause of action accrues. However, if a cause of action arises out of a "willful violation," the statutory recovery window expands to three years. The dollar impact depends on which workweeks fall within the additional year. Liquidated damages require a separate analysis under 29 U.S.C. §§ 216 and 260.
 
 ```
 +---------------------------------------------------------------------------------------------------+
@@ -48,7 +47,7 @@ Statutory damages escalate under 29 U.S.C. § 216(b), which mandates that any em
 An enterprise pays non-exempt operational supervisors a fixed weekly salary exceeding the federal threshold of $684 per week ($35,568 annualized as enforced under 29 C.F.R. § 541.600), but improperly relies on administrative job titles to deny overtime pay when actual duties fail the executive or administrative primary duty tests.
 
 ### Statutory Violation
-Failure to pay time-and-one-half overtime for hours worked in excess of 40 per workweek pursuant to 29 U.S.C. § 207(a)(1). Evaluating employee exemption status solely by job description rather than actual daily job responsibilities constitutes reckless disregard under federal case law. For detailed operational classification protocols, review the [Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds](/guides/salary-exempt-vs-non-exempt-flsa-test/) technical audit framework.
+Failure to pay time-and-one-half overtime for hours worked in excess of 40 per workweek pursuant to 29 U.S.C. § 207(a)(1). Evaluating employee exemption status solely by job description rather than actual daily job responsibilities constitutes reckless disregard under federal case law. For detailed operational classification protocols, review the [/guides/salary-exempt-vs-non-exempt-flsa-test/](/guides/salary-exempt-vs-non-exempt-flsa-test/) technical audit framework.
 
 ### Governing Citations
 29 U.S.C. § 207(a)(1); 29 C.F.R. § 541.100; 29 C.F.R. § 541.200; 29 C.F.R. § 541.600.
@@ -68,7 +67,7 @@ $$Liquidated\ Damages\ (100\%) = \$58,500.00$$
 
 $$Total\ Exposure\ Per\ Employee = \$58,500.00 + \$58,500.00 = \$117,000.00$$
 
-### The Fix
+### Prescribed Permanent Payroll Fix
 Reconfigure Enterprise Resource Planning (ERP) job codes to enforce automated annual duties audits. Convert non-qualifying salaried staff to hourly pay structures within payroll engines, disabling fixed-salary flags for positions that lack direct operational management authority over two or more full-time equivalent employees.
 
 ---
@@ -79,7 +78,7 @@ Reconfigure Enterprise Resource Planning (ERP) job codes to enforce automated an
 An organization fails to record or pay field technicians for travel time between job sites during the workday, treating middle-of-the-day transit as unpaid personal break periods.
 
 ### Statutory Violation
-Direct infringement of the Portal-to-Portal Act regulations governing continuous workdays. Travel performed as part of an employee's principal activity—such as traveling from one job site to another during the workday—must be counted as hours worked. Failure to track intra-day field logistics creates systematic overtime underpayment. Review statutory travel rules within [Travel Time Compensation: The Portal-to-Portal Act & Compensable Drive Hours](/guides/travel-time-pay-portal-to-portal-act/).
+Direct infringement of the Portal-to-Portal Act regulations governing continuous workdays. Travel performed as part of an employee's principal activity—such as traveling from one job site to another during the workday—must be counted as hours worked. Failure to track intra-day field logistics creates systematic overtime underpayment. Review statutory travel rules within [/guides/travel-time-pay-portal-to-portal-act/](/guides/travel-time-pay-portal-to-portal-act/).
 
 ### Governing Citations
 29 U.S.C. § 254; 29 C.F.R. § 785.38; 29 C.F.R. § 785.11.
@@ -93,18 +92,18 @@ $$3\text{-}Year\ Base\ Liability = \$225.00 \times 156 = \$35,100.00$$
 
 $$Total\ Claim\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$35,100.00 \times 2 = \$70,200.00$$
 
-### The Fix
+### Prescribed Permanent Payroll Fix
 Implement telematics or mobile geofenced timekeeping systems that automatically log transit time between secondary dispatch locations as active hours worked. Configure payroll rules to reject manual meal/break edits that overlap with mobile GPS velocity markers.
 
 ---
 
-## Operational Failure Mode 3: Digital Training and Off-Hours Compliance Seminars
+## Operational Failure Mode 3: Mandatory Digital Training and Off-Hours Compliance Seminars
 
 ### Symptom
 Hourly workforce members complete mandatory online compliance, safety, or skills training modules at home outside regular shift hours without recording time, under managerial directives to keep training off company hours.
 
 ### Statutory Violation
-Violation of FLSA requirements mandating that attendance at lectures, training programs, and similar activities be counted as working time unless four strict statutory criteria are met: (1) attendance is outside regular working hours; (2) attendance is voluntary; (3) the course is not directly related to the job; and (4) the employee performs no productive work. Unrecorded mandatory training creates liability under 29 U.S.C. § 207. Consult statutory training standards detailed at [Are Training Sessions and Meetings Paid Time? The 29 CFR 785.27 Test](/guides/training-meetings-and-seminars-hours-worked-flsa/).
+Violation of FLSA requirements mandating that attendance at lectures, training programs, and similar activities be counted as working time unless four strict statutory criteria are met: (1) attendance is outside regular working hours; (2) attendance is voluntary; (3) the course is not directly related to the job; and (4) the employee performs no productive work. Unrecorded mandatory training creates liability under 29 U.S.C. § 207. Consult statutory training standards detailed at [/guides/training-meetings-and-seminars-hours-worked-flsa/](/guides/training-meetings-and-seminars-hours-worked-flsa/).
 
 ### Governing Citations
 29 C.F.R. § 785.27; 29 C.F.R. § 785.28; 29 C.F.R. § 785.29.
@@ -122,7 +121,7 @@ $$Class\ Base\ Back\ Pay = \$2,376.00 \times 50 = \$118,800.00$$
 
 $$Total\ Class\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$118,800.00 \times 2 = \$237,600.00$$
 
-### The Fix
+### Prescribed Permanent Payroll Fix
 Implement Learning Management System (LMS) single-sign-on (SSO) controls that lock educational modules outside approved shift windows unless an active shift clock-in token is verified by the timekeeping system.
 
 ---
@@ -165,7 +164,7 @@ $$Total\ Exposure\ Per\ Employee\ (with\ 100\%\ Damages) = \$3,120.00 \times 2 =
                             [ Underpayment: $20.00 / week ]
 ```
 
-### The Fix
+### Prescribed Permanent Payroll Fix
 Update payroll parameters to automatically route all non-discretionary pay components into the regular rate calculation algorithm. Execute automated retro-overtime calculations for all supplemental payments processed outside the standard biweekly pay period.
 
 ---
@@ -176,7 +175,7 @@ Update payroll parameters to automatically route all non-discretionary pay compo
 Payroll software automatically deducts 30 minutes per shift for meal breaks without verifying whether hourly employees were fully relieved of duty or interrupted by operational calls.
 
 ### Statutory Violation
-Systemic reduction of compensable working hours under 29 C.F.R. § 785.19. Bona fide meal periods require the complete relief of the employee from duty for at least 30 continuous minutes. If the employee is required to perform any duties, whether active or inactive, while eating, the meal period is compensable hours worked. Automated software deductions executed without positive attestation or exception-reporting logs constitute reckless disregard.
+Under 29 CFR 785.19, a bona fide meal break ordinarily lasts at least 30 minutes. Shorter periods may qualify under special conditions. Check whether the worker was relieved of duties, what happened when the break was interrupted and how payroll handled corrections. An automatic deduction alone does not establish willfulness.
 
 ### Governing Citations
 29 U.S.C. § 206; 29 U.S.C. § 207; 29 C.F.R. § 785.19.
@@ -190,7 +189,7 @@ $$3\text{-}Year\ Base\ Liability = \$93.75 \times 156 = \$14,625.00$$
 
 $$Total\ Claim\ Exposure\ (with\ §\ 216(b)\ Liquidated\ Damages) = \$14,625.00 \times 2 = \$29,250.00$$
 
-### The Fix
+### Prescribed Permanent Payroll Fix
 Disable automatic meal period deduction parameters in time and attendance software. Require hourly employees to actively punch out and punch back in for meal periods, backed by mandatory digital punch-prompt attestations confirming whether the break was uninterrupted.
 
 ---
@@ -222,6 +221,13 @@ Contemporaneous written records—including legal opinion letters, payroll softw
 
 ## Sources and further reading
 
+- [29 USC 260, liquidated damages](https://www.law.cornell.edu/uscode/text/29/260)
+- [29 CFR 785.19, meal periods](https://www.law.cornell.edu/cfr/text/29/785.19)
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+
 - [29 U.S.C. § 255, statute of limitations (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/255)
 - [29 U.S.C. § 216, penalties (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/216)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
+
+For related coverage, see our guide on [Reporting Time Pay: State Show-Up Wage Mandates and Overtime Impact](/guides/reporting-time-pay-and-call-in-pay-state-rules/).

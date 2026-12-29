@@ -36,9 +36,13 @@ jobs:
       - name: Build site with backend articles
         run: npm run build
         env:
+          PUBLIC_ADS_ENABLED: ${{ vars.PUBLIC_ADS_ENABLED }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      - name: Check rendered pages and prevent loss of published guides
+        run: node scripts/check-publisher.mjs --compare-live
 
       - name: Deploy to Cloudflare Pages
         run: npx wrangler pages deploy dist --project-name "wages-calculations-adsense"

@@ -1,12 +1,11 @@
 ---
-title: "Texas Overtime Laws: FLSA 40-Hour Threshold vs Daily Overtime Misconceptions"
+title: "Four 12-hour shifts in Texas: overtime for day-rate oilfield workers"
 description: "How the Texas Payday Law and FLSA govern overtime in Texas, why 12-hour shifts do not trigger daily overtime, and special rules for oilfield and healthcare workers."
-key_takeaway: "Texas follows the federal FLSA 40-hour weekly standard with zero daily overtime requirement, meaning an employee working four 12-hour shifts owes overtime only on the 8 hours exceeding 40."
+key_takeaway: "A covered nonexempt worker on four 12-hour shifts in one workweek has eight overtime hours. A flat day rate still requires a weekly regular-rate calculation."
 tool: "overtime-pay-calculator"
-status: "published"
-structure: "worked-case"
-published: "2026-12-24"
+published_at: "2026-12-24T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Framework of Texas Overtime and FLSA Compliance
@@ -24,17 +23,9 @@ If an oilfield worker receives $400 per day and works four 12-hour shifts (total
 1. Determine Total Weekly Earnings: 
 $$ 4 \text{ days} \times \$400/\text{day} = \$1,600 $$
 
-2. Determine Regular Rate: 
-$$ \$1,600 \div 48 \text{ hours} = \$33.333/\text{hour} $$
-
-3. Determine Overtime Premium (0.5 times the regular rate for hours over 40): 
-$$ \$33.333 \times 0.5 = \$16.667/\text{hour} $$
-
-4. Calculate Total Overtime Due: 
-$$ 8 \text{ overtime hours} \times \$16.667 = \$133.336 $$
-
-5. Total Gross Pay: 
-$$ \$1,600 + \$133.336 = \$1,733.336 $$
+2. Divide $1,600 by 48 hours. Keep the unrounded rate of $33⅓ per hour.
+3. The day rates already pay straight time for all 48 hours. Add the remaining premium of 8 × 0.5 × ($1,600 ÷ 48) = $133.33, rounded to cents.
+4. Total gross pay comes to **$1,733.33**. Rounding the half-rate to three decimals first would push the final check up a cent.
 
 Failure to calculate the regular rate by including all applicable shift premiums or non-discretionary bonuses constitutes a violation of FLSA recordkeeping and payment standards. While Texas provides the benefit of [zero state income tax vs California and New York](/guides/zero-state-income-tax-vs-california-new-york/), payroll controllers must not conflate tax simplicity with wage-and-hour flexibility; the federal overtime mandate remains rigid.
 

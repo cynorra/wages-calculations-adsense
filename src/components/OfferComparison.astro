@@ -1,0 +1,40 @@
+<section id="offer-comparison" hidden class="mb-10 p-6 rounded-2xl bg-slate-900 text-white">
+  <h2 class="text-2xl font-bold">Would the raise cover your extra hours?</h2>
+  <p class="my-3 text-sm text-slate-200">Compare gross pay over 52 weeks. Include regular after-hours work in each estimate. Taxes, bonuses and benefits are excluded.</p>
+  <div class="grid sm:grid-cols-2 gap-5">
+    {["Current job", "New offer"].map((label,i) => (
+      <fieldset class="min-w-0 space-y-3">
+        <legend class="font-semibold">{label}</legend>
+        {["Annual salary ($)", "Hours per week"].map((name,j) => (
+          <label class="block text-sm">{name}
+            <input type="number" required min="0.01" max={j ? 168 : 1000000000} step="0.01" value={j ? (i ? 46 : 40) : (i ? 85000 : 75000)} class="block mt-1 p-2 w-full text-slate-900 rounded-md" />
+          </label>
+        ))}
+      </fieldset>
+    ))}
+  </div>
+  <output class="block mt-5 bg-white text-slate-900 rounded-lg p-4 leading-relaxed" aria-live="polite"></output>
+</section>
+<script is:inline type="module">
+  const box = document.getElementById("offer-comparison");
+  const fields = Array.from(box.querySelectorAll("input"));
+  const result = box.querySelector("output");
+  const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+  function calculate() {
+    if (fields.some(field => !field.validity.valid)) {
+      result.textContent = "Enter positive amounts with up to two decimals and no more than 168 hours per week.";
+      return;
+    }
+    const [salary, hours, offer, next] = fields.map(field => field.valueAsNumber);
+    const current = salary / hours / 52;
+    const proposed = offer / next / 52;
+    const threshold = salary * next / hours;
+    result.textContent = "Current job " + money.format(current) + "/hr. New offer " + money.format(proposed) +
+      "/hr. At " + next + " hours per week, matching your current rate takes " + money.format(threshold) +
+      " per year. " + (Math.abs(offer - threshold) < 0.005 ? "The rates match." :
+      "The offer is " + money.format(Math.abs(offer - threshold)) + (offer > threshold ? " above" : " below") + " that amount.");
+  }
+  box.addEventListener("input", calculate);
+  calculate();
+  box.hidden = false;
+</script>

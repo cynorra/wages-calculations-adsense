@@ -1,4 +1,5 @@
 ---
+import OfferComparison from "../../components/OfferComparison.astro";
 import Base from "../../layouts/Base.astro";
 import { liveArticles, updatedDay } from "../../lib/articles-source.js";
 import { guideRow } from "../../lib/frontmatter.js";
@@ -40,8 +41,14 @@ const headline = (article.description.match(/\$\d[\d,]*\.\d{2}(?:\s*(?:per hour|
 const liveGuides = await liveArticles();
 const liveSlugs = new Set(liveGuides.map((g: any) => g.slug));
 const others = liveGuides.filter((g: any) => g.slug !== article.slug);
-const sameKind = others.filter((g: any) => articleKind(g.slug) === kind);
-const relatedArticles = [...sameKind, ...others.filter((g: any) => !sameKind.includes(g))].slice(0, 3);
+// Favor specific terms shared by the articles over broad layout categories.
+const generic = new Set(["flsa", "pay", "wage", "hourly", "rate", "and", "the", "for", "rules", "calculation", "payroll", "how", "with", "from", "year"]);
+const terms = (slug: string) => new Set(slug.split("-").filter(word => word.length > 2 && !generic.has(word)));
+const topic = terms(article.slug);
+const relatedArticles = others.map(guide => {
+  const overlap = Array.from(terms(guide.slug)).filter(word => topic.has(word)).length;
+  return { guide, score: overlap * 2 + Number(articleKind(guide.slug) === kind) };
+}).sort((a, b) => b.score - a.score).slice(0, 3).map(item => item.guide);
 
 const crumbs = [
   { name: "Guides", path: "/guides/" },
@@ -65,7 +72,14 @@ MATHBLOCK${mathBlocks.length - 1}END
 
 `;
 });
-let rawHtml = marked.parse(mdWithoutMath) as string;
+// Protect inline TeX from Markdown emphasis and escaped currency handling.
+const inlineMath: string[] = [];
+const markdown = mdWithoutMath.replace(/(?<![\\$])\$(?!\s)((?:\\\$|[^$\n])+?)(?<![\\\s])\$(?![\w])/g, (match, formula: string) => {
+  if (!/\\[a-zA-Z$]/.test(formula) && !/^[A-Za-z0-9_.{}]+$/.test(formula)) return match;
+  inlineMath.push(formula);
+  return 'INLINETEX' + (inlineMath.length - 1) + 'END';
+});
+let rawHtml = marked.parse(markdown) as string;
 
 // Links to guides that are not published yet would 404: keep the anchor text, drop the link
 rawHtml = rawHtml.replace(/<a href="\/guides\/([a-z0-9-]+)\/?">([\s\S]*?)<\/a>/g, (match, linkSlug, text) =>
@@ -73,6 +87,9 @@ rawHtml = rawHtml.replace(/<a href="\/guides\/([a-z0-9-]+)\/?">([\s\S]*?)<\/a>/g
 );
 
 // Typeset each formula with KaTeX at build time (no client-side script)
+rawHtml = rawHtml.replace(/INLINETEX(\d+)END/g, (_, id) =>
+  katex.renderToString(inlineMath[Number(id)].replace(/(?<!\\)%/g, "\\%"), { throwOnError: false, strict: "ignore" })
+);
 rawHtml = rawHtml.replace(/<p>MATHBLOCK(\d+)END<\/p>/g, (_m, i) => {
   const html = katex.renderToString(mathBlocks[Number(i)].replace(/(?<!\\)%/g, "\\%"), { displayMode: true, throwOnError: false, strict: "ignore" });
   return `<div class="my-6 px-4 py-4 bg-stone-50 border border-stone-200 rounded-xl overflow-x-auto text-slate-900">${html}</div>`;
@@ -84,7 +101,7 @@ rawHtml = rawHtml.replace(/<table>([\s\S]*?)<\/table>/g, (match) => {
 });
 
 // Format inline single-dollar math or formulas
-rawHtml = rawHtml.replace(/\\\$/g, "$");
+rawHtml = rawHtml.replace(/\\times /g, "× ").replace(/\\\$/g, "$");
 
 // Add anchor IDs to H2 tags for Table of Contents jump links
 rawHtml = rawHtml.replace(/<h2>(.*?)<\/h2>/g, (match, title) => {
@@ -216,13 +233,14 @@ const schema = [
   )}
 
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    {article.slug === "salary-to-hourly-rate-converter" && <OfferComparison />}
     <section class="p-6 bg-stone-50 border border-stone-200 rounded-2xl flex flex-col sm:flex-row items-start sm:items-center gap-5">
       <div class="w-14 h-14 rounded-full bg-slate-900 text-white font-serif font-bold text-xl flex items-center justify-center shrink-0">ES</div>
       <div>
         <h3 class="text-sm font-serif font-bold text-slate-900">Written by Eren Şimşir</h3>
         <p class="text-xs text-slate-500 mt-0.5 font-mono">Computer Engineer &amp; Compensation Analyst</p>
         <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-          Checked against the primary sources listed above. Figures change every year, so confirm current values at the source. See the <a href="/methodology/" class="text-brand-700 underline font-medium">methodology</a> and <a href="/editorial-policy/" class="text-brand-700 underline font-medium">editorial policy</a>. This article is general information, not legal or tax advice.
+          Check the linked sources for current rates and effective dates. See the <a href="/methodology/" class="text-brand-700 underline font-medium">methodology</a> and <a href="/editorial-policy/" class="text-brand-700 underline font-medium">editorial policy</a>. This article is general information, not legal or tax advice.
         </p>
       </div>
     </section>

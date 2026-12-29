@@ -3,10 +3,9 @@ title: "Imputed Income on Fringe Benefits: Company Car Valuation & Payroll Taxat
 description: "How personal use of employer-provided vehicles, group-term life insurance over $50k, and educational assistance are taxed on Form W-2."
 key_takeaway: "Personal use of a company car is taxable wages. The employer must value it using IRS rules, add it to W-2 box 1, and withhold payroll taxes on it, even though no cash changes hands."
 tool: "hourly-paycheck-tax-calculator"
-status: "published"
-published: "2026-11-01"
+published_at: "2026-11-01T12:00:00Z"
 author_slug: "eren-simsir"
-updated: 2026-11-23
+updated: "2026-12-29"
 ---
 
 A fringe benefit is any form of compensation other than cash wages. The default rule in Internal Revenue Code § 61 is that it is **taxable**, valued at fair market value, unless a specific section excludes it. When it is taxable but not paid in cash, the value is called *imputed income*. It appears on Form W-2, raises the employee's taxable wages, and often creates the surprise of a larger tax bill with no larger paycheck. The IRS's reference for employers is Publication 15-B.
@@ -26,17 +25,17 @@ An employer-provided vehicle is a good example. The part of the use that is **bu
 
 The commuting rule is limited: the employer must require the commuting use for a bona fide business reason, there must be a written policy prohibiting other personal use, and the employee cannot be a "control employee" (generally officers and certain highly paid or ownership-linked employees).
 
-## Imputed Income Case Study: Personal Miles on a $36,000 Fleet Vehicle
+## Imputed Income Case Study: Personal Miles on a $22,300 Fleet Vehicle
 
-An employee drives a company sedan with a fair market value of $22,300. The IRS lease-value table assigns it an annual lease value of roughly $5,850 (confirm the current figure in Publication 15-B). The mileage log shows 8,000 total miles, of which 2,000 are personal:
+An employee drives a company sedan with a fair market value of $22,300. The IRS lease-value table assigns it an annual lease value of $6,100 for the $22,000 through $22,999 row of IRS Publication 15-B. The mileage log shows 8,000 total miles, of which 2,000 are personal:
 
 $$\text{Personal use share} = \frac{2{,}000}{8{,}000} = 25\%$$
 
-$$\text{Imputed income} = \$5{,}850 \times 25\% = \$1{,}462.50$$
+$$\text{Imputed income} = \$6{,}100 \times 25\% = \$1{,}525.00$$
 
 If the employer also pays for fuel, it must add the value of fuel. The IRS allows a flat 5.5 cents per personal mile for fuel provided by the employer:
 
-$$2{,}000 \times \$0.055 = \$110.00 \qquad \text{Total} = \$1{,}572.50$$
+$$2{,}000 \times \$0.055 = \$110.00 \qquad \text{Total} = \$1{,}635.00$$
 
 Under cents-per-mile, the same employee using a $0.70 mileage rate (the 2025 rate, used here only for illustration) would show $1,400.00 for 2,000 personal miles, which can be lower or higher than ALV depending on the car.
 
@@ -49,7 +48,7 @@ Under cents-per-mile, the same employee using a $0.70 mileage rate (the 2025 rat
 | W-2 reporting | Included in boxes 1, 3, and 5 |
 | Employee pay stub | Appears as non-cash earnings or an offsetting adjustment |
 
-At a 22% federal bracket and 7.65% FICA, the $1,572.50 of imputed income costs the employee roughly $466 in additional tax, about $346 federal income tax plus $120 FICA, whether withheld through the year or paid at filing.
+At a 22% federal bracket and 7.65% FICA, the $1,635.00 of imputed income costs the employee about $484.78 in additional tax, comprising $359.70 federal income tax and $125.08 FICA, whether withheld through the year or paid at filing.
 
 ## Other fringe benefits with imputed income
 
@@ -82,11 +81,17 @@ To substantiate the exclusion of business use from gross income under 26 U.S.C. 
 
 ## Related Statutory & Payroll Guides
 
+For additional context on FLSA regulations and compensation compliance, review our related guides:
+
 - [Hourly Paycheck Tax Withholding: Federal, FICA & State Deductions](/guides/hourly-paycheck-tax-breakdown/)
 
 ## Sources and further reading
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [IRS Publication 15-B, employer's guide to fringe benefits](https://www.irs.gov/publications/p15b)
 - [26 C.F.R. § 1.61-21, fringe benefit valuation (eCFR)](https://www.ecfr.gov/current/title-26/section-1.61-21)
 - [26 U.S.C. § 61, gross income (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/61)
 - [26 U.S.C. § 127, educational assistance programs (Cornell LII)](https://www.law.cornell.edu/uscode/text/26/127)
+
+For related coverage, see our guide on [Severance Pay Taxation: IRC Supplemental Wage Withholding & FICA Impact](/guides/severance-pay-taxation-payroll-withholding-irc/).

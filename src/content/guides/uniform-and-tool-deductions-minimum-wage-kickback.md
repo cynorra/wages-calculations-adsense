@@ -3,17 +3,16 @@ title: "Uniform and Tool Deductions: The FLSA 'Free and Clear' Wage Principle"
 description: "How employer deductions for required uniforms, safety gear, cash register shortages, and company tools violate minimum wage under 29 CFR 531.35."
 key_takeaway: "Deductions for items that primarily benefit the employer cannot reduce a worker's direct cash earnings below the applicable federal or state minimum wage in any workweek."
 tool: "hourly-pay-stub-calculator"
-status: "published"
-structure: "audit-checklist"
-published: "2026-11-18"
+published_at: "2026-11-18T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Foundations of the 'Free and Clear' Wage Principle
 
 Under 29 C.F.R. § 531.35, the Fair Labor Standards Act (FLSA) mandates that wages paid to an employee must be "free and clear." This regulatory standard prohibits any deduction that functions as a kickback, whether direct or indirect, to the employer. When an employer requires an employee to purchase items primarily for the employer's benefit—such as uniforms, specialized tools, or protective equipment—the cost of these items cannot reduce the employee's compensation below the applicable statutory minimum wage. Per 29 C.F.R. § 531.36, the cost of such items is considered a business expense of the employer, not the employee. 
 
-If an employee earns a gross wage of $480 for 40 hours of work, and the employer deducts $60 for a mandatory uniform, the net pay is $420. While this remains above the federal minimum wage floor of $290 (40 hours x $7.25), it may constitute a violation in jurisdictions with higher floors, such as California, where the 2026 minimum wage of $16.00 per hour mandates a floor of $640 for the same period. Any deduction that forces the hourly rate below these thresholds violates the FLSA. Compliance officers must conduct a weekly audit to ensure that the "net" hourly rate—calculated after all deductions for employer-beneficial items—does not fall below the statutory minimum. This calculation is distinct from the [real hourly pay rate after tax](/guides/real-hourly-pay-rate-after-tax/) analysis, as tax withholdings are statutory obligations, whereas uniform or tool deductions are discretionary employer-imposed costs.
+A $480 paycheck for 40 hours falls to $420 after a $60 uniform charge. That still exceeds the federal $290 floor for those hours. In California, the general 2026 minimum of $16.90 requires $676 for 40 hours even before considering the uniform. The employee was already below that state floor before the charge. Check state uniform reimbursement rules separately.
 
 ## Phase I: Classification of Employer-Beneficial Costs
 
@@ -37,7 +36,7 @@ The formula for determining compliance is:
 
 $$ \text{Net Hourly Rate} = \frac{\text{Gross Wages} - \text{Total Employer-Beneficial Deductions}}{\text{Total Hours Worked}} $$
 
-If the result of this formula is less than the federal minimum wage of $7.25 or the applicable state minimum wage, the employer is in violation of 29 C.F.R. § 531.35. For instance, if an employer in a jurisdiction with a $16.00 minimum wage deducts $50 for a broken tool from a 40-hour workweek where the employee earned $640, the net pay becomes $590. 
+Federal and state wage floors have separate legal bases. For instance, if an employer in a jurisdiction with a $16.00 minimum wage deducts $50 for a broken tool from a 40-hour workweek where the employee earned $640, the net pay becomes $590.
 
 $$ \frac{\$640 - \$50}{40} = \$14.75 \text{ per hour} $$
 
@@ -79,6 +78,14 @@ Payroll systems must be configured to trigger an automated alert whenever a dedu
 
 ## Sources and further reading
 
+- [California minimum wage](https://www.dir.ca.gov/dlse/minimum_wage.htm)
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)
 - [29 U.S.C. § 206, minimum wage (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/206)
 - [DOL Fact Sheet #23, overtime pay requirements](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)
+
+For related coverage, see our guide on [Hourly Pay Stub Itemization & Employer Wage Statement Standards](/guides/hourly-pay-stub-itemizer-flsa/).
+
+For related coverage, see our guide on [Final Paycheck Deadlines: Termination Timelines and Waiting Time Penalties](/guides/final-paycheck-deadlines-and-waiting-time-penalties/).

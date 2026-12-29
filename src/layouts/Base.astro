@@ -29,6 +29,8 @@ const {
   crumbs,
 } = Astro.props;
 
+const adPage = SITE.adsEnabled && !!SITE.adsensePublisherId && !noindex &&
+  /^\/(guides|calculators)\/[^/]+\/$/.test(Astro.url.pathname);
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImageUrl = new URL(ogImage, SITE.url).href;
 
@@ -100,9 +102,9 @@ const fullTitle = seoTitle(title, SITE.name);
     <!-- Tüm JSON-LD Şemalarının Enjeksiyonu -->
     {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 
-    <!-- Google AdSense (site.config.js içinde Publisher ID doluysa otomatik yüklenir) -->
+    <!-- Verification is independent of ad delivery. -->
     {SITE.adsensePublisherId && <meta name="google-adsense-account" content={SITE.adsensePublisherId} />}
-    {SITE.adsensePublisherId && (
+    {adPage && (
       <script is:inline define:vars={{ client: SITE.adsensePublisherId }}>
         // The ad script is requested only after the visitor accepted (localStorage "thewagereport_consent_accepted" === "true").
         // Without consent, or after "Reject", it is never requested.
@@ -130,6 +132,6 @@ const fullTitle = seoTitle(title, SITE.name);
       <slot />
     </main>
     <Footer />
-    <CookieBanner />
+    {SITE.adsEnabled && <CookieBanner />}
   </body>
 </html>

@@ -2,10 +2,9 @@
 title: "Gross Pay vs Net Pay: How Pre-Tax Reductions Preserve Take-Home Value"
 description: "Detailed analysis of pre-tax deductions (traditional 401k, HSA, FSA) vs post-tax payroll reductions and their mathematical impact on adjusted gross income."
 tool: "gross-pay-vs-net-pay-calculator"
-status: "published"
-published: "2026-10-21"
-updated: "2026-10-27"
+published_at: "2026-10-21T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## The Gross-to-Net Spectrum: How Payroll Deconstructs Your Earnings
@@ -22,18 +21,16 @@ Navigating this transition efficiently requires understanding the fundamental di
 
 Pre-tax deductions are subtracted from your gross compensation **before** federal income tax (FIT) and state income tax (SIT) are calculated. Several specific pre-tax deductions also bypass mandatory Federal Insurance Contributions Act (FICA) taxes (Social Security and Medicare), providing dual-layer tax sheltering.
 
-### Major Pre-Tax Deduction Categories:
+### Federal contribution limits for 2026
 
-| Pre-Tax Deduction Category | Governing Tax Code | FIT Exempt? | SIT Exempt? | FICA Exempt (7.65%)? | 2025 Limits (adjusted annually) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Traditional 401(k) / 403(b)** | IRC § 401(k) | **YES** | **YES** (Most states) | **NO** | $23,500 / year |
-| **Section 125 Health/Dental/Vision** | IRC § 125 (Cafeteria) | **YES** | **YES** | **YES** | Varies by employer plan |
-| **Health Savings Account (HSA)**| IRC § 223 | **YES** | **YES** (Except CA/NJ)| **YES** (Via payroll) | $4,300 single / $8,550 family |
-| **Healthcare Flexible Spending (FSA)**| IRC § 125 | **YES** | **YES** | **YES** | $3,300 / year |
-| **Dependent Care FSA (DCFSA)** | IRC § 129 | **YES** | **YES** | **YES** | $5,000 / household |
-| **Qualified Commuter / Transit** | IRC § 132(f) | **YES** | **YES** | **YES** | $325 / month |
+| Benefit | 2026 limit | Payroll detail |
+| --- | ---: | --- |
+| Traditional 401(k) or 403(b) | $24,500 | Basic employee elective deferral before catch-ups. Social Security and Medicare generally still apply. |
+| HSA | $4,400 self-only or $8,750 family | Include employer contributions. Assumes full-year eligibility before catch-ups. |
+| Health FSA | $3,400 | Employee salary reduction limit for plan years beginning in 2026. |
+| Dependent care assistance | $7,500 | $3,750 if married filing separately. Further earned-income limits can apply. |
 
----
+Check the plan document for lower limits and your state for differences in tax treatment.
 
 ## Worked Example: How a $500 401(k) Deferral Costs Only $365
 
@@ -54,24 +51,15 @@ The employee decides to contribute **$500.00 per month ($6,000 annually)** towar
 
 ---
 
-## The Ultimate Tax Shelter: The Section 125 HSA Triple Advantage
+## Why the HSA contribution channel matters
 
-While 401(k) contributions remain subject to FICA taxes (6.2% Social Security + 1.45% Medicare), **Health Savings Account (HSA) contributions routed through an employer Section 125 cafeteria plan bypass FICA altogether**.
+Suppose an eligible employee contributes $4,400 through a qualifying Section 125 plan. Assume a 22% federal marginal rate, a 5% state rate in a conforming state and wages fully subject to 7.65% employee FICA.
 
-This creates the celebrated **"Triple Tax Advantage"**:
-1. **Tax-Free Contribution:** Contributions are 100% exempt from Federal Income Tax, State Income Tax (in 48 states), and FICA payroll taxes.
-2. **Tax-Free Growth:** All interest, dividends, and capital gains generated within the HSA compound without annual tax drag.
-3. **Tax-Free Withdrawals:** Any funds withdrawn to pay for qualified medical, dental, vision, or prescription expenses are completely tax-free forever.
+- Federal income tax reduction comes to $968.
+- State income tax falls by $220.
+- Employee payroll tax falls by $336.60.
 
-### The FICA Arbitrage on a $4,300 Single HSA Contribution:
-- Federal Tax Saved (22%): $946.00
-- State Tax Saved (5%): $215.00
-- **FICA Payroll Tax Saved (7.65%):** $\$4,300.00 \times 0.0765 = \mathbf{\$328.95}$
-- **Total Immediate Cash Saved in Year 1:** $\$946.00 + \$215.00 + \$328.95 = \mathbf{\$1,489.95}$
-
-By funding the HSA through payroll rather than depositing money manually from a personal checking account, the worker captures an extra **$328.95 in pure FICA payroll tax savings**.
-
----
+The combined reduction is $1,524.60, leaving a $2,875.40 drop in take-home pay for a $4,400 deposit. A qualifying contribution made directly from a bank account can still yield an income tax deduction. It generally leaves payroll taxes unchanged. Under these assumptions the difference between the two routes is $336.60.
 
 ## Post-Tax Deductions: No Immediate Tax Relief
 
@@ -141,6 +129,9 @@ As demonstrated, taxes and mandatory contributions typically consume **18% to 28
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
+
+- [IRS Publication 15-B, fringe benefits](https://www.irs.gov/publications/p15b)
+- [IRS 2026 HSA limits](https://www.irs.gov/pub/irs-drop/rp-25-19.pdf)
 
 - [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
 - [IRS Publication 15-T, federal income tax withholding methods](https://www.irs.gov/publications/p15t)

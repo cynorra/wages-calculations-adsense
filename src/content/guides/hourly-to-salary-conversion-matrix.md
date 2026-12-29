@@ -1,100 +1,48 @@
 ---
-title: "Part-Time vs Full-Time Hourly Wage Conversion: ACA 30-Hour Rules"
-description: "Detailed conversion matrix comparing 20, 25, 30, 35, and 40 hour work schedules and statutory healthcare thresholds under the Affordable Care Act."
+title: "Part-time pay chart: compare 20 to 40 hours a week"
+description: "Compare six schedules at four hourly rates, then see how unpaid weeks and insurance premiums can reverse the better offer."
+key_takeaway: "At $25 for 32 hours you earn $40 more each week than at $19 for 40 hours. Check paid weeks and benefit costs before choosing."
 tool: "hourly-to-salary-conversion-chart"
-status: "published"
-published: "2026-11-08"
+published_at: "2026-11-08T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
-## The Affordable Care Act (ACA) 30-Hour Full-Time Threshold
+A four-day schedule can pay more than a five-day schedule. Compare 32 hours at $25 with 40 hours at $19. The shorter schedule pays $800 a week against $760 for the longer one. Over 52 paid weeks, that difference is $2,080 before taxes and benefits.
 
-In everyday American workplace parlance, "full-time employment" is widely assumed to begin at 40 hours per week. However, under United States federal tax and healthcare statutes—specifically Section 4980H of the Internal Revenue Code (codified via the Patient Protection and Affordable Care Act, or ACA)—the legal threshold for full-time status is substantially lower:
+## Annual gross pay by weekly schedule
 
-$$\text{ACA Full-Time Baseline} = \mathbf{30 \text{ hours of service per week}} \quad (\text{or } 130 \text{ cumulative hours per calendar month})$$
+Multiply the hourly rate by paid hours per week and by the number of paid weeks. This table assumes 52 paid weeks at a fixed rate. It excludes bonuses and overtime.
 
-Under the ACA's Employer Shared Responsibility Provisions (commonly known as the "employer mandate"), Applicable Large Employers (ALEs)—defined as organizations with an average of **50 or more full-time equivalent (FTE) employees** during the preceding calendar year—must offer minimum essential coverage (MEC) that provides minimum value and is affordable to at least 95% of their full-time employees and their dependents.
+| Hours per week | $15 per hour | $25 per hour | $35 per hour | $45 per hour |
+| --- | ---: | ---: | ---: | ---: |
+| 20 | $15,600 | $26,000 | $36,400 | $46,800 |
+| 25 | $19,500 | $32,500 | $45,500 | $58,500 |
+| 30 | $23,400 | $39,000 | $54,600 | $70,200 |
+| 32 | $24,960 | $41,600 | $58,240 | $74,880 |
+| 35 | $27,300 | $45,500 | $63,700 | $81,900 |
+| 40 | $31,200 | $52,000 | $72,800 | $93,600 |
 
-Failure to extend compliant health coverage to a worker who averages 30 or more hours per week exposes the enterprise to severe statutory tax penalties under IRC § 4980H(a) or § 4980H(b). Consequently, crossing the 30-hour threshold transforms an employee's total compensation profile well beyond direct cash wages.
+## How many unpaid weeks would change the decision?
 
----
+At $800 a week, two unpaid weeks leave $40,000. Three unpaid weeks leave $39,200. The 40-hour offer at $19 with all 52 weeks paid comes to $39,520. The shorter schedule wins with two weeks off and falls $320 behind with three.
 
-## Weekly Schedule Conversion Matrix: $15/hr to $45/hr
+If the employer guarantees only 49 paid weeks, divide $39,520 by 49 × 32 hours. You would need at least **$25.21 per hour**, rounded up to the next cent, to match the longer schedule.
 
-When structuring schedules across part-time, threshold, and full-time tiers, payroll managers and employees must evaluate weekly, monthly, and annualized gross cash earnings:
+## Compare the cost of benefits
 
-| Schedule Profile | Weekly Hours | Annualized Hours (52 Wks) | Monthly Hours (Avg) | Rate: $15.00/hr | Rate: $25.00/hr | Rate: $35.00/hr | Rate: $45.00/hr |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Micro Part-Time** | 15 Hours | 780 Hours | 65.00 Hours | $11,700 / yr | $19,500 / yr | $27,300 / yr | $35,100 / yr |
-| **Half-Time** | 20 Hours | 1,040 Hours | 86.67 Hours | $15,600 / yr | $26,000 / yr | $36,400 / yr | $46,800 / yr |
-| **Mid Part-Time** | 25 Hours | 1,300 Hours | 108.33 Hours | $19,500 / yr | $32,500 / yr | $45,500 / yr | $58,500 / yr |
-| **ACA Statutory FT** | 30 Hours | 1,560 Hours | 130.00 Hours | $23,400 / yr | $39,000 / yr | $54,600 / yr | $70,200 / yr |
-| **Corporate Standard**| 35 Hours | 1,820 Hours | 151.67 Hours | $27,300 / yr | $45,500 / yr | $63,700 / yr | $81,900 / yr |
-| **Full 2,080 Schedule**| 40 Hours | 2,080 Hours | 173.33 Hours | $31,200 / yr | $52,000 / yr | $72,800 / yr | $93,600 / yr |
+Suppose both offers pay for 52 weeks but the shorter schedule costs an extra $180 per month for comparable health coverage. The additional $2,160 annual premium exceeds the $2,080 gross pay advantage by $80. This is a simple budget comparison before differences in tax treatment. Ask for the employee premium, deductible and coverage start date in writing.
 
-### Calculating Monthly Wages Accurately
-A frequent mathematical error is multiplying weekly pay by 4. Because there are 52 weeks in a calendar year, the true formula for average monthly gross earnings is:
+The [ACA hours guide](/guides/part-time-vs-full-time-hours-aca-30-hour-threshold/) explains why a 30-hour schedule can matter to an employer. Check the actual plan before assuming a particular schedule guarantees benefits.
 
-$$\text{Monthly Gross} = \frac{\text{Weekly Hours} \times \text{Hourly Rate} \times 52}{12}$$
+## When the schedule changes every week
 
-At $25.00 per hour on a 30-hour schedule:
-- Simple 4-week approximation: $30 \times \$25 \times 4 = \$3,000.00$ (Understates by $250.00/mo)
-- True calendar monthly average: $(30 \times \$25 \times 52) / 12 = \mathbf{\$3,250.00}$
+For a rotation of 20, 30, 32 and 38 hours, the four-week total is 120 hours. Thirteen complete rotations produce 1,560 hours, or $39,000 at $25 per hour. This estimate works when the cycle repeats exactly. For seasonal shifts, sum each season separately.
 
----
-
-## The Economic Value of the 30-Hour "Benefits Cliff"
-
-The leap from 29 hours per week to 30 hours per week is arguably the most economically significant single hour in US labor compensation. Consider a worker earning $25.00 per hour:
-
-### Direct Cash Wage Difference
-- **At 29 Hours/Week:** $29 \times \$25 \times 52 = \$37,700 \text{ annual gross}$
-- **At 30 Hours/Week:** $30 \times \$25 \times 52 = \$39,000 \text{ annual gross}$
-- **Direct Cash Increase:** **+$1,300.00 per year ($25/week)**
-
-### The Employer Healthcare Subsidy Addition
-When the worker reaches 30 hours, an ALE must offer affordable health insurance. According to annual employer health benefits surveys by the Kaiser Family Foundation (KFF):
-- Average annual employer contribution toward single health coverage: **$6,500 to $7,800 per year** ($540 to $650 per month).
-- Value of pre-tax health insurance premium cafeteria deductions: Reduces taxable income for FICA and federal withholding.
-
-When incorporating the employer's $7,200 health insurance subsidy, the worker's **total effective compensation jumps from $37,700 to $46,200**—meaning that 30th hour worked each week delivers an effective economic return of **$8,500 ($1,300 cash + $7,200 healthcare value), or over $163 per hour for that incremental labor**.
-
----
-
-## Measuring Hours: Look-Back vs. Monthly Measurement Methods
-
-Employers subject to ACA rules use one of two IRS-sanctioned measurement systems to determine whether variable-hour or seasonal employees meet the 30-hour baseline:
-
-### 1. The Look-Back Measurement Method (26 C.F.R. § 54.4980H-3)
-Most employers implement the look-back method to avoid fluctuating eligibility month by month:
-- **Measurement Period (3 to 12 months):** The employer tracks total service hours worked across a defined historical window.
-- **Administrative Period (up to 90 days):** HR audits the accumulated hours, notifies newly eligible workers, and coordinates open enrollment.
-- **Stability Period (at least 6 months, matching measurement length):** If the worker averaged at least 30 hours per week during the measurement period, they remain classified as full-time and eligible for healthcare benefits throughout the stability period, **even if their actual scheduled hours temporarily drop below 30 hours**.
-
-### 2. The Monthly Measurement Method
-Under this method, the employer calculates hours at the end of each calendar month. If an employee logs 130 hours in March, they must be covered in March. If their hours drop to 120 in April, they lose eligibility for that month. Because this creates administrative instability and frequent COBRA triggers, it is rarely used outside of strictly fixed-schedule environments.
-
----
-
-## The "29-Hour Cap" Practice and Employee Protections
-
-Because qualifying an employee under ACA triggers significant healthcare overhead, some retail, hospitality, and service employers implement strict corporate scheduling policies capping part-time staff at 28 or 29 hours per week.
-
-### Practical Implications for Workers:
-1. **Unintentional Overtime Creep:** An employee scheduled for 28 hours who covers a sick coworker's 4-hour shift logs 32 hours. If repeated across a 6-month measurement period, the employee may mathematically exceed the 130-hour monthly average, legally triggering full-time classification.
-2. **Supplemental Fringe Benefits:** Beyond medical coverage, many corporate 401(k) plans and dental/vision policies tie enrollment eligibility to ACA full-time definitions or specify a 1,000-hour annual threshold under ERISA (Employee Retirement Income Security Act).
-3. **ACA Affordability Safe Harbors:** The required employee contribution for single coverage cannot exceed a federally adjusted percentage (typically 8.39% to 9.02% of household income). Employers calculate this using W-2 Box 1 wages, rate of pay safe harbors, or federal poverty line safe harbors.
-
----
-
-## Related Statutory & Payroll Guides
-
-- [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
-- [True Hourly Rate: Deconstructing Exempt Salaries and Working Hours](/guides/salary-to-hourly-rate-converter/)
-- [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
+Use the [hourly to salary calculator](/calculators/hourly-to-salary-calculator/) to test a different rate. If individual weeks exceed 40 hours, calculate any overtime separately before combining weekly earnings.
 
 ## Sources and further reading
 
-- [DOL Fact Sheet #23, overtime pay requirements](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)
-- [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
-- [IRS Publication 15, Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS, identifying full-time employees](https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees)
+- [IRS, employer shared responsibility](https://www.irs.gov/affordable-care-act/employers/employer-shared-responsibility-provisions)
+- [Department of Labor, overtime pay](https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay)

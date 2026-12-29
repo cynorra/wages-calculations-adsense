@@ -9,7 +9,9 @@ export const SITE = {
   foundingYear: 2026,
   email: "hello@thewagereport.com",
   contactFormEndpoint: "",
-  adsensePublisherId: "ca-pub-4674211063760769", // Onay oncesi dogrulama icin acildi; script yalnizca cerez onayindan sonra yuklenir
+  adsensePublisherId: "ca-pub-4674211063760769",
+  // Enable only after configuring a Google-certified CMP for applicable regions.
+  adsEnabled: import.meta.env?.PUBLIC_ADS_ENABLED === "true",
   verification: { google: "", bing: "", yandex: "" },
   indexNowKey: "d28c5a05a99f5176adf74a2dd2414fd5",
 };

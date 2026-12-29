@@ -33,11 +33,15 @@ import { SITE } from "../site.config.js";
     function choose(value) {
       try { localStorage.setItem(KEY, value ? "true" : "false"); } catch (e) {}
       banner.hidden = true;
+      if (!value && document.getElementById("adsense-js")) {
+        window.location.reload();
+        return;
+      }
       window.dispatchEvent(new CustomEvent("thewagereport:consent", { detail: value ? "accepted" : "rejected" }));
     }
     if (stored() === null) banner.hidden = false;
     document.getElementById("cookie-consent-accept").addEventListener("click", function () { choose(true); });
     document.getElementById("cookie-consent-reject").addEventListener("click", function () { choose(false); });
-    window.addEventListener("thewagereport:reopen-consent", function () { banner.hidden = false; });
+    window.addEventListener("thewagereport:reopen-consent", function () { banner.hidden = false; document.getElementById("cookie-consent-reject").focus(); });
   })();
 </script>

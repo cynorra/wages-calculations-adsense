@@ -3,10 +3,9 @@ title: "On-Call Pay Rules: Engaged to Wait vs. Waiting to Be Engaged (FLSA 29 CF
 description: "Federal compensation standards for standby and on-call shifts. Geographical response constraints, pager rules, and determining compensable working hours."
 key_takeaway: "On-call time is paid when restrictions are so tight that the employee cannot use the time effectively for personal purposes; time spent actually responding to calls is always paid."
 tool: "hour-and-wage-calculator"
-status: "published"
-published: "2026-11-11"
+published_at: "2026-11-11T12:00:00Z"
 author_slug: "eren-simsir"
-updated: 2026-11-18
+updated: "2026-12-29"
 ---
 
 The Supreme Court framed the whole doctrine in two cases from 1944. In *Armour & Co. v. Wantock*, firefighters who lived at the plant and did nothing most of the day were still working because they were **engaged to wait**. In *Skidmore v. Swift & Co.*, employees who slept at home and answered occasional fire alarms were held to be **waiting to be engaged**, with the court looking at the specific facts. Eighty years later, the Department of Labor's regulation at 29 C.F.R. § 785.17 still turns on that distinction.
@@ -47,11 +46,11 @@ Whatever the status of the waiting, once the employee is actually working, the c
 
 An on-call technician earns **$34.00 per hour** and works 40 scheduled hours Monday to Friday. Over the weekend of on-call coverage, the technician takes four calls of 45, 30, 90, and 35 minutes. Total response time:
 
-$$45 + 30 + 90 + 35 = 200 \text{ minutes} = 3.33 \text{ hours}$$
+$$45 + 30 + 90 + 35 = 200 \text{ minutes} = \frac{10}{3} \text{ hours}$$
 
 Those hours are overtime because the week already has 40:
 
-$$3.33 \times (\$34.00 \times 1.5) = 3.33 \times \$51.00 = \$169.83$$
+Keep the full 200 minutes until the last step. At $51 per overtime hour, 200 ÷ 60 × $51 = **$170.00**. Rounding the time to 3.33 hours first would lose 17 cents.
 
 If the employer also pays a flat **$150** on-call stipend, that stipend is generally part of the regular rate and increases overtime pay, unless it qualifies for one of the exclusions in 29 U.S.C. § 207(e). For the mechanics of recalculating, see [regular rate and bonuses](/guides/flsa-regular-rate-of-pay-bonuses/).
 
@@ -78,11 +77,19 @@ Employers utilizing on-call rosters must document exact response protocols in wr
 
 ## Related Statutory & Payroll Guides
 
+For additional context on FLSA regulations and compensation compliance, review our related guides:
+
 - [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
 
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+
 - [29 C.F.R. Part 785, hours worked (eCFR)](https://www.ecfr.gov/current/title-29/part-785)
 - [DOL Fact Sheet #22, hours worked](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
+
+For related coverage, see our guide on [Hourly Pay Raise Calculator: Inflation Adjustment and Disposable Income](/guides/hourly-pay-raise-impact-inflation-taxes/).
+
+For related coverage, see our guide on [Comp Time Rules: Public Sector Standards vs. Private Sector FLSA Violations](/guides/comp-time-in-lieu-of-overtime-public-vs-private/).

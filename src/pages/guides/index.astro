@@ -25,13 +25,36 @@ const schema = [breadcrumbSchema(crumbs)];
         Payroll Guides & Technical Articles
       </h1>
       <p class="mt-3 text-base text-slate-600 leading-relaxed">
-        Engineered for workers, independent contractors, and payroll accountants seeking transparent, open-formula explanations of statutory wage mechanics.
+        Find a worked example for your paycheck, compare offers or look up the rules for a particular type of work.
       </p>
     </div>
 
+    <div id="guide-search" hidden class="mb-6">
+      <label for="query" class="font-semibold">Search {articles.length} guides</label>
+      <input id="query" type="search" placeholder="Try California, overtime or bonus" class="block w-full max-w-xl my-2 rounded-lg border border-slate-300 p-3" />
+      <p role="status" class="text-sm text-slate-600"></p>
+    </div>
+    <script>
+      const search = document.querySelector<HTMLElement>("#guide-search")!;
+      const input = search.querySelector("input")!;
+      const cards = Array.from(document.querySelectorAll<HTMLElement>("[data-guide]"));
+      function filter() {
+        const words = input.value.toLowerCase().trim().split(/\s+/);
+        let total = 0;
+        for (const card of cards) {
+          const match = words.every(word => card.dataset.guide!.includes(word));
+          card.style.display = match ? "" : "none";
+          if (match) total++;
+        }
+        search.querySelector("p")!.textContent = total ? total + " of " + cards.length + " guides" : "No matches. Try a shorter phrase or clear the search.";
+      }
+      input.addEventListener("input", filter);
+      filter();
+      search.hidden = false;
+    </script>
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       {articles.map((guide: any) => (
-        <article class="bg-white rounded-2xl border border-slate-200 p-6 overflow-hidden shadow-sm hover:border-brand-500 hover:shadow-md transition-all flex flex-col justify-between group">
+        <article data-guide={[guide.title, guide.description, guide.slug].join(" ").toLowerCase()} class="bg-white rounded-2xl border border-slate-200 p-6 overflow-hidden shadow-sm hover:border-brand-500 hover:shadow-md transition-all flex flex-col justify-between group">
           <div>
             <a href={`/guides/${guide.slug}/`} class="block -mx-6 -mt-6 mb-5 aspect-[960/420]" aria-label={guide.title} set:html={coverSvg(guide.slug, articleKind(guide.slug), { className: "w-full h-full" })} />
             <div class="flex items-center justify-between text-xs text-slate-400 mb-3">

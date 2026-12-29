@@ -3,10 +3,9 @@ title: "IRS Annual Lease Value Table: Company Vehicle Imputed Income Audits"
 description: "How employers calculate taxable fringe benefit income for personal use of employer-provided vehicles using the IRS Regulation 1.61-21 Annual Lease Value Table."
 key_takeaway: "Under 26 C.F.R. § 1.61-21, the personal use portion of an employer-provided vehicle is imputed as taxable wage income subject to FICA and federal withholding based on the IRS Annual Lease Value Table."
 tool: "hourly-pay-stub-calculator"
-status: "published"
-structure: "comparison"
-published: "2026-12-18"
+published_at: "2026-12-18T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Framework for Imputed Income Under 26 C.F.R. § 1.61-21
@@ -32,7 +31,7 @@ Employers may select different valuation methods based on the nature of the vehi
 | Feature | Annual Lease Value (ALV) | Cents-Per-Mile Rule |
 | :--- | :--- | :--- |
 | **Primary Requirement** | FMV of vehicle | Total annual mileage > 10,000 |
-| **Vehicle Price Limit** | None | $60,800 (for 2026) |
+| **Vehicle Price Limit** | None | $61,700 for vehicles first made available for personal use in 2026 |
 | **Administrative Burden** | Moderate (Logs required) | High (Strict mileage tracking) |
 | **Flexibility** | Fixed for 4-year cycle | Annual calculation |
 
@@ -67,6 +66,8 @@ Employers should conduct an annual review of their company vehicle policies to e
 When employees transition between roles or change vehicles, the valuation cycle must be reset or adjusted to maintain compliance with 26 C.F.R. § 1.61-21(d). Furthermore, as the IRS periodically updates the ALV table and the fuel valuation rates, payroll controllers must ensure that the software systems used for compensation analysis are configured with the most current regulatory values. Accurate reporting of these benefits is a fundamental component of maintaining payroll integrity and avoiding the substantial financial penalties associated with under-reporting taxable fringe benefits.
 
 ## Sources and further reading
+
+- [IRS Notice 2026-10, vehicle valuation limits](https://www.irs.gov/pub/irs-drop/n-26-10.pdf)
 
 - [26 C.F.R. § 1.61-21, fringe benefit valuation (eCFR)](https://www.ecfr.gov/current/title-26/section-1.61-21)
 - [IRS Publication 15-B, employer's guide to fringe benefits](https://www.irs.gov/publications/p15b)

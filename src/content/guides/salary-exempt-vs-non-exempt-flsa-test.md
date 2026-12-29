@@ -2,10 +2,9 @@
 title: "Salary Exempt vs Non-Exempt: The FLSA Duties Test and Salary Thresholds"
 description: "How to audit overtime eligibility using federal salary level tests and standard administrative, executive, and professional duties criteria under 29 CFR Part 541."
 tool: "salary-exempt-vs-non-exempt-calculator"
-status: "published"
-published: "2026-10-24"
-updated: 2026-11-18
+published_at: "2026-10-24T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## The FLSA Three-Prong Exemption Test: Statutory Framework
@@ -50,10 +49,10 @@ Under Department of Labor regulations, the salary threshold serves as an objecti
 | Exemption Classification | Regulatory Citation | Minimum Weekly Salary | Annualized Minimum Equivalent (2,080h) |
 | :--- | :--- | :--- | :--- |
 | **Standard White-Collar Exemption** | 29 C.F.R. § 541.600 | $684.00 / week | **$35,568.00 / year** |
-| **Highly Compensated Employee (HCE)**| 29 C.F.R. § 541.601 | $2,066.00 / week | **$107,432.00 / year** |
+| **Highly Compensated Employee (HCE)**| 29 C.F.R. § 541.601 | $684 weekly salary or fee component | **$107,432.00 / year** |
 | **Computer Professional (Hourly Track)**| 29 C.F.R. § 541.400 | $27.63 / hour | **$57,470.40 / year** |
 
-The DOL raised the standard level to $844 per week in July 2024 and to $1,128 per week in January 2025, but a federal court in Texas vacated that rule in November 2024, so the 2019 level of $684 per week applies again. Because this has been litigated, confirm the current figure with the DOL before setting salaries.
+A federal court vacated the 2024 rule in November 2024 before the scheduled January 2025 increase could take effect, so the 2019 level of $684 per week applies again. Because this has been litigated, confirm the current figure with the DOL before setting salaries.
 
 ### State-Level Preemption (California, New York, Washington)
 Several states enforce statutory salary thresholds substantially higher than the federal baseline:
@@ -61,7 +60,7 @@ Several states enforce statutory salary thresholds substantially higher than the
 - **New York:** Enforces regional salary thresholds well above the federal level in New York City, Long Island, and Westchester County, and a lower but still higher level in the rest of the state. Check the current Department of Labor figures.
 - **Washington State:** Uses an escalating multiplier of the state minimum wage, which puts its exempt salary level well above the federal figure. Check the current Labor & Industries figures.
 
-An employee earning $55,000 in California may satisfy federal tests but is **legally non-exempt under California law**, requiring 1.5x overtime for hours over 8 per day or 40 per week.
+An annual salary of $55,000 falls below the California salary threshold for the standard executive, administrative and professional exemptions. Check the applicable wage order, duties and any occupation-specific exceptions before deciding whether overtime is due.
 
 ---
 
@@ -137,13 +136,19 @@ Under 29 C.F.R. § 778.113, salaried non-exempt workers are **100% legally entit
 
 ## Related Statutory & Payroll Guides
 
+For additional context on FLSA regulations and take-home calculations, review our related guides:
+
 - [FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)](/guides/flsa-overtime-time-and-a-half-rules/)
 - [Calculating Overtime with Bonuses: The FLSA Regular Rate of Pay Formula](/guides/flsa-regular-rate-of-pay-bonuses/)
 - [Hourly to Salary Calculation: The 2,080-Hour Annual Standard Breakdown](/guides/hourly-to-salary-annual-breakdown/)
 
 ## Sources and further reading
 
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+
 - [DOL Fact Sheet #17A, white-collar exemptions](https://www.dol.gov/agencies/whd/fact-sheets/17a-overtime)
 - [29 C.F.R. Part 541, white-collar exemptions (eCFR)](https://www.ecfr.gov/current/title-29/part-541)
 - [29 U.S.C. § 213, exemptions (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/213)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)
+
+For related coverage, see our guide on [Improper Salary Deductions: Salary Basis Test and FLSA Safe Harbor Rules](/guides/improper-salary-deductions-flsa-safe-harbor/).

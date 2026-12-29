@@ -1,17 +1,16 @@
 ---
-title: "Payroll Leap Year: Managing the 27 Biweekly Pay Periods Phenomenon"
-description: "How the calendar drift creates 27 pay periods every 11 years, employer calculation strategies under the FLSA salary basis test, and withholding impacts."
-key_takeaway: "When calendar leap years cause 27 biweekly pay dates instead of 26, employers must either divide annual salary by 27 to maintain annual compensation or keep the 26-divisor and budget for a 3.85% payroll expansion."
+title: "Will you get 27 biweekly paychecks this year?"
+description: "Check the first payday against the calendar, then compare 26 and 27 payments on a $75,000 salary."
+key_takeaway: "There are 364 days between the first and 27th biweekly paydays. An ordinary year can have 27 paydays too."
 tool: "biweekly-paycheck-calculator"
-status: "published"
-structure: "process-timeline"
-published: "2026-12-25"
+published_at: "2026-12-25T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## The Arithmetic of the 27th Biweekly Pay Period
 
-The standard calendar year consists of 365 days, while a standard 52-week payroll year accounts for 364 days. This discrepancy results in a drift of one day annually, or two days during a leap year. Over an 11-year cycle, this accumulation necessitates a 27th biweekly pay date or a 53rd weekly pay date. For organizations utilizing a biweekly payroll cadence, this periodic anomaly creates immediate tension between contractual salary obligations and payroll accounting systems.
+A biweekly payroll repeats every 14 days. From the first payday to the 27th there are 26 intervals, or 364 days. In a 365-day year a January 1 payday can therefore yield a December 31 payday. In a leap year either January 1 or January 2 can work. A first payday on January 3 leaves too few days even in a leap year. Check actual deposit dates for holiday shifts before budgeting.
 
 When the 27th pay date occurs, the total annual compensation for salaried exempt employees is affected by the chosen divisor. If an employer maintains the standard 26-period divisor, the total annual expenditure increases by approximately 3.85%. For an employee earning a base salary of $75,000, the per-period payment of $2,884.62, when multiplied by 27, results in an annual payout of $77,884.74. Employers opting to mitigate this cost by adjusting the divisor to 27 must ensure that the resulting per-period salary remains compliant with the salary basis test under 29 C.F.R. § 541.602, which currently mandates a minimum of $684 per week, or $35,568 annually. Any downward adjustment to the per-period rate risks miscalculation if the resulting figure falls below the federal threshold or conflicts with state-level minimums, such as those detailed in the [state minimum wage annual salary rankings](/guides/state-minimum-wage-annual-salary-rankings/).
 

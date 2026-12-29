@@ -1,13 +1,11 @@
 ---
 title: "Public Sector Comp Time: Statutory Accrual Caps and Cash-Out Formulas"
 description: "How public agency fire, police, school, and municipal workers accrue compensatory time off in lieu of cash overtime under FLSA Section 7(o)."
-key_takeaway: "Under FLSA Section 7(o), public safety and emergency personnel may accrue up to 480 hours of comp time, while all other public employees are capped at 240 hours before cash overtime is mandatory."
+key_takeaway: "Eligible public workers generally have a 240-hour comp time cap. Public safety, emergency response and seasonal activities can qualify for a 480-hour cap."
 tool: "overtime-pay-calculator"
-status: "published"
-structure: "multi-jurisdiction-matrix"
-published: "2026-12-10"
-updated: "2026-12-12"
+published_at: "2026-12-10T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Framework of FLSA Section 7(o) Compensatory Time
@@ -68,6 +66,10 @@ Where the CBA is silent, the default statutory limits under 29 U.S.C. § 207(o) 
 The rigorous application of 29 U.S.C. § 207(o) and its accompanying regulations ensures that public agencies maintain fiscal responsibility while providing employees with necessary flexibility, provided that payroll controllers adhere strictly to the valuation and accrual mandates outlined in the governing statutes.
 
 ## Sources and further reading
+
+- [29 CFR 553.24, accrual limits](https://www.law.cornell.edu/cfr/text/29/553.24)
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [29 U.S.C. § 207, maximum hours (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/207)
 - [29 C.F.R. Part 553, public agency employees (eCFR)](https://www.ecfr.gov/current/title-29/part-553)

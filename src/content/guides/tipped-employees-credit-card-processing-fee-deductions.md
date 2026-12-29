@@ -3,10 +3,9 @@ title: "Tip Deductions for Credit Card Processing Fees: Federal Rules and Limits
 description: "When employers may deduct actual credit card transactional interchange fees from charged employee tips under FLSA regulations and state-specific bans."
 key_takeaway: "Federal law allows employers to deduct only the actual transactional fee percentage charged by the credit card processor from an employee's tip, but several states strictly ban the practice."
 tool: "tipped-minimum-wage-calculator"
-status: "published"
-structure: "multi-jurisdiction-matrix"
-published: "2026-12-14"
+published_at: "2026-12-14T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Federal Statutory Architecture Under the Fair Labor Standards Act
@@ -112,33 +111,18 @@ Under 29 C.F.R. § 531.35, wages paid to an employee must be delivered "free and
 
 ---
 
-## Comparative Payroll Variance Analysis: 2026 Multi-State Case Study
+## Reconcile the same card receipt under two sets of rules
 
-To illustrate the financial impact across different regulatory jurisdictions in calendar year 2026, consider an employee working 40 hours per week who generates $200.00 per day in charged tips over 5 shifts ($1,000.00 total gross charged tips per week). Assume the employer’s merchant service provider charges an actual transaction fee of 2.50%.
+A restaurant processes $1,000 in card tips. Its processor charges a flat 2.5% on those tips. The server works 40 hours.
 
-The table below contrasts the legal net pay outcomes for this employee across four jurisdictions in 2026, accounting for applicable state direct wage floors, tip credit caps, and credit card fee deduction prohibitions.
+| Pay component | Federal example with full tip credit | California general minimum, 2026 |
+| --- | ---: | ---: |
+| Direct wages | 40 × $2.13 = $85.20 | 40 × $16.90 = $676.00 |
+| Card tips | $1,000.00 | $1,000.00 |
+| Processing cost passed to worker | $25.00 | $0.00 |
+| Gross wages plus retained tips | $1,060.20 | $1,676.00 |
 
-```
-+------------------------------------------------------------------------------------------------------------------+
-| 2026 WEEKLY PAYROLL VARIANCE ANALYSIS: $1,000.00 GROSS CHARGED TIPS / 40 HOURS WORKED                           |
-+----------------------------------+------------------+------------------+--------------------+--------------------+
-| Metric                           | Federal Baseline | California       | New York (Rest Svc)| Massachusetts      |
-+----------------------------------+------------------+------------------+--------------------+--------------------+
-| 2026 State Direct Cash Minimum   | $2.13 / hr       | $16.00 / hr      | $10.65 / hr        | $6.75 / hr         |
-| Direct Cash Wage Paid (40 hrs)   | $85.20           | $640.00          | $426.00            | $270.00            |
-| Gross Charged Tips               | $1,000.00        | $1,000.00        | $1,000.00          | $1,000.00          |
-| Card Fee Deduction Permissible?  | Yes (Actual %)   | NO (Banned)      | Yes (Actual %)     | NO (Banned)        |
-| Applied Card Fee Percentage      | 2.50%            | 0.00%            | 2.50%              | 0.00%              |
-| Amount Deducted for Processing   | ($25.00)         | $0.00            | ($25.00)           | $0.00              |
-| Net Tips Remitted to Employee    | $975.00          | $1,000.00        | $975.00            | $1,000.00          |
-| Total Take-Home Gross Earnings   | $1,060.20        | $1,640.00        | $1,401.00          | $1,270.00          |
-| Effective Gross Hourly Pay       | $26.50 / hr      | $41.00 / hr      | $35.025 / hr       | $31.75 / hr        |
-+----------------------------------+------------------+------------------+--------------------+--------------------+
-```
-
-In California and Massachusetts, attempting to deduct the $25.00 processing fee results in immediate statutory non-compliance. Under California Labor Code § 351, civil penalties up to $1,000 per violation may be assessed alongside mandatory restitution. In Massachusetts, under Mass. Gen. Laws ch. 149, § 150, triple damages for lost wages automatically apply to intentional and unintentional tip deductions alike.
-
----
+The federal example assumes the credit is lawful, the fee reflects actual costs, and no stricter rule applies. In California the employer bears that cost. A local or industry minimum can raise the direct wages further. Compare the card settlement with the tip line on the pay statement before checking deductions.
 
 ## Legal Liabilities, Damages, and Administrative Enforcement
 
@@ -192,6 +176,10 @@ Ensure itemized pay statements clearly break out gross tips collected, credit ca
 Where a pre-set estimated deduction rate (e.g., 2.20%) is applied across pay periods, run an annual audit comparing total withheld amounts against actual processing statements. If total deductions exceed total actual fees incurred for converting tips to cash across the year, distribute a true-up reimbursement to affected employees on the final payroll cycle of the fiscal year to eliminate liability under 29 U.S.C. § 203(m)(2)(B).
 
 ## Sources and further reading
+
+- [California, tips and gratuities](https://www.dir.ca.gov/dlse/FAQ_TipsAndGratuities.htm)
+- [California minimum wage](https://www.dir.ca.gov/dlse/minimum_wage.htm)
+- [DOL tipped employees](https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA)
 
 - [29 U.S.C. § 203, definitions including tipped employees (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/203)
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)

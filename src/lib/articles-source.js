@@ -1,3 +1,4 @@
+import { reviewedGuides } from "./reviewed-guides.js";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -57,7 +58,18 @@ export function localLiveArticles() {
 let livePromise = null;
 export function liveArticles() {
   if (!livePromise) {
-    livePromise = loadLiveArticles().catch((e) => {
+    livePromise = loadLiveArticles().then(rows => {
+      const local = localLiveArticles().filter(row => reviewedGuides.has(row.slug));
+      const merged = new Map(rows.map(row => [row.slug, row]));
+      for (const row of local) {
+        const remote = merged.get(row.slug);
+        if (!remote || !remote.content_updated_at || day(remote.content_updated_at) <= day(row.content_updated_at)) {
+          merged.set(row.slug, row);
+        }
+      }
+      return [...merged.values()].filter(row => !/^(50000|75000|80000|85000|98000)-a-year-how-much-an-hour$/.test(row.slug))
+        .sort((a,b) => b.published_at.localeCompare(a.published_at));
+    }).catch((e) => {
       livePromise = null;
       throw e;
     });

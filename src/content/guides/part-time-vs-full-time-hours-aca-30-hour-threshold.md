@@ -3,10 +3,9 @@ title: "Full-Time vs Part-Time Hours: The ACA 30-Hour Threshold & 37.5-Hour Sche
 description: "How the Affordable Care Act 30-hour definition of full-time employment interacts with standard 37.5 and 40-hour workweeks and overtime thresholds."
 key_takeaway: "While the FLSA does not define part-time work and only mandates overtime after 40 hours, the ACA Section 4980H defines full-time employment as averaging 30 hours per week (130 hours per month) for employer health benefit mandates."
 tool: "hour-and-wage-calculator"
-status: "published"
-structure: "comparison"
-published: "2026-12-22"
+published_at: "2026-12-22T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Divergence: FLSA Overtime vs. ACA Employer Mandates
@@ -15,7 +14,7 @@ The regulation of work hours in the United States functions through two distinct
 
 Under 29 U.S.C. § 207(a)(1), non-exempt employees must receive compensation at a rate not less than one and one-half times the regular rate for hours worked beyond 40 in a single workweek. The FLSA contains no federal requirement for overtime pay for work performed on weekends, holidays, or during hours exceeding a standard 37.5-hour schedule, provided the total weekly hours do not exceed 40. Detailed calculations involving these premiums require adherence to the standards outlined in the guide on [/guides/shift-differential-blended-regular-rate-overtime/](/guides/shift-differential-blended-regular-rate-overtime/).
 
-The ACA introduces a lower threshold for benefit eligibility. Pursuant to 26 U.S.C. § 4980H(c)(4), an applicable large employer (ALE) is required to offer minimum essential coverage to any employee who averages at least 30 hours of service per week. For administrative stability, the Internal Revenue Service (IRS) defines this as 130 hours of service per calendar month. Failure to offer such coverage exposes the employer to the assessable payment under 26 U.S.C. § 4980H(a) or (b).
+For employer shared responsibility, full-time generally means at least 30 hours of service per week on average or 130 hours per calendar month. A full-time designation alone does not guarantee enrollment. An applicable large employer may owe a payment if a full-time employee receives a premium tax credit and the relevant coverage conditions are met. The 95% offer test and the affordability and minimum-value tests address different potential payments.
 
 ## Comparative Analysis of Federal Thresholds
 
@@ -24,11 +23,11 @@ The following table delineates the functional differences between the FLSA overt
 | Metric | FLSA Overtime (29 U.S.C. § 207) | ACA Full-Time (26 U.S.C. § 4980H) |
 | :--- | :--- | :--- |
 | **Primary Trigger** | 40 actual hours per workweek | 30 hours per week (or 130/month) |
-| **Legal Consequence** | Mandatory 1.5x premium pay | Mandatory health coverage offer |
+| **Legal Consequence** | Mandatory 1.5x premium pay | Potential employer shared responsibility payment |
 | **Applicability** | Non-exempt employees | ALEs (50+ FTEs) |
 | **Calculation Basis** | Actual hours worked | Hours of service (includes paid leave) |
 
-The distinction in "hours of service" is critical. Under the ACA, an employer must count hours for which an employee is paid or entitled to payment for the performance of duties, as well as hours for which an employee is paid for vacation, holiday, illness, incapacity, layoff, jury duty, or leave of absence. In contrast, the FLSA only requires the inclusion of "hours worked" in the overtime calculation, excluding bona fide paid time off (PTO) from the 40-hour threshold unless otherwise specified by state law or collective bargaining agreement. Practitioners managing these accruals should consult the technical standards for [/guides/vacation-pay-and-pto-accrual-calculations-flsa/](/guides/vacation-pay-and-pto-accrual-calculations-flsa/).
+The distinction in "hours of service" is critical. Under the ACA, an employer must count hours for which an employee is paid or entitled to payment for the performance of duties, as well as hours for which an employee is paid for vacation, holiday, illness, incapacity, layoff, jury duty, or leave of absence. In contrast, the FLSA only requires the inclusion of "hours worked" in the overtime calculation, excluding bona fide paid time off (PTO) from the 40-hour threshold unless otherwise specified by state law or collective bargaining agreement. See [how vacation pay affects overtime](/guides/vacation-pay-and-pto-accrual-calculations-flsa/).
 
 ## The 37.5-Hour Schedule and Statutory Exposure
 
@@ -78,6 +77,9 @@ If an employer utilizes a 37.5-hour workweek, the payroll system must be capable
 The legal reality for employers is that the 30-hour ACA threshold and the 40-hour FLSA threshold are independent variables. Compliance with one does not satisfy the other. Organizations that fail to align their time-tracking infrastructure with these specific federal definitions risk both tax penalties under the Internal Revenue Code and wage-and-hour litigation under the Department of Labor. Effective administration requires the systematic separation of these two distinct legal regimes to ensure that hours of service are correctly measured for benefit eligibility while hours worked are correctly measured for premium compensation.
 
 ## Sources and further reading
+
+- [IRS, identifying full-time employees](https://www.irs.gov/affordable-care-act/employers/identifying-full-time-employees)
+- [IRS, employer shared responsibility](https://www.irs.gov/affordable-care-act/employers/employer-shared-responsibility-provisions)
 
 - [29 U.S.C. § 207, maximum hours (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/207)
 - [DOL Wage and Hour Division: FLSA overview](https://www.dol.gov/agencies/whd/flsa)

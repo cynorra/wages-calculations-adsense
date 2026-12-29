@@ -1,18 +1,16 @@
 ---
 title: "Bona Fide Meal Breaks: The Relieved-of-Duty Test and Desk Lunch Liability"
 description: "Distinguishing unpaid 30-minute meal periods from compensable worktime under 29 CFR 785.19. Why eating at desks or remaining on standby triggers overtime pay."
-key_takeaway: "Under 29 C.F.R. § 785.19, meal breaks are unpaid only if the worker is completely relieved from all duty for at least 30 minutes; answering emails or staying at workstations makes the entire period paid time."
+key_takeaway: "Record duties during meals as well as break length. An employee required to monitor the desk while eating may still be working."
 tool: "hour-and-wage-calculator"
-status: "published"
-structure: "worked-case"
-published: "2026-12-08"
-updated: "2026-12-12"
+published_at: "2026-12-08T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## The Completely Relieved from Duty Standard Under 29 C.F.R. § 785.19
 
-Under 29 C.F.R. § 785.19(a), an employer may exclude a meal period from an employee's compensable hours worked only if the worker is completely relieved from duty for the purpose of eating regular meals. The regulation mandates that ordinary meal periods must last at least 30 minutes to qualify as bona fide unpaid time. A break shorter than 30 minutes typically constitutes compensable rest time under 29 C.F.R. § 785.18, unless special conditions exist.
+Under 29 C.F.R. § 785.19(a), an employer may exclude a meal period from an employee's compensable hours worked only if the worker is completely relieved from duty for the purpose of eating regular meals. Thirty minutes ordinarily suffices for a meal period. Under special conditions a shorter period can qualify. A short rest break and a meal period serve different purposes.
 
 ```
 +-------------------------------------------------------------------------------+
@@ -175,6 +173,10 @@ Corporate policy must explicitly prohibit non-exempt employees from remaining at
 Systematic adherence to positive timekeeping, automated attestation workflows, and strict relief-from-duty policies protects employers from compounding multi-year back pay and liquidated damages claims under 29 C.F.R. § 785.19.
 
 ## Sources and further reading
+
+- [29 CFR 785.19, meal periods](https://www.law.cornell.edu/cfr/text/29/785.19)
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
 
 - [29 C.F.R. Part 785, hours worked (eCFR)](https://www.ecfr.gov/current/title-29/part-785)
 - [DOL Fact Sheet #22, hours worked](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)

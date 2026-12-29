@@ -1,11 +1,10 @@
 ---
 title: "Tipped Minimum Wage & Tip Credit: Federal $2.13 Audit and Tip Pooling"
-description: "How the FLSA tip credit functions under 29 U.S.C. § 203(m), 50-state variations, the 80/20/30 rule, and statutory boundaries for back-of-house tip pooling eligibility."
+description: "Check tipped cash wages, calculate an employer make-up payment and work through overtime and tip pooling examples."
 tool: "tipped-minimum-wage-calculator"
-status: "published"
-published: "2026-10-26"
-updated: 2026-12-09
+published_at: "2026-10-26T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## The FLSA Tip Credit Mechanism: Statutory Authority (29 U.S.C. § 203(m))
@@ -22,7 +21,7 @@ Under this statutory framework, an employer can pay a bartender, server, or buss
 
 ---
 
-## The Employer "Make-Up Pay" Obligation
+## The Mandatory Employer "Make-Up Pay" Obligation
 
 A critical statutory rule codified in **29 C.F.R. § 531.59(b)** is that an employer's tip credit is **strictly contingent on actual customer tips received**:
 
@@ -53,8 +52,8 @@ While federal law permits a $2.13 direct cash wage, states have established vast
 
 | Regulatory Category | Representative States | Statutory Rules & Cash Wage Floor | Tip Credit Allowed? |
 | :--- | :--- | :--- | :--- |
-| **Tier 1: Equal Treatment (Zero Tip Credit)** | California, Washington, Oregon, Nevada, Montana, Alaska, Minnesota | Employers must pay the **full state minimum wage** in direct cash before tips. In CA ($16.50+) and WA ($16.66+), servers receive full minimum wage + 100% of tips. | **NO (100% BANNED)** |
-| **Tier 2: Higher Direct Cash Wage** | New York, Florida, Illinois, Massachusetts, Colorado, Arizona | State sets a minimum wage higher than federal, and requires a direct cash wage significantly above $2.13 (e.g., NY $10.65+ cash wage, FL $9.98+ cash wage). | **YES (Restricted Credit)** |
+| **Tier 1: Equal Treatment (Zero Tip Credit)** | California, Washington, Oregon, Nevada, Montana, Alaska, Minnesota | Employers must pay the **full state minimum wage** in direct cash before tips. | **NO (100% BANNED)** |
+| **Tier 2: Higher Direct Cash Wage** | New York, Florida, Illinois, Massachusetts, Colorado, Arizona | State sets a minimum wage higher than federal, and requires a direct cash wage significantly above $2.13. | **YES (Restricted Credit)** |
 | **Tier 3: Federal Baseline ($2.13)** | Texas, Georgia, Alabama, Tennessee, Louisiana, Indiana, Utah | Adheres strictly to the federal statutory floor of $2.13 cash wage and $5.12 tip credit. | **YES (Max $5.12 Credit)** |
 
 ### Economic Impact on Hospitality Workers:
@@ -84,7 +83,7 @@ Paying $3.20/hr instead of $5.76/hr cheats the employee out of **$2.56 for every
 
 ---
 
-## Tip Pooling and Tip Sharing: Federal Boundaries
+## Tip Pooling and Tip Sharing: Strict Federal Boundaries
 
 Under amendments to the FLSA and 2021 Department of Labor regulations codified at **29 C.F.R. Part 531 Subpart D**:
 
@@ -101,16 +100,13 @@ Under **29 U.S.C. § 203(m)(2)(B)**, managers and supervisors (defined under the
 
 ---
 
-## The 80/20/30 Rule: Non-Tipped Side Work Protections
+## When the assignment changes
 
-Under Department of Labor dual-jobs regulations (**29 C.F.R. § 531.56(f)**), servers frequently perform non-tipped side duties such as rolling silverware, making coffee, slicing lemons, or stocking wait stations:
-
-- **Directly Supporting Work:** Non-tipped side work directly related to tipped occupation is compensable at the tip credit rate **only if it does not exceed 20% of the employee's workweek**.
-- **The 30-Minute Continuous Rule:** If a server spends **more than 30 continuous minutes** performing side work (e.g., coming in an hour before opening to clean restrooms and prep kitchens), the employer cannot claim a tip credit for that time and **must pay full statutory minimum wage in direct cash**.
-
----
+The federal dual-jobs rule changed after a court vacated the 2021 revision in 2024. For a timecard that combines service with another occupation, see the [hotel mixed-shift example](/guides/tip-credit-rules-213-cash-wage-and-dual-jobs/).
 
 ## Related Statutory & Payroll Guides
+
+For additional context on FLSA regulations and take-home calculations, review our related guides:
 
 - [Biweekly Paycheck Schedules: Navigating 26-Pay-Period Years and Magic Months](/guides/biweekly-paycheck-calculation-26-periods/)
 - [Reverse Paycheck Audit: Biweekly to Hourly Rate Deconstruction](/guides/reverse-biweekly-to-hourly-rate-audit/)
@@ -118,7 +114,13 @@ Under Department of Labor dual-jobs regulations (**29 C.F.R. § 531.56(f)**), se
 
 ## Sources and further reading
 
+- [Department of Labor, tip regulations and dual jobs](https://www.dol.gov/agencies/whd/flsa/tips)
+
+The figures and rules in this article come from the primary sources below. Thresholds, rates, and limits change from year to year, so confirm the current value at the source before relying on it.
+
 - [29 U.S.C. § 203, definitions including tipped employees (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/203)
 - [29 C.F.R. Part 531, wage payments including tip credit (eCFR)](https://www.ecfr.gov/current/title-29/part-531)
 - [DOL: state minimum wage laws](https://www.dol.gov/agencies/whd/minimum-wage/state)
 - [29 U.S.C. § 206, minimum wage (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/206)
+
+For related coverage, see our guide on [Tip Pooling Rules: Who May Share in a Pool and Mandatory Exclusions](/guides/tip-pooling-rules-flsa-management-and-back-of-house/).

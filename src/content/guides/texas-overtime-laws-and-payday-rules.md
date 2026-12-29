@@ -1,12 +1,11 @@
 ---
-title: "Texas Overtime Laws: TWC Payday Rules, 40-Hour Limits & Exemptions"
+title: "Texas Payday Law: pay frequency, final pay and wage claims"
 description: "How the Texas Payday Law interacts with federal FLSA Section 7(a) overtime requirements, mandatory pay frequencies, and wage claim enforcement by the TWC."
-key_takeaway: "Texas follows the federal 40-hour overtime standard with no daily overtime cap, but enforces strict semi-monthly payday deadlines and wage collection remedies under Texas Labor Code Chapter 61."
+key_takeaway: "Texas generally requires at least two paydays a month for nonexempt employees and at least one for exempt employees. Check who is covered and which deadline applies."
 tool: "overtime-pay-calculator"
-status: "published"
-structure: "process-timeline"
-published: "2026-12-17"
+published_at: "2026-12-17T12:00:00Z"
 author_slug: "eren-simsir"
+updated: "2026-12-29"
 ---
 
 ## Statutory Interplay of Texas Payday Law and Federal FLSA Standards
@@ -64,7 +63,7 @@ Unauthorized deductions, such as those for cash register shortages, property dam
 
 When the TWC determines that an employer has failed to pay wages in accordance with Texas Labor Code Chapter 61, the commission may assess administrative penalties in addition to the unpaid wages. The TWC is empowered to issue a preliminary wage determination order, which, if not appealed, functions as a lien against the employer’s property. 
 
-The enforcement of these orders is robust. The TWC may utilize the Texas Attorney General’s office to pursue collections, including the seizure of assets or the garnishment of employer bank accounts. For small-business owners, the cost of non-compliance extends beyond the unpaid wages to include significant administrative overhead, state-imposed interest at a rate of 6% per annum starting 30 days after the date the wages were due, and potential legal fees if the matter proceeds to district court.
+Keep the wage determination, proof of payment and correspondence together. Use the deadlines in the Texas Workforce Commission notice when deciding whether to appeal. A wage claim and a federal overtime action can involve different procedures.
 
 ## Integration of Payroll Systems with Legal Requirements
 
@@ -73,6 +72,8 @@ To mitigate the risk of TWC and FLSA enforcement actions, payroll systems must b
 Regular internal audits of payroll records are necessary to confirm that the regular rate of pay is calculated correctly, especially when employees receive non-discretionary bonuses or commissions. By maintaining rigorous, contemporaneous records of hours worked and payments made, employers establish a defensible position in the event of a TWC audit or employee wage claim. Compliance with these standards is not merely an accounting function; it is a fundamental requirement of the Texas employment relationship that demands consistent vigilance and legal accuracy.
 
 ## Sources and further reading
+
+- [Texas Workforce Commission, Texas Payday Law](https://www.twc.texas.gov/programs/wage-and-hour/texas-payday-law)
 
 - [29 U.S.C. § 207, maximum hours (Cornell LII)](https://www.law.cornell.edu/uscode/text/29/207)
 - [29 C.F.R. Part 778, overtime compensation (eCFR)](https://www.ecfr.gov/current/title-29/part-778)
