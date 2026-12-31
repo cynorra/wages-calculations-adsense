@@ -459,6 +459,23 @@
     "published": "2026-12-29"
   },
   {
+    "file": "holiday-vacation-idle-time-pay-excluded-from-regular-rate.md",
+    "title": "Holiday, Vacation, and Sick Pay: Excluded From the Regular Rate but Not Hours Worked",
+    "titleLen": 84,
+    "descLen": 152,
+    "words": 1917,
+    "h2Count": 8,
+    "h3Count": 4,
+    "tables": 12,
+    "internalLinks": 3,
+    "mathEquations": 3,
+    "mentions2026": 3,
+    "mentionsFLSA": 7,
+    "mentionsIRS": 0,
+    "tool": "hour-and-wage-calculator",
+    "published": "2026-12-30"
+  },
+  {
     "file": "hourly-pay-raise-impact-inflation-taxes.md",
     "title": "Hourly Pay Raise Calculator: Inflation Adjustment and Disposable Income",
     "titleLen": 71,
