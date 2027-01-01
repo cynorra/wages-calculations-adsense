@@ -19,11 +19,11 @@ export const SITE = {
 export const AUTHOR = {
   name: "Eren Şimşir",
   slug: "eren-simsir",
-  role: "Founder & Editor · Computer Engineer",
+  role: "Founder & Editor · Computer Engineer and Compensation Analyst",
   photo: "/images/eren-simsir.jpg",
   linkedin: "https://www.linkedin.com/in/ernsmsr/",
   github: "https://github.com/cynorra",
-  shortBio: "Computer engineer (B.Sc. Düzce University) and M.Sc. student at Kocaeli University, also completing a double major in industrial engineering. Builds the calculators on this site and checks each formula against Department of Labor and IRS sources.",
+  shortBio: "Computer engineer (B.Sc. Düzce University) and M.Sc. student at Kocaeli University, also completing a double major in industrial engineering, and compensation analyst. Builds the calculators on this site and checks each formula against Department of Labor and IRS sources.",
 };
 
 export const NAV = [
