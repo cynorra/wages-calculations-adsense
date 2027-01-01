@@ -323,6 +323,23 @@
     "published": "2026-10-31"
   },
   {
+    "file": "flsa-liquidated-damages-back-wage-calculation-216b.md",
+    "title": "FLSA Liquidated Damages: How Back Wages Double in a Wage Claim",
+    "titleLen": 62,
+    "descLen": 156,
+    "words": 1298,
+    "h2Count": 8,
+    "h3Count": 0,
+    "tables": 3,
+    "internalLinks": 5,
+    "mathEquations": 2,
+    "mentions2026": 2,
+    "mentionsFLSA": 10,
+    "mentionsIRS": 0,
+    "tool": "hour-and-wage-calculator",
+    "published": "2026-12-31"
+  },
+  {
     "file": "flsa-overtime-time-and-a-half-rules.md",
     "title": "FLSA Overtime Pay Rules: Time-and-a-Half (1.5x) and Double Time (2.0x)",
     "titleLen": 70,
