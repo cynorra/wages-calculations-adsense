@@ -289,6 +289,23 @@
     "published": "2026-12-16"
   },
   {
+    "file": "early-clock-in-late-clock-out-compensable-time-785-48.md",
+    "title": "Early Clock-In and Late Clock-Out: When Punch Time Becomes Paid Time",
+    "titleLen": 68,
+    "descLen": 133,
+    "words": 1382,
+    "h2Count": 10,
+    "h3Count": 0,
+    "tables": 5,
+    "internalLinks": 2,
+    "mathEquations": 6,
+    "mentions2026": 0,
+    "mentionsFLSA": 4,
+    "mentionsIRS": 0,
+    "tool": "hour-and-wage-calculator",
+    "published": "2027-01-01"
+  },
+  {
     "file": "final-paycheck-deadlines-and-waiting-time-penalties.md",
     "title": "Final Paycheck Deadlines: Termination Timelines and Waiting Time Penalties",
     "titleLen": 74,
